@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T01:00:50+00:00",
- "date": "2026-12-03",
+ "generated_at": "2026-12-04T03:33:06+00:00",
+ "date": "2026-12-04",
  "translated": true,
  "translator": "argos",
  "translator_error": "",
@@ -213,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 3,
+   "count": 0,
    "dropped": 0,
    "error": ""
   }
@@ -223,566 +223,566 @@
    "id": "ec1",
    "section": "economy",
    "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
-   "published": "2026-12-03T00:52:00+00:00",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
+   "published": "2026-12-04T03:28:00+00:00",
    "title": {
-    "en": "Intervention Trigger Not Yet in Sight for Yen",
-    "fa": "محرک مداخله نه هنوز برای Yen"
+    "en": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
+    "fa": "سهام آسیایی سقوط به عنوان سرمایه گذاران Weigh Nvidia Testimony"
    },
    "summary": {
-    "en": "The yen’s slide hasn’t yet turned rapid or disorderly, a key trigger for Japanese intervention, according to OCBC.",
-    "fa": "اسلاید ین هنوز به سرعت یا بی نظمی تبدیل نشده است، یک عامل کلیدی برای مداخله ژاپن، با توجه به OCBC."
+    "en": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
+    "fa": "سرمایه گذاران به شهادت سنا جنسن هوانگ، مدیر اجرایی Nvidia پرداختند، در حالی که ارزهای دیجیتال بزرگ همچنان به نگرانی های امنیتی سر می برند."
    }
   },
   {
    "id": "ec2",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=rss_markets_main",
-   "published": "2026-12-03T00:48:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk",
+   "published": "2026-12-04T03:23:47+00:00",
    "title": {
-    "en": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
-    "fa": "دانلود بازی Cahill Gordon آیا آخرین مبارزه شرکت حقوقی برای آینده آن"
+    "en": "PBOC Boosts Year-End Liquidity Support to Spur Growth, Ease Risk",
+    "fa": "PBOC پشتیبانی نقدینگی سالانه را به رشد Spur، Ease Risk افزایش می دهد"
    },
    "summary": {
-    "en": "The century-old firm is trying to merge with a larger rival, but those efforts have hit roadblocks as industry convulsions continue.",
-    "fa": "این شرکت قرنی در تلاش است تا با یک رقیب بزرگ تر ادغام شود، اما این تلاش ها به موانع جاده ای به عنوان تشنج صنعت ادامه می دهد."
+    "en": "China’s central bank is increasing year-end liquidity support, signaling an intention to keep borrowing costs low at a time of slowing economic growth, resurgent credit risks and weakening stocks.",
+    "fa": "بانک مرکزی چین در حال افزایش حمایت نقدینگی سالانه است و قصد دارد هزینه های قرض را در زمان کاهش رشد اقتصادی، خطرات اعتباری مجدد و تضعیف سهام کاهش دهد."
    }
   },
   {
    "id": "ec3",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/citigroup-says-s-p-500-to-climb-12-by-end-of-next-year-to-8-300",
-   "published": "2026-12-03T00:45:06+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi",
+   "published": "2026-12-04T03:12:30+00:00",
    "title": {
-    "en": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
-    "fa": "Citigroup می گوید: S&P 500 تا پایان سال بعد تا 8300"
+    "en": "China’s National Team Bought Record ETFs in November, Says BI",
+    "fa": "تیم ملی چین در ماه نوامبر، ETF های رکورد را خریداری کرد."
    },
    "summary": {
-    "en": "Citigroup Inc.’s Scott Chronert set a 2027 year-end target of 8,300 for the S&P 500, saying semiconductor stocks have room to rally even as earnings growth slows because investors have already priced in a bleaker outlook.",
-    "fa": "اسکات Chronert شرکت Citigroup یک هدف 2027 ساله را برای S&P 500 تنظیم کرد و گفت سهام نیمه هادی دارای اتاق برای تجمع حتی به عنوان رشد درآمد کند، زیرا سرمایه گذاران در حال حاضر در یک چشم انداز غم انگیز قیمت دارند."
+    "en": "China’s state-backed investors bought a record amount of exchange-traded funds last month, according to Bloomberg Intelligence, as policymakers stepped up efforts to arrest a deepening stock selloff.",
+    "fa": "سرمایه گذاران تحت حمایت چین ماه گذشته مبلغی از صندوق های مبادله ای را با توجه به اطلاعات بلومبرگ خریداری کردند، زیرا سیاستگذاران تلاش کردند تا فروش سهام عمیق تر را متوقف کنند."
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-   "published": "2026-12-03T00:44:02+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+   "published": "2026-12-04T02:46:00+00:00",
    "title": {
-    "en": "Tim Teter, Nvidia’s Top Lawyer, Testifies to Congress Behind Closed Doors",
-    "fa": "Tim Teter، وکیل برتر Nvidia، گواهی به کنگره پشت درهای بسته"
+    "en": "Reversing Yen Weakness Hinges on Japan’s Own Policy Moves",
+    "fa": "بازگرداندن Yen Weakness Hinges در سیاست خود ژاپن"
    },
    "summary": {
-    "en": "Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.",
-    "fa": "Tim Teter، مشاور عمومی Nvidia برای تقریبا یک دهه، در مرکز یک ابر رو به رشد در اطراف شرکت قرار دارد."
+    "en": "A fundamental reversal of the yen’s depreciation will require Japan’s own efforts, such as restoring fiscal credibility and delivering steady interest-rate increases by the Bank of Japan, said Nomura.",
+    "fa": "یک بازگشت اساسی از بی پیش بینی ین نیاز به تلاش های خود ژاپن دارد، مانند بازگرداندن اعتبار مالی و افزایش مداوم بهره توسط بانک ژاپن، نومورا گفت."
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-katayama-declines-to-comment-on-possible-bessent-talks",
-   "published": "2026-12-03T00:39:15+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T01:51:56+00:00",
    "title": {
-    "en": "Japan’s Katayama Declines to Comment on Possible Bessent Talks",
-    "fa": "کتیااما ژاپن در مورد مذاکرات احتمالی"
+    "en": "Number of billionaires hits record high, banking giant says",
+    "fa": "تعداد میلیاردرها به رکورد بالا می پردازند، غول بانکی می گوید"
    },
    "summary": {
-    "en": "Japanese Finance Minister Satsuki Katayama declined to comment on reports that she plans to speak with US Treasury Secretary Scott Bessent later Thursday after the yen breached the key level of 160 against the dollar.",
-    "fa": "وزیر دارایی ژاپن، Satsuki Katayama از اظهار نظر در مورد گزارش هایی که قصد دارد با وزیر خزانه داری ایالات متحده، اسکات بیسنت، پنجشنبه پس از نقض سطح کلیدی 160 در برابر دلار صحبت کند، خودداری کرد."
+    "en": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+    "fa": "ثروت مشترک میلیاردرهای جهان در حال حاضر تقریبا 20 دلار است، با توجه به بانک سوئیس UBS."
    }
   },
   {
    "id": "ec6",
    "section": "economy",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html",
-   "published": "2026-12-03T00:32:08+00:00",
+   "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+   "published": "2026-12-04T01:51:18+00:00",
    "title": {
-    "en": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
-    "fa": "برای پرداخت بدهی خارجی، رسانه های ترامپ به Staunch Ally تبدیل می شوند: شرکت های Crypto"
+    "en": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+    "fa": "دور زدن از یک جلسه مصاحبه کننده محتوا با Jensen Huang، مدیر عامل Nvidia"
    },
    "summary": {
-    "en": "Truth Social’s parent company said it had taken out $450 million in loans from Coinbase and Blockchain.com",
-    "fa": "شرکت والدین حقیقت اجتماعی می گوید که 450 میلیون دلار وام از Coinbase و Blockchain دریافت کرده است."
+    "en": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+    "fa": "در حدود سه ساعت، سوال مدیر اجرایی Nvidia شدید بود. «شما اینجا اعتبار ندارید»، یک سناتور به او گفت."
    }
   },
   {
    "id": "ec7",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T00:10:18+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+   "published": "2026-12-04T01:01:08+00:00",
    "title": {
-    "en": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-    "fa": "آنچه آموخته ایم و آنچه که هنوز نمی دانیم به نظر می رسد جنسن هوانگ برای شنیدن عمومی است"
+    "en": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+    "fa": "الیزابت وارن می گوید که Jensen Huang به کنگره \"lied to Congress\" و \"این یک جرم\" پس از سناتور شرکت کننده شرکت Nvidia است - همانطور که اتفاق افتاد"
    },
    "summary": {
-    "en": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-    "fa": "قرار است رئیس Nvidia دوباره در جلسه استماع مجلس سنا در روز پنجشنبه مورد بازجویی قرار گیرد."
+    "en": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was…",
+    "fa": "این وبلاگ زنده اکنون بسته شده است. جنسن هوانگ متهم به داشتن ایالات متحده در طول شنیدن تنش سنا برای شکستن اخبار ایالات متحده پیام بانکداری سنا، که در آن جنسن هوانگ برای اولین بار به طور علنی با قانونگذاران مواجه است."
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "The Economist",
-   "link": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-   "published": "2026-12-02T22:49:25+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T00:14:54+00:00",
    "title": {
-    "en": "Unpacking Warren Buffett’s remarkable record",
-    "fa": "دانلود زیرنویس فارسی فیلم Unpacking Warren Buffet"
+    "en": "Why people see totally different social media comments",
+    "fa": "چرا مردم نظرات مختلف رسانه های اجتماعی را می بینند؟"
    },
    "summary": {
-    "en": "He knew what to value. Usually, the market came to agree",
-    "fa": "او می دانست که چه ارزشی دارد. معمولا بازار به توافق رسید"
+    "en": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+    "fa": "چرا فیس بوک و اینستاگرام نظرات متفاوتی را به افراد مختلف نشان می دهند و مهم است؟"
    }
   },
   {
    "id": "ec9",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-   "published": "2026-12-02T20:01:10+00:00",
+   "source": "The Economist",
+   "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back",
+   "published": "2026-12-03T18:44:40+00:00",
    "title": {
-    "en": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-    "fa": "Business Insider برای کاهش یک چهارم کارکنان به عنوان AI ترافیک وب سایت را مختل می کند"
+    "en": "Jensen Huang’s testimony will not get Congress off his back",
+    "fa": "شهادت جنسن هوانگ کنگره را از پشت خود خارج نخواهد کرد"
    },
    "summary": {
-    "en": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking its third round of job cuts this year amid…",
-    "fa": "مارک سومین دور خود را از کاهش شغل در سال جاری، یک یادداشت داخلی ارسال شده به کارکنان گفت که این شرکت \"تغییرات قابل توجهی\" کسب و کار خود را اعلام کرده است برنامه هایی برای کاهش حدود 25٪ از نیروی کار خود، نشان دادن سومین دور از کاهش کار در سال جاری در میان ..."
+    "en": "Nvidia’s boss fails to settle lawmakers’ doubts",
+    "fa": "رئیس Nvidia نتوانست تردیدهای قانونگذاران را حل کند"
    }
   },
   {
    "id": "ec10",
    "section": "economy",
    "source": "Deutsche Welle",
-   "link": "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-bus-2091-rdf",
-   "published": "2026-12-02T15:17:00+00:00",
+   "link": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-bus-2091-rdf",
+   "published": "2026-12-03T17:16:00+00:00",
    "title": {
-    "en": "Ford's long history of car production in Germany comes to an end",
-    "fa": "تاریخ طولانی تولید خودرو فورد در آلمان به پایان می رسد"
+    "en": "AI to create and destroy millions of jobs by 2032, says WEF",
+    "fa": "AI برای ایجاد و از بین بردن میلیون ها شغل تا سال ۲۰۳۲، می گوید WEF"
    },
    "summary": {
-    "en": "US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that will end and Ford will no longer build any cars in Germany. It marks the end of an era and serves as a wake-up call.",
-    "fa": "خودروساز آمریکایی فورد حدود 100 سال در کلن ماشین ساخت. تا ۲۰ ژوئن، این کار تمام خواهد شد و فورد دیگر در آلمان خودرو نخواهد ساخت. این پایان یک دوره را نشان می دهد و به عنوان یک تماس بیداری عمل می کند."
+    "en": "The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.",
+    "fa": "مجمع جهانی اقتصاد می گوید که کارفرمایان انتظار دارند 217 میلیون شغل ایجاد شود و 128 میلیون نفر از آنها تا سال 2032 آواره شده اند و هوش مصنوعی بخش زیادی از تغییرات و افزایش تقاضا برای مهارت های جدید را در اختیار دارد."
    }
   },
   {
    "id": "te11",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-   "published": "2026-12-03T00:54:35+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+   "published": "2026-12-04T02:18:26+00:00",
    "title": {
-    "en": "Pentagon official confirms report of Chinese space weapon demo",
-    "fa": "مقام پنتاگون گزارش سلاح فضایی چین را تایید می کند"
+    "en": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+    "fa": "AirTrunk حدود 20 میلیارد دلار برای ساخت مرکز داده ژاپن"
    },
    "summary": {
-    "en": "The test unfolded several hundred miles above Earth in late October.",
-    "fa": "این آزمایش در اواخر ماه اکتبر چند صد مایل بالاتر از زمین را نشان داد."
+    "en": "Australia’s AirTrunk plans to invest about ¥3 trillion ($19 billion) in new data centers in Japan, targeting roughly 900 megawatts of additional computational capacity.",
+    "fa": "AirTrunk استرالیا قصد دارد حدود ۳ تریلیون دلار (۱۹ میلیارد دلار) در مراکز داده جدید در ژاپن سرمایه گذاری کند و تقریبا ۹۰۰ مگاوات ظرفیت محاسباتی اضافی را هدف قرار دهد."
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T00:52:38+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+   "published": "2026-12-04T02:14:38+00:00",
    "title": {
-    "en": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-    "fa": "بیمارستان ها، مدارس و نیروگاه ها باید از پرداخت باج افزار هکرها منع شوند"
+    "en": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+    "fa": "عدم سود OpenAI به بزرگترین خیریه ایالات متحده تبدیل شده است، با 167 میلیارد دلار"
    },
    "summary": {
-    "en": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-    "fa": "سازمان ها و شرکت هایی که از زیرساخت های ملی حمایت می کنند، می توانند در صورت پرداخت هکرها جریمه شوند."
+    "en": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.",
+    "fa": "یک پرونده مالیاتی آخرین ارزش دارایی های بنیاد OpenAI را از جمله سهام آن در آزمایشگاه هوش مصنوعی فاش کرد."
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T00:31:07+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-stock-trade-roars-back-after-a-bruising-2025",
+   "published": "2026-12-04T02:07:10+00:00",
    "title": {
-    "en": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-    "fa": "بازگشت Nvidia هوانگ پیام نگران کننده ای به زنان می فرستد، رهبران تکنولوژی می گویند"
+    "en": "India’s Growth-Stock Trade Roars Back After a Bruising 2025",
+    "fa": "رشد اقتصادی هند پس از سال 2025"
    },
    "summary": {
-    "en": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-    "fa": "رئیس فناوری در 23 نوامبر دوباره به رهبری Nvidia بازگشت و ماه گذشته مجبور به استعفا شد."
+    "en": "Betting on India’s fastest-growing companies while shorting those at the other end of the spectrum has paid off for investors this year after backfiring in 2025, a reversal some analysts expect to persist in the near term.",
+    "fa": "شرط بندی سریع ترین شرکت های در حال رشد هند در حالی که کوتاه کردن کسانی که در انتهای دیگر طیف پرداخت شده است برای سرمایه گذاران در سال جاری پس از عقب نشینی در سال 2025، بازگشت برخی از تحلیلگران انتظار می رود در کوتاه مدت ادامه یابد."
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-   "published": "2026-12-02T23:27:44+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology",
+   "published": "2026-12-04T01:58:00+00:00",
    "title": {
-    "en": "GameStop is auctioning off the ‘Game Informer Vault’",
-    "fa": "GameStop در حال حراجی از The Game Inpre Vault است."
+    "en": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+    "fa": "OpenAI Trails داخلی در سال- End Push برای افزایش درآمد"
    },
    "summary": {
-    "en": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items…",
-    "fa": "GameStop، که در سال ۲۰۲۴ بازی Inpre را تعطیل کرد (اگر چه مجله از آن زمان تحت مالکیت جدید بازگشته است)، امروز اعلام کرد که آن را به حراج گذاشته شده از \"Game Inpre Vault\"، مجموعه ای که این شرکت می گوید شامل \"بیش از ۱۴ هزار آیتم کاتالوگ شده است."
+    "en": "The company ended November with $50 billion in a measure of annualized revenue, roughly where it stood two months earlier.",
+    "fa": "این شرکت در ماه نوامبر با 50 میلیارد دلار درآمد سالانه به پایان رسید که تقریبا دو ماه قبل بود."
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/investors-should-not-succumb-to-emotion-lascelles-says-video",
-   "published": "2026-12-02T23:22:27+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology",
+   "published": "2026-12-04T01:58:00+00:00",
    "title": {
-    "en": "RBC Feels Good About AI Outlook, Lascelles Says",
-    "fa": "RBC احساس خوبی در مورد چشم انداز AI، Lascelles می گوید"
+    "en": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+    "fa": "OpenAI Trails داخلی در سال- End Push برای افزایش درآمد"
    },
    "summary": {
-    "en": "Eric Lascelles, chief economist for RBC Wealth Management, talks about recent volatility in markets and how artificial intelligence is impacting investors. He speaks to Bloomberg's Christine Dobby at Bay Street Edition Live in Toronto. (Source: Bloomberg)",
-    "fa": "Eric Lascelles، اقتصاددان ارشد مدیریت ثروت RBC، درباره نوسانات اخیر در بازارها و چگونگی تاثیر هوش مصنوعی بر سرمایه گذاران صحبت می کند. او با کریستین دوبی بلومبرگ در Bay Street Edition در تورنتو صحبت می کند. (منبع: Bloomberg)"
+    "en": "The company ended November with $50 billion in a measure of annualized revenue, roughly where it stood two months earlier.",
+    "fa": "این شرکت در ماه نوامبر با 50 میلیارد دلار درآمد سالانه به پایان رسید که تقریبا دو ماه قبل بود."
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-   "published": "2026-12-02T23:04:30+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+   "published": "2026-12-04T00:26:24+00:00",
    "title": {
-    "en": "The iPhone Duo might have more hinge issues",
-    "fa": "آیفون Duo ممکن است مسائل لولای بیشتری داشته باشد"
+    "en": "Jensen Huang’s New Jackets",
+    "fa": "ژاکت های جدید Jensen Huang"
    },
    "summary": {
-    "en": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999…",
-    "fa": "برخی از خریداران اولیه آیفون Duo گزارش ترک به صفحه داخلی که به نظر می رسد به دلیل یک مشکل لولا بود، با اپل تایید یک \"مشکل\" بر صفحه نمایش داخلی و توصیه که کاربران را تحت تاثیر قرار تماس با اپل برای جایگزینی برای $ 1،999 ..."
+    "en": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?",
+    "fa": "مدیر اجرایی Nvidia، چرم را در شنوایی کنگره خود رها کرد. چرا؟"
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/flock-safety-lays-off-28-of-its-staff-ac28611e?mod=rss_Technology",
-   "published": "2026-12-02T22:11:00+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+   "published": "2026-12-04T00:10:18+00:00",
    "title": {
-    "en": "Flock Safety Lays Off 28% of Its Staff",
-    "fa": "ایمنی Flock 28% از کارکنان خود را اخراج می کند"
+    "en": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "fa": "سهام داران تسلا در ایلان ماسک و ربات های او ستایش می کنند و از مذاکرات ادغام اسپیس ایکس اجتناب می کنند"
    },
    "summary": {
-    "en": "The surveillance-technology company said this year was the most challenging it has faced.",
-    "fa": "شرکت فناوری نظارتی اعلام کرد که این سال چالش برانگیزترین شرکتی است که با آن مواجه شده است."
+    "en": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger…",
+    "fa": "در نشست سالانه تسلا در آستین در روز پنج شنبه، سهامداران 90 دقیقه را صرف فریب دادن بیش از نقشه راه علمی تخیلی ایلان ماسک کردند - محور ربات، ارتش های انسان نما، و آینده \"بی نظیر\" - در حالی که دوکانه نادیده گرفتن $ 3.7 تریلیون فیل در اتاق: ادغام بالقوه."
    }
   },
   {
    "id": "te18",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-   "published": "2026-12-02T21:59:12+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-03T23:02:31+00:00",
    "title": {
-    "en": "Our 24 favorite Michael Caine performances",
-    "fa": "۲۴ اجرای محبوب مایکل کایین"
+    "en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "fa": "جنسن هوانگ می گوید که تراشه های AI به چین قاچاق می شدند و در جلسه استماع مجلس سنا شرکت داشتند."
    },
    "summary": {
-    "en": "The beloved actor and two-time Oscar winner died at the age of 93.",
-    "fa": "بازیگر محبوب و برنده اسکار دو بار در سن 93 سالگی درگذشت."
+    "en": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+    "fa": "رئیس Nvidia با یک کوره شدید از قانونگذاران ایالات متحده در مورد قاچاق تراشه AI، رابطه او با جاسوسی چینی و نگرانی های امنیت ملی ادعا شده مواجه شد."
    }
   },
   {
    "id": "te19",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-   "published": "2026-12-02T19:14:52+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "published": "2026-12-03T22:46:16+00:00",
    "title": {
-    "en": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
-    "fa": "فورد به یاد می آورد 700 هزار وسیله نقلیه بیش از نقص ایمنی مونوکسید کربن"
+    "en": "The NSA's six steps to prepare for post-quantum cryptography",
+    "fa": "شش مرحله NSA برای آماده سازی برای رمزنگاری پس از کوانتوم"
    },
    "summary": {
-    "en": "A problem with some Escape and Bronco Sport vehicles can allow toxic exhaust fumes into cars and may be linked to two deaths.",
-    "fa": "مشکل برخی از وسایل نقلیه فراری و برونکو ورزشی می تواند به تخلیه های سمی در اتومبیل ها اجازه دهد و ممکن است به دو مرگ مرتبط باشد."
+    "en": "Preparing for quantum-safe encryption means securing today's systems.",
+    "fa": "آماده سازی برای رمزگذاری ایمن کوانتومی به معنای امنیت سیستم های امروز است."
    }
   },
   {
    "id": "te20",
    "section": "tech",
    "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-   "published": "2026-12-02T17:01:00+00:00",
+   "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "published": "2026-12-03T14:00:00+00:00",
    "title": {
-    "en": "How renewables can work together for cheaper power",
-    "fa": "چگونه انرژی های تجدید پذیر می توانند برای قدرت ارزان تر کار کنند"
+    "en": "Rethinking governance for AI at scale",
+    "fa": "Re Thinking Rule for AI در مقیاس"
    },
    "summary": {
-    "en": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t…",
-    "fa": "یک مشارکت می تواند یک چیز زیبا باشد، به ویژه هنگامی که نقاط قوت هر عضو مکمل یکدیگر باشند. من فکر می کنم که کره بادام زمینی و ژل، Thelma و Louise، و - البته - انرژی خورشیدی است. معروف است که خورشید همیشه درخشان نیست و باد نمی تواند..."
+    "en": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational…",
+    "fa": "قانون طلایی طراحی خوب این است: پیچیده ترین راه حل ها تقریبا نامرئی هستند. یک سیستم حمل و نقل خوب طراحی شده، سوارها را به جایی می رساند که بدون درخواست آنها برای رمزگشایی نشانه های رمزنگاری لازم است. یک ماشین طراحی شده، عملیاتی را نمایش می دهد..."
    }
   },
   {
    "id": "ma21",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature/",
-   "published": "2026-12-03T00:00:07+00:00",
+   "link": "https://fortune.com/2026/12/03/cloudflare-ceo-matthew-prince-ai-encryption-threat/",
+   "published": "2026-12-03T23:38:29+00:00",
    "title": {
-    "en": "‘America’s youth are now nothing more than a business opportunity’: Parents are suing Google, claiming it’s forcing students to use AI",
-    "fa": "جوانان آمریکایی اکنون چیزی بیش از یک فرصت تجاری نیستند: والدین گوگل را صادر می کنند و ادعا می کنند که دانشجویان را مجبور به استفاده از AI می کند."
+    "en": "‘This isn’t over’: Cloudflare’s CEO says AI, not quantum computers, may be the real threat to the internet’s security",
+    "fa": "\"این تمام نشده است\": مدیر عامل Cloudflare می گوید AI، نه کامپیوترهای کوانتومی، ممکن است تهدید واقعی امنیت اینترنت باشد."
    },
    "summary": {
-    "en": "Google announced last month that turning off AI tools would eliminate access to its Search feature, which spurred concern among educators and parents.",
-    "fa": "گوگل ماه گذشته اعلام کرد که خاموش کردن ابزارهای AI دسترسی به ویژگی جستجوی خود را از بین می برد که باعث نگرانی در میان مربیان و والدین می شود."
+    "en": "Matthew Prince says AI, not quantum computers, could be what forces an overhaul of the encryption that protects the internet.",
+    "fa": "متیو پرنس می گوید هوش مصنوعی، نه کامپیوترهای کوانتومی، می تواند همان چیزی باشد که باعث بازسازی رمزگذاری شده که از اینترنت محافظت می کند."
    }
   },
   {
    "id": "ma22",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91650078/xiaomi-18-pro-ma-ai-cellphones",
-   "published": "2026-12-02T22:27:48+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/03/jensen-huang-says-nvidia-blacklisted-megaspeed-because-it-wouldnt-open-some-boxes-he-continued-to-sleep-with-alice-huang-after/",
+   "published": "2026-12-03T23:28:10+00:00",
    "title": {
-    "en": "The Xiaomi 18 Pro and 18 Pro Max make the case for how AI can improve your cellphone",
-    "fa": "Xiaomi 18 Pro و 18 Pro Max این مورد را برای چگونگی بهبود تلفن همراه شما ایجاد می کند."
+    "en": "Jensen Huang says Nvidia blacklisted Megaspeed because it wouldn’t open some boxes. He continued to sleep with Alice Huang after",
+    "fa": "Jensen Huang می گوید که Nvidia Mega Speed را در لیست سیاه قرار داد، زیرا برخی از جعبه ها را باز نمی کند. او بعد از خواب با آلیس هوانگ ادامه داد"
    },
    "summary": {
-    "en": "When you hear smartphone makers talk about AI , it tends to be in sweeping terms about how their system-level experiences will transform the way you use your device. That’s how Apple frames the belatedly LLM-powered Siri AI, while Google says similar things…",
-    "fa": "هنگامی که شما می شنوید سازندگان گوشی های هوشمند در مورد AI صحبت می کنند، تمایل دارد به طور گسترده ای در مورد اینکه چگونه تجربیات سطح سیستم خود را تبدیل به روشی که شما از دستگاه خود استفاده می کنید. این گونه است که اپل Siri AI را به طور مساوی با قدرت LLM تنظیم می کند، در حالی که گوگل می گوید چیزهای مشابه ..."
+    "en": "Senators are not satisfied with Huang's simplistic answers, and are demanding the company turn over all records related to Megaspeed.",
+    "fa": "سناتورها از پاسخ های ساده و ساده هوا راضی نیستند و از شرکت می خواهند که تمام سوابق مربوط به Mega Speed را به خود اختصاص دهد."
    }
   },
   {
    "id": "ma23",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91651662/what-can-you-do-if-youre-falsely-accused-of-using-ai-this-writers-story-is-a-warning",
-   "published": "2026-12-02T21:30:00+00:00",
+   "link": "https://www.fastcompany.com/91651713/workers-who-use-ai-say-its-slowing-them-down-in-this-specific-way",
+   "published": "2026-12-03T23:00:00+00:00",
    "title": {
-    "en": "What can you do if you’re falsely accused of using AI? This writer’s story is a warning",
-    "fa": "اگر شما به اشتباه متهم به استفاده از AI هستید چه می توانید انجام دهید؟ داستان این نویسنده یک هشدار است"
+    "en": "1 in 5 workers who use AI say it’s slowing them down in this specific way",
+    "fa": "1 در 5 کارگر که از هوش مصنوعی استفاده می کنند، می گویند که آن ها را به این روش خاص کاهش می دهد."
    },
    "summary": {
-    "en": "There are plenty of horror stories about writers being accused of using AI inappropriately. From nonfiction authors getting called out for mangled quotes to books being canceled before they ever hit the shelves over AI claims , readers and publishers alike…",
-    "fa": "داستان های ترسناک زیادی در مورد نویسندگان وجود دارد که متهم به استفاده نادرست از AI هستند. از نویسندگان غیرداستانی که برای نقل قول های مردانه به کتاب ها فراخوانده می شوند، قبل از اینکه به قفسه ها بر روی ادعاهای AI، خوانندگان و ناشران به طور یکسان ضربه بزنند، لغو می شوند."
+    "en": "It’s clear that AI is changing the way we work—but what isn’t clear is if it is actually making us more productive , and what is lost as a result. For its November report, Gallup polled 21,648 U.S. employees and found that while artificial intelligence helps…",
+    "fa": "روشن است که AI در حال تغییر نحوه کار ما است، اما آنچه روشن نیست این است که آیا واقعا ما را مولد تر می کند و آنچه که در نتیجه از دست رفته است. در گزارش ماه نوامبر، گالوپ 21648 کارمند آمریکایی را مورد نظرسنجی قرار داد و دریافت که در حالی که هوش مصنوعی به ..."
    }
   },
   {
    "id": "ma24",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/",
-   "published": "2026-12-02T21:12:13+00:00",
+   "link": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/",
+   "published": "2026-12-03T22:36:59+00:00",
    "title": {
-    "en": "Bernie Sanders declared AI a national emergency, a power only the president has. It’s a preview of what Democrats plan for 2027",
-    "fa": "برنی سندرز اعلام کرد که هوش مصنوعی یک وضعیت اضطراری ملی است، قدرتی که تنها رئیس جمهور دارد. پیش نمایش آنچه دموکرات ها برای 2027 برنامه ریزی می کنند"
+    "en": "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin",
+    "fa": "مدیر عامل Coinbase Code Red را اعلام کرد: آنچه شما باید در مورد هشدار NSA، Anthropic و Bitcoin بدانید"
    },
    "summary": {
-    "en": "The Vermont senator wants advanced AI paused and superintelligence banned, and he’ll have a Senate majority behind him when he tries again in January.",
-    "fa": "سناتور ورمونت می خواهد هوش مصنوعی پیشرفته متوقف شود و ابرهوشمندی ممنوع شود و او در ماه ژانویه یک اکثریت سنا در پشت او خواهد داشت."
+    "en": "Here is a plain English guide to the fears engulfing Bitcoin in the wake of new announcements from Anthropic and other tech giants.",
+    "fa": "در اینجا یک راهنمای ساده انگلیسی برای ترس از غرق شدن بیت کوین در پی اعلامیه های جدید از Anthropic و دیگر غول های تکنولوژی است."
    }
   },
   {
    "id": "ma25",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91650069/thousand-ai-agents-can-still-make-a-stupid-company",
-   "published": "2026-12-02T20:57:05+00:00",
+   "link": "https://www.fastcompany.com/91652748/relational-intelligence-tech-5-questions",
+   "published": "2026-12-03T22:30:00+00:00",
    "title": {
-    "en": "A thousand smart AI agents can still add up to a clueless company",
-    "fa": "هزاران عامل هوشمند AI هنوز هم می توانند به یک شرکت بدون سرنخ اضافه کنند"
+    "en": "If you can honestly say yes to these 5 questions, your relational intelligence is higher than you think",
+    "fa": "اگر شما صادقانه می توانید با این 5 سوال بله بگویید، هوش ارتباطی شما بالاتر از چیزی است که فکر می کنید شما فکر می کنید"
    },
    "summary": {
-    "en": "Management is considered a social science. And to a considerable extent, management practices follow the same dynamics as other social phenomena, such as fashion. Besides my teaching activity at IE University , I also give conferences, and I can see to what…",
-    "fa": "مدیریت یک علم اجتماعی محسوب می شود. و تا حد زیادی، شیوه های مدیریت همان پویایی را به عنوان پدیده های اجتماعی دیگر مانند مد دنبال می کنند. علاوه بر فعالیت تدریس من در دانشگاه IE، من همچنین کنفرانس ها را ارائه می دهم و می توانم ببینم که چه..."
+    "en": "Workplace drama has been around since the first two humans disagreed about how to get something done. Add deadlines, competing personalities, and a boss who thinks listening is optional, and you’ve got the ingredients for another exhausting week. But I feel…",
+    "fa": "درام محل کار از زمانی که دو انسان اول در مورد چگونگی انجام کاری اختلاف نظر داشتند. اضافه کردن مهلت، شخصیت های رقابتی و یک رئیس که فکر می کند گوش دادن اختیاری است و شما مواد تشکیل دهنده برای یک هفته کامل دیگر. اما احساس می کنم ..."
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/02/peloton-cto-on-ai-into-workouts-connected-fitness/",
-   "published": "2026-12-02T19:50:03+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91651898/mysterious-statements-from-the-internet-security-community-show-the-race-to-re-think-cryptography-needs-to-accelerate",
+   "published": "2026-12-03T22:00:00+00:00",
    "title": {
-    "en": "Peloton’s CTO is bringing more AI into workouts—and the connected fitness company’s workplace",
-    "fa": "Peloton’s CTO هوش مصنوعی بیشتری را در تمرینات ایجاد می کند – و شرکت تناسب اندام متصل"
+    "en": "Mysterious statements from the internet security community show the race to rethink cryptography needs to accelerate",
+    "fa": "بیانیه های مرموز از جامعه امنیت اینترنت نشان می دهد که مسابقه برای تجدید نظر رمزنگاری نیاز به سرعت"
    },
    "summary": {
-    "en": "Peloton CTO Francis Shanahan says his core focus is to integrate AI into workouts and also day-to-day workflows to support software development and new features.",
-    "fa": "پلئوتون CTO فرانسیس شاناهان می گوید تمرکز اصلی او ادغام AI در تمرینات و همچنین جریان های کاری روزانه برای حمایت از توسعه نرم افزار و ویژگی های جدید است."
+    "en": "Imagine having to change the locks on millions of doors before someone finishes building a machine that can open them. You’ve got several years to do it, or so you think. Then another innovation comes along that could help people figure out how to pick some…",
+    "fa": "تصور کنید که مجبور به تغییر قفل ها در میلیون ها درب قبل از اینکه کسی ساخت ماشینی را که بتواند آن ها را باز کند. شما چندین سال وقت دارید تا این کار را انجام دهید یا بنابراین فکر می کنید. سپس نوآوری دیگری همراه است که می تواند به مردم کمک کند تا چگونگی انتخاب برخی ..."
    }
   },
   {
    "id": "ma27",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
+   "link": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
    "published": "",
    "title": {
-    "en": "How federal leaders can help unlock US defense manufacturing",
-    "fa": "چگونه رهبران فدرال می توانند به باز کردن تولید دفاعی آمریکا کمک کنند"
+    "en": "Not too big or too small: The Goldilocks level for rewiring government",
+    "fa": "نه بیش از حد بزرگ و نه خیلی کوچک: سطح Goldilocks برای بازسازی دولت"
    },
    "summary": {
-    "en": "A survey of 150 US defense suppliers reveals how government and industry can work together to achieve the production levels required to meet surging demand.",
-    "fa": "یک نظرسنجی از 150 تامین کننده دفاعی آمریکا نشان می دهد که چگونه دولت و صنعت می توانند با هم کار کنند تا به سطح تولید مورد نیاز برای پاسخگویی به تقاضا برسند."
+    "en": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
+    "fa": "کلید مقیاس سازی تحولات دیجیتال دولت ممکن است در انتخاب واحد مناسب تغییر دروغ بگوید: دامنه های نهایی به پایان برسد به جای موارد استفاده فردی یا کل سازمان ها."
    }
   },
   {
    "id": "ma28",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+   "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
    "published": "",
    "title": {
-    "en": "The AI value gap: Adoption everywhere, value still emerging",
-    "fa": "شکاف ارزش AI: پذیرش در همه جا، ارزش هنوز در حال ظهور است"
+    "en": "AI is changing the way consumers shop. Are CMOs ready?",
+    "fa": "AI در حال تغییر نحوه خرید مشتریان است. آیا CMO ها آماده هستند؟"
    },
    "summary": {
-    "en": "AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing that gap requires more than deploying new technology: organizations need to rethink how they operate to convert AI investments into measurable, lasting value.",
-    "fa": "پذیرش AI گسترده است، اما تاثیر آن هنوز در بسیاری از درآمد شرکت ها ظاهر نشده است. بستن این شکاف نیازمند بیش از استقرار تکنولوژی جدید است: سازمان ها باید تجدید نظر کنند که چگونه برای تبدیل سرمایه گذاری های AI به ارزش قابل اندازه گیری و پایدار کار می کنند."
+    "en": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap.",
+    "fa": "عصر بازاریابی کمپین محور به سرعت منسوخ می شود، اما کمتر از 10 درصد از عملکردهای بازاریابی، کار خود را برای ادامه سرعت بازسازی کرده اند. پنج قابلیت می تواند به CMO ها کمک کند تا شکاف را ببندند."
    }
   },
   {
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+   "link": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
    "published": "",
    "title": {
-    "en": "Agentic supply chain: A new operating model for a volatile world",
-    "fa": "زنجیره تامین نمایندگی: یک مدل عملیاتی جدید برای یک جهان فرار"
+    "en": "Insurance’s moonshot: Automated, end-to-end claims processing",
+    "fa": "نقشه ماه بیمه: ادعاهای خودکار و نهایی"
    },
    "summary": {
-    "en": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.",
-    "fa": "انعطاف پذیری به معنای قرمز بودن در همه جا نیست. رهبران می توانند عملیات هسته ای را ضعیف نگه دارند، حرکت های ساختاری را برای هدف قرار دادن بزرگ ترین ریسک ها ایجاد کنند و از عوامل هوش مصنوعی برای اقدام قبل از سقوط استفاده کنند."
+    "en": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
+    "fa": "مدیر عامل و بنیانگذار شرکت جاستین لوئیس و مابر در مورد چگونگی حرکت AI می تواند مرز کارآمد در ادعاهای و دستیابی به یک هدف طولانی مدت فکر می کنم غیر ممکن است."
    }
   },
   {
    "id": "tr30",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-   "published": "2026-12-03T00:58:23+00:00",
+   "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+   "published": "2026-12-04T02:48:30+00:00",
    "title": {
-    "en": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-    "fa": "وکیل Nvidia Teter شهادت مظنون جاسوسی چینی از مدیر عامل Jensen Huang برای کار: Meeks"
+    "en": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+    "fa": "Moody's Downrates Nike در چرخش طولانی مدت، جریان نقدینگی ضعیف"
    },
    "summary": {
-    "en": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
-    "fa": "هوانگ، مدیر عامل برجسته شرکت در خط مقدم مسابقه جهانی AI، قرار است روز پنجشنبه قبل از کمیته بانکداری سنا به طور عمومی شهادت دهد."
+    "en": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
+    "fa": "Moody's cut Nike رتبه بندی قدیمی نا امن به A3 از A2 و چشم انداز خود را منفی نگه داشته، با اشاره به چرخش طولانی و فشار در چین بزرگ."
    }
   },
   {
    "id": "tr31",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-   "published": "2026-12-03T00:39:07+00:00",
+   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "published": "2026-12-04T02:13:48+00:00",
    "title": {
-    "en": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-    "fa": "دولت ترامپ اولین تعریف را برای غذاهای فرآوری شده پیشنهاد می کند، قوانین ناهار مدارس جدید"
+    "en": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "fa": "مدیر عامل راه اندازی ربات، مایک لیلانک، بنیانگذار را پس از بحث در مورد وام $4.6M $ آتش سوزی"
    },
    "summary": {
-    "en": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
-    "fa": "HHS و USDA اولین تعریف تحقیقات یکنواخت فدرال را برای غذاهای فوق العاده فرآوری شده پیشنهاد کردند."
+    "en": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+    "fa": "Sankaet Pathak، مدیر عامل بنیاد، مایک لیلانک، پس از LeBlanc، او را برای بازپرداخت یک وام $4.6 میلیون دلاری که راه اندازی شده به Pathak، منابع به CNBC گفت، اخراج کرد."
    }
   },
   {
    "id": "tr32",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
-   "published": "2026-12-02T23:07:51+00:00",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "published": "2026-12-04T01:57:58+00:00",
    "title": {
-    "en": "Berkshire Hathaway faces its future without Buffett",
-    "fa": "Berkshire Hathaway با آینده خود بدون بافت روبرو می شود"
+    "en": "Jensen Huang testimony shows national security commitment, Nvidia says",
+    "fa": "جینسن شهادت هوانگ نشان دهنده تعهد امنیت ملی، Nvidia می گوید"
    },
    "summary": {
-    "en": "Greg Abel must chart a path forward for the $1.2tn conglomerate while preserving its distinctive investment culture",
-    "fa": "گرگ آبل باید مسیری را برای شرکت سرمایه گذاری 1.2tn در حالی که فرهنگ سرمایه گذاری متمایز خود را حفظ کند، نشان دهد."
+    "en": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+    "fa": "Nvidia گفت که شهادت سنا جنسن هوانگ تاکید بر تعهد شرکت به امنیت ملی و رهبری فناوری ایالات متحده."
    }
   },
   {
    "id": "tr33",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-   "published": "2026-12-02T22:19:50+00:00",
+   "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
+   "published": "2026-12-04T01:02:35+00:00",
    "title": {
-    "en": "Trump administration blames contractor L3Harris for huge air traffic outage",
-    "fa": "دولت ترامپ پیمانکاران L3Harris را برای قطع ترافیک هوایی بزرگ مقصر می داند"
+    "en": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+    "fa": "شش لحظه مهم از شهادت مجلس سنای Nvidia"
    },
    "summary": {
-    "en": "Transportation secretary excoriated by lawmakers for failing to properly manage modernisation work while seeking extra funding",
-    "fa": "وزیر حمل و نقل توسط قانونگذاران برای عدم مدیریت صحیح کار مدرن سازی در حالی که به دنبال بودجه اضافی"
+    "en": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
+    "fa": "قانونگذاران از مدیر فنی در مورد روابط عاشقانه و پیامدهای امنیت ملی خود بازجویی می کنند"
    }
   },
   {
    "id": "tr34",
    "section": "trade",
-   "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
-   "published": "2026-12-02T15:48:04+00:00",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+   "published": "2026-12-04T00:15:31+00:00",
    "title": {
-    "en": "Dollar Tree feels weight of tighter trucking market, fuel costs",
-    "fa": "دلار دلار درخت احساس وزن بازار سخت تر کامیون، هزینه سوخت"
+    "en": "OpenAI and Anthropic disclosures triggered US encryption warning",
+    "fa": "افشای OpenAI و Anthropic باعث هشدار رمزگذاری آمریکا شد"
    },
    "summary": {
-    "en": "The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.",
-    "fa": "خرده فروش هزینه های حمل و نقل بالاتر را به چالشی با توجه به عزیز رانندگان و تغییر نرخ قرارداد پیدا کرده است."
+    "en": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+    "fa": "کشف ها نشان می دهند که این تکنولوژی زودتر از پیش بینی های پیش بینی شده از هوش مصنوعی تهدید خواهد شد."
    }
   },
   {
    "id": "tr35",
    "section": "trade",
-   "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
-   "published": "2026-12-02T15:16:00+00:00",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
+   "published": "2026-12-04T00:04:38+00:00",
    "title": {
-    "en": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
-    "fa": "La-Z-Boy هدف مالی 2028 برای تعمیر توزیع"
+    "en": "Tesla chair points to ‘progress’ on SpaceX merger",
+    "fa": "صندلی تسلا به \"پیشرفت\" در ادغام اسپیس ایکس اشاره می کند"
    },
    "summary": {
-    "en": "The furniture maker is consolidating 15 facilities into three centralized hubs, scheduled to open by next April.",
-    "fa": "سازنده مبلمان در حال ادغام 15 امکانات به سه قطب متمرکز است که قرار است تا آوریل آینده باز شود."
+    "en": "Robyn Denholm cautions that there is no ‘guarantee’ the deal will succeed",
+    "fa": "Robyn Denholm هشدار می دهد که هیچ \"توافق\" وجود ندارد"
    }
   },
   {
    "id": "tr36",
    "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
-   "published": "2026-11-30T00:00:00+00:00",
+   "source": "Supply Chain Dive",
+   "link": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+   "published": "2026-12-03T21:02:00+00:00",
    "title": {
-    "en": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
-    "fa": "آلمان 150 هزار یورو برای ترویج تجارت کشاورزی امن در کشورهای در حال توسعه کمک می کند"
+    "en": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+    "fa": "Shein با 100M FTC حل و فصل بیش از زنجیره تامین، ادعاهای پنبه-origin"
    },
    "summary": {
-    "en": "Germany is contributing EUR 150,000 (approximately CHF 140,000) to the Standards and Trade Development Facility (STDF) in 2026, through the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH). The funding will help developing and…",
-    "fa": "آلمان در سال 2026، از طریق وزارت کشاورزی فدرال، غذا و هویت منطقه ای (BMLEH) به 150 هزار یورو کمک می کند. بودجه به توسعه و ..."
+    "en": "The agency alleged the e-commerce company deceptively marketed certain products as meeting responsible sourcing thresholds, among other violations.",
+    "fa": "این آژانس ادعا کرد که شرکت تجارت الکترونیک به طور فریبنده محصولات خاصی را به عنوان ملاقات با آستانه های منابع مسئول، در میان سایر موارد، به بازار عرضه می کند."
    }
   },
   {
    "id": "tr37",
    "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
-   "published": "2026-11-30T00:00:00+00:00",
+   "source": "Supply Chain Dive",
+   "link": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+   "published": "2026-12-03T14:53:38+00:00",
    "title": {
-    "en": "Director-General urges members to turn engagement into results ahead of next Ministerial",
-    "fa": "مدیر کل از اعضا می خواهد تا تعامل را به نتایج پیش از وزیر بعدی تبدیل کنند"
+    "en": "Paper, plastic groups respond to new tariff proposal",
+    "fa": "مقاله، گروه های پلاستیکی به پیشنهاد تعرفه جدید پاسخ می دهند"
    },
    "summary": {
-    "en": "WTO Director-General Ngozi Okonjo-Iweala called on members to use 2027 to restore momentum to WTO negotiations and put the organization on a credible path towards outcomes at the 15th Ministerial Conference (MC15) due to take place in 2028, warning that…",
-    "fa": "مدیر سازمان تجارت جهانی Ngozi Okonjo-Iweala از اعضا خواست تا از 2027 برای بازگرداندن حرکت به مذاکرات سازمان تجارت جهانی استفاده کنند و سازمان را در مسیر معتبر به سمت نتایج در کنفرانس وزیران 15 (MC15) قرار دهند و هشدار دهند که ..."
+    "en": "While applauding the administration’s approach, the Plastics Industry Association and American Forest & Paper Association call for cautious trade measures.",
+    "fa": "در حالی که تشویق رویکرد دولت، انجمن صنعت پلاستیک و انجمن جنگل و کاغذ آمریکا خواستار اقدامات تجاری محتاطانه هستند."
    }
   },
   {
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/business-deals/japan-s-yanmar-buys-norwegian-equipment-maker-in-bid-to-grow-fish-farming",
+   "link": "https://asia.nikkei.com/spotlight/comment/south-korea-s-rise-poses-a-question-can-japan-accept-an-equal-partner",
    "published": "",
    "title": {
-    "en": "Japan's Yanmar buys Norwegian equipment maker in bid to grow fish farming",
-    "fa": "یامار ژاپن تجهیزات نروژی را برای رشد کشاورزی ماهی خریداری می کند"
+    "en": "South Korea's rise poses a question: Can Japan accept an equal partner?",
+    "fa": "افزایش کره جنوبی یک سوال است: آیا ژاپن می تواند یک شریک برابر را بپذیرد؟"
    },
    "summary": {
     "en": "",
@@ -793,11 +793,11 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/tech/semiconductors/nissan-chemical-to-make-materials-in-china-for-local-chip-production",
+   "link": "https://asia.nikkei.com/spotlight/supply-chain/china-s-carbide-cutting-tool-exports-to-japan-double-amid-tungsten-curbs",
    "published": "",
    "title": {
-    "en": "Nissan Chemical to make materials in China for local chip production",
-    "fa": "نیسان شیمی برای ساخت مواد در چین برای تولید تراشه محلی"
+    "en": "China's carbide cutting tool exports to Japan double amid tungsten curbs",
+    "fa": "صادرات مواد معدنی چین به ژاپن دو برابر در میان محدودیت های تنگستن"
    },
    "summary": {
     "en": "",
