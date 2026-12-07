@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T10:47:35+00:00",
- "date": "2026-12-06",
+ "generated_at": "2026-12-07T12:00:28+00:00",
+ "date": "2026-12-07",
  "translated": true,
  "translator": "argos",
  "translator_error": "",
@@ -53,7 +53,7 @@
    "section": "economy",
    "source": "The Economist",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "dropped": 0,
    "error": ""
   },
@@ -173,7 +173,7 @@
    "section": "management",
    "source": "McKinsey",
    "ok": true,
-   "count": 3,
+   "count": 0,
    "dropped": 0,
    "error": ""
   },
@@ -222,125 +222,140 @@
   {
    "id": "ec1",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
-   "published": "2026-12-06T10:30:00+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T11:56:44+00:00",
    "title": {
-    "en": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
-    "fa": "بارومتر مورد علاقه بازار اشتباه است و سهام هنوز هم بسیار گران است"
+    "en": "New 23-hour-a-day Wall Street trading kicks off",
+    "fa": "خرید جدید 23 ساعته وال استریت"
    },
    "summary": {
-    "en": "Earnings over the next year are perhaps less relevant to stock prices, at least in tech, than they’ve been since 2000.",
-    "fa": "کسب درآمد در طول سال آینده ممکن است کمتر مربوط به قیمت سهام، حداقل در تکنولوژی، از سال 2000 بوده است."
+    "en": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+    "fa": "سرمایه گذاران در مراکز مالی کلیدی آسیایی اکنون می توانند به راحتی سهام آمریکا را در طول روز کاری خود معامله کنند."
    }
   },
   {
    "id": "ec2",
    "section": "economy",
    "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
-   "published": "2026-12-06T10:30:00+00:00",
+   "link": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main",
+   "published": "2026-12-07T11:51:00+00:00",
    "title": {
-    "en": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
-    "fa": "سهام تمام شب را باز خواهد کرد. معامله گران قصد دارند تا صبح صبر کنند."
+    "en": "Glencore Lifts Earnings View for Trading Unit on Boost from Volatile Energy Market",
+    "fa": "Glencore Liftss Earnings View for Commerce Unit for Boost از بازار انرژی Volatile"
    },
    "summary": {
-    "en": "U.S. markets are taking a big step toward round-the-clock operations this weekend. Many traders are taking it slow.",
-    "fa": "بازارهای ایالات متحده در حال انجام یک گام بزرگ به سمت عملیات شبانه در این هفته هستند. بسیاری از معامله گران آن را آهسته می کنند."
+    "en": "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion.",
+    "fa": "معدنچی گفت که اکنون انتظار دارد که درآمد کامل سال از بخش بازاریابی و تجارت خود به بیش از 5.5 میلیارد دلار برسد که پیش از این 5 میلیارد دلار انتظار داشته باشد."
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html",
-   "published": "2026-12-06T10:02:18+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
+   "published": "2026-12-07T11:44:00+00:00",
    "title": {
-    "en": "My Boss Is Telling Me When to Use My P.T.O.",
-    "fa": "رئیسم به من می گوید که از P.T.O استفاده کنم."
+    "en": "Sterling’s Main Influences Likely U.S. Fed Rate Meeting, Global Risk Tone",
+    "fa": "تاثیر اصلی استرلینگ به طور مشابه نشست نرخ فدرال ایالات متحده، خطرات جهانی Tone"
    },
    "summary": {
-    "en": "Plus: Should I give a grad student my anti-uptalk talk?",
-    "fa": "علاوه بر این: آیا باید یک دانش آموز درجه ای را به سخنرانی ضد صحبت من بدهم؟"
+    "en": "Sterling rose against the dollar and Monex said the Federal Reserve’s interest rate meeting on Wednesday and wider risk sentiment could be the main drivers..",
+    "fa": "استرلینگ در برابر دلار افزایش یافت و مونکس گفت که نشست نرخ بهره فدرال رزرو در روز چهارشنبه و احساسات ریسک گسترده تر می تواند محرک اصلی باشد."
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html",
-   "published": "2026-12-06T10:01:02+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/albania-urges-review-of-allegations-over-ukraine-s-libya-attack",
+   "published": "2026-12-07T11:38:18+00:00",
    "title": {
-    "en": "Planning for a Retirement They Didn’t Think They’d Live to See",
-    "fa": "برنامه ریزی برای بازنشستگی آنها فکر نمی کردند زندگی می کنند تا ببینند"
+    "en": "Albania Urges Review of Allegations Over Ukraine’s Libya Attack",
+    "fa": "آلبانی به بررسی اتهامات مربوط به حمله لیبی اوکراین"
    },
    "summary": {
-    "en": "Medical advances have allowed people with some chronic illnesses, like cystic fibrosis, to extend their lives and consider retiring. Paying for it is a challenge.",
-    "fa": "پیشرفت های پزشکی به افراد مبتلا به برخی از بیماری های مزمن مانند فیبروز کیستیک اجازه می دهد تا زندگی خود را گسترش دهند و بازنشستگی را در نظر بگیرند. پرداخت برای آن یک چالش است."
+    "en": "Albania called for an independent international review of claims that link its territory to a Nov. 22 Ukrainian attack on Russian vessels at the eastern Libyan port of Behghazi.",
+    "fa": "آلبانی خواستار بررسی مستقل بین المللی از ادعاهای است که قلمرو خود را به یک حمله اوکراین به کشتی های روسی در بندر شرق لیبی از بهغازی پیوند می دهد."
    }
   },
   {
    "id": "ec5",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
-   "published": "2026-12-06T09:50:53+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/polymarket-betting-soldier-faces-gamble-at-insider-trading-trial",
+   "published": "2026-12-07T11:30:00+00:00",
    "title": {
-    "en": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
-    "fa": "Homebuilder در یک هفته ۱۹۲ میلیون پوند فروش می کند"
+    "en": "Polymarket-Betting Soldier Faces Gamble at Insider Trading Trial",
+    "fa": "بازی PolyMarket-Betting Soldier Faces در Trial"
    },
    "summary": {
-    "en": "Short sellers profited from a rout in UK homebuilders last week, as a series of company warnings and mounting concerns over the housing market weighed on the sector.",
-    "fa": "فروشندگان کوتاه در هفته گذشته از تخفیف در خانهسازان انگلستان سود بردند، به عنوان مجموعه ای از هشدارهای شرکت و نگرانی های فزاینده در مورد بازار مسکن در این بخش وزن داشت."
+    "en": "The first criminal prosecution of alleged insider trading using prediction markets is heading to the courtroom, and the outcome could determine if there will more cases like it in the future.",
+    "fa": "اولین تعقیب کیفری معاملات داخلی با استفاده از بازارهای پیش بینی به دادگاه می رود و نتیجه می تواند تعیین کند که آیا موارد بیشتری مانند آن در آینده وجود دارد."
    }
   },
   {
    "id": "ec6",
    "section": "economy",
    "source": "The Guardian",
-   "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-   "published": "2026-12-06T08:26:16+00:00",
+   "link": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+   "published": "2026-12-07T11:28:26+00:00",
    "title": {
-    "en": "British businessman released after 18 years’ imprisonment in Dubai",
-    "fa": "تاجر بریتانیایی پس از ۱۸ سال زندان در دبی آزاد شد"
+    "en": "UK housing market ‘subdued’ despite first monthly rise since June – business live",
+    "fa": "بازار مسکن انگلستان با وجود افزایش ماهانه اول از ماه ژوئن - کسب و کار زندگی می کند"
    },
    "summary": {
-    "en": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates…",
-    "fa": "رایان کورنلیوس، 72 ساله، پس از فشار از دولت بریتانیا و گروه سازمان ملل بر بازداشت خودسرانه اش، یک تاجر انگلیسی پس از 18 سال از زندان \"اربیتی\" در دبی آزاد شده است. رایان کورنلیوس، 72 ساله، در امارات متحده عربی بازداشت شد."
+    "en": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month The new 23-hour trading window for US stocks is proving painful for Nvidia. Shares in the chipmaking giant are down 1.3% at $136.98, as…",
+    "fa": "پوشش رولینگ از آخرین اخبار اقتصادی و مالی، به عنوان لویدز گزارش می دهد افزایش کوچک در قیمت خانه انگلستان در ماه گذشته پنجره جدید تجاری 23 ساعته برای سهام ایالات متحده برای Nvidia دردناک است. سهام در غول تراشه سازی 1.3% در $136.98 دلار است."
    }
   },
   {
    "id": "ec7",
    "section": "economy",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T07:34:17+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T10:47:52+00:00",
    "title": {
-    "en": "Two British men freed after 18 years in Dubai prison",
-    "fa": "دو مرد بریتانیایی پس از ۱۸ سال زندان دبی آزاد شدند"
+    "en": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "fa": "رئیس OpenAI می گوید که دولت آمریکا خواهان روابط نزدیک تری با شرکت های AI در مورد خطرات امنیتی است"
    },
    "summary": {
-    "en": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
-    "fa": "Ryan Cornelius و Charles Ridley در سال 2018 حکم زندان 10 ساله خود را تکمیل کردند، اما مقامات امارات متحده عربی بازداشت خود را تمدید کردند."
+    "en": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "fa": "این نظرات از طریق OpenAI و Anthropic بیان می کنند که مدل های AI آنها نقص در سیستم های امنیتی را پیدا کرده اند."
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
-   "published": "2026-12-06T05:07:05+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+   "published": "2026-12-07T10:03:01+00:00",
    "title": {
-    "en": "Australia House Auctions Struggle as Property Downturn Deepens",
-    "fa": "مزایده های خانه استرالیا به عنوان املاک Downturn Deepens مبارزه می کنند"
+    "en": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "fa": "همانطور که فدرال رزرو برای افزایش نرخ دوباره آماده می کند، بحث عمیق بیش از 2027 Pace"
    },
    "summary": {
-    "en": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
-    "fa": "بازار مسکن استرالیا همچنان به مبارزه ادامه داد و کمتر از نیمی از خانه ها برای پیدا کردن خریداران برای یک هفته چهار روزه به حراج گذاشته شدند و رکود املاک را تشدید کردند."
+    "en": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
+    "fa": "Kevin M. Warsh، رئیس فدرال رزرو، نسبت به به به اشتراک گذاری اولویت های سیاسی خود، عدم اطمینان در مورد استراتژی بانک مرکزی برای مهار تورم، انحراف یافته است."
    }
   },
   {
    "id": "ec9",
+   "section": "economy",
+   "source": "The Economist",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+   "published": "2026-12-06T18:19:02+00:00",
+   "title": {
+    "en": "The stock market has become impossible to value",
+    "fa": "بازار سهام برای ارزش گذاری غیر ممکن شده است"
+   },
+   "summary": {
+    "en": "Soaring earnings are confounding the usual gauges",
+    "fa": "درآمد حاصل از ارزیابی های معمول"
+   }
+  },
+  {
+   "id": "ec10",
    "section": "economy",
    "source": "Deutsche Welle",
    "link": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-bus-2091-rdf",
@@ -355,153 +370,138 @@
    }
   },
   {
-   "id": "ec10",
-   "section": "economy",
-   "source": "The Economist",
-   "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
-   "published": "2026-12-03T18:44:40+00:00",
-   "title": {
-    "en": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
-    "fa": "شهادت جنسن هوانگ پرسش های جدیدی را برای Nvidia مطرح می کند"
-   },
-   "summary": {
-    "en": "The tech boss failed to settle lawmakers’ doubts",
-    "fa": "رئیس تکنولوژی نتوانست تردیدهای قانونگذاران را حل کند"
-   }
-  },
-  {
    "id": "te11",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T10:17:43+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
+   "published": "2026-12-07T11:55:22+00:00",
    "title": {
-    "en": "Hits, misses and hidden gems - the games that made 2026",
-    "fa": "دانلود زیرنویس فارسی فیلم Hits, Lost and Hidden جواهرات – The Games That Made 2026"
+    "en": "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms",
+    "fa": "تسلا پایان مذاکرات را برای ترکیب با اسپیس ایکس، غیر قابل توافق"
    },
    "summary": {
-    "en": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-    "fa": "این ها بازی هایی هستند که توجه ما را به خود جلب کرده و درباره صنعت بازی های ویدئویی گسترده تر به ما گفته اند."
+    "en": "Tesla Inc. terminated discussions with SpaceX to merge after special committees of both companies were unable to agree on terms including a valuation.",
+    "fa": "شرکت تسلا بحث های خود را با اسپیس ایکس خاتمه داد تا پس از ادغام کمیته های ویژه هر دو شرکت نتوانستند در مورد شرایط از جمله ارزش گذاری توافق کنند."
    }
   },
   {
    "id": "te12",
    "section": "tech",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
-   "published": "2026-12-06T09:41:25+00:00",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video",
+   "published": "2026-12-07T11:49:07+00:00",
    "title": {
-    "en": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
-    "fa": "سری های مور چین 20 هزار GPU برای خوشه AI ارائه می دهد"
+    "en": "Nvidia’s Huang to Face More Lawmaker Questions as Crisis Deepens",
+    "fa": "Nvidia's Huang to Face More Lawmaker Questions as Crisis Deepens"
    },
    "summary": {
-    "en": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
-    "fa": "Moore Threads Technology Co گفت که تحویل 20 هزار واحد پردازش گرافیک را برای یک خوشه محاسباتی هوش مصنوعی، بزرگترین تحویل دسته ای آن برای چنین پروژه ای تکمیل کرده است."
+    "en": "Nvidia Chief Executive Officer Jensen Huang will head back to Washington this week for more questions on his role in the crisis engulfing his company, appearing in a classified session with the House Intelligence Committee Thursday. Nvidia also faces a…",
+    "fa": "مدیر اجرایی Nvidia Jensen Huang در این هفته به دلیل پرسش های بیشتر در مورد نقش او در بحران شرکت خود، در جلسه ای طبقه بندی شده با کمیته اطلاعات مجلس، به واشنگتن بازگشت. Nvidia همچنین با یک ..."
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
-   "published": "2026-12-06T05:35:14+00:00",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "published": "2026-12-07T11:21:08+00:00",
    "title": {
-    "en": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
-    "fa": "پلیس چین مسائل مربوط به داده های هوش مصنوعی را در بیش از 60 درصد از شرکت ها بررسی کرد"
+    "en": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "fa": "دانشمند ارشد OpenAI: \"ما باید یک نقطه توقف ایجاد کنیم\""
    },
    "summary": {
-    "en": "More than 60% of companies inspected by Chinese police had issues with the sourcing, labeling or use of artificial intelligence training data, exposing compliance gaps in the country’s AI industry.",
-    "fa": "بیش از 60 درصد از شرکت هایی که توسط پلیس چین مورد بررسی قرار گرفته اند، با برچسب گذاری، یا استفاده از داده های آموزش هوش مصنوعی، در معرض شکاف های انطباق در صنعت هوش مصنوعی این کشور مشکل داشتند."
+    "en": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that…",
+    "fa": "هر بار که با دانشمند ارشد OpenAI، Jakub Pachocki صحبت می کنم، به نظر می رسد او نسبت به زمان قبل نگران آینده است. سناریویی که من بیشتر نگران آن هستم این است که وارد مسابقه تسلیحاتی بر روی AI خواهیم شد، او سه شنبه گذشته به من گفت. من نگران این هستم ..."
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "published": "2026-12-05T22:49:05+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+   "published": "2026-12-07T10:01:55+00:00",
    "title": {
-    "en": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "fa": "فضای هنری بروکلین پس از میزبانی جشن تعطیلات پالانیر با بازگشت روبرو می شود"
+    "en": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+    "fa": "Nvidia Chips و Wall Street Money: چگونه آسیای جنوب شرقی به یک مرکز A.I برای چین تبدیل شد"
    },
    "summary": {
-    "en": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And…",
-    "fa": "پیشگام آثار، یک مکان هنری غیر انتفاعی در Red Hook، بروکلین، با واکنش شدید روبرو است و مجبور به عذرخواهی پس از میزبانی مهمانی تعطیلات پالانویر است. ده ها هنرمند، از جمله ساکنانی مانند دی بیو، علیه آثار پیشگامانه صحبت کرده اند. و ..."
+    "en": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+    "fa": "ده ها پروژه مرکز داده در آسیای جنوب شرقی روابط عمیقی با چین دارند، از جمله بسیاری از پروژه های سرمایه گذاری آمریکا، تحلیل تایمز پیدا شده است."
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a?mod=rss_Technology",
-   "published": "2026-12-05T21:28:00+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+   "published": "2026-12-07T09:00:02+00:00",
    "title": {
-    "en": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
-    "fa": "دسترسی Anthropic و OpenAI Tighten پس از رمزگذاری تهدید"
+    "en": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+    "fa": "فراتر از تریلر اول Spider-Verse می پرسد که چه چیزی باعث می شود تاز یک قهرمان باشد."
    },
    "summary": {
-    "en": "The AI labs are accelerating a shift to new encryption standard and coordinating with U.S. officials after uncovering potential vulnerabilities in internet encryption.",
-    "fa": "آزمایشگاه های AI در حال تغییر به استاندارد رمزگذاری جدید و هماهنگی با مقامات ایالات متحده پس از کشف آسیب پذیری های بالقوه در رمزگذاری اینترنت هستند."
+    "en": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day…",
+    "fa": "اولین تریلر فیلم Spider-Man: Beyond the Spider-Verse وارد شده است و به جای تمرکز بر چندجهانی فیلم از مردان عنکبوتی، علاقه بیشتری به آنچه اتفاق می افتد زمانی که مایلز مورالس با خود ملاقات می کند، دارد. تریلر به دنبال یک تیزر در روز دیگر ..."
    }
   },
   {
    "id": "te16",
    "section": "tech",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T20:56:26+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T00:28:13+00:00",
    "title": {
-    "en": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "fa": "OpenAI و Anthropic می گویند که کشف آنها باعث هشدار رمزگذاری آمریکا شد"
+    "en": "India wants to be a chip powerhouse. What's standing in its way?",
+    "fa": "هند می خواهد یک نیروگاه تراشه باشد. چه چیزی در راه خود ایستاده است؟"
    },
    "summary": {
-    "en": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-    "fa": "این دو شرکت می گویند که نقاط ضعف در سیستم های امنیتی را شناسایی کرده و این را به آژانس امنیت ملی اعلام کرده اند."
+    "en": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+    "fa": "علی رغم فشار دولت، گرفتن با تایوان یا کره جنوبی زمان می برد و کارشناسان را می گوید."
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-   "published": "2026-12-05T20:55:57+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_Technology",
+   "published": "2026-12-07T00:00:00+00:00",
    "title": {
-    "en": "Yo, one of the most pointless apps ever, is back",
-    "fa": "یو، یکی از بی اهمیت ترین برنامه ها تا به حال، بازگشته است."
+    "en": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+    "fa": "بازگشت کنندگان بیت کوین به دفاع از ساحل Amid Fears of AI-Powered Attack"
    },
    "summary": {
-    "en": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added…",
-    "fa": "یک دهه پس از آن که در ابتدا بسته شد، یو باز می گردد. در سال 2014، یکی از برنامه های پاک کننده ای که تا به حال ساخته شده، یو، عرضه شد. این به شما اجازه می دهد یک \"yo\" را به یک دوست ارسال کنید - به معنای واقعی کلمه \"yo\" - و سپس آنها می توانند یک به عقب ارسال کنند. این بود. در نهایت اضافه کرد ..."
+    "en": "AI breakthroughs have set off an urgent effort to reinforce bitcoin—and the many other digital currencies that rely on similar technology—before it’s too late.",
+    "fa": "پیشرفت های AI تلاش فوری برای تقویت بیت کوین و بسیاری از ارزهای دیجیتال دیگر را که به تکنولوژی مشابه متکی هستند، قبل از اینکه خیلی دیر شود، انجام داده اند."
    }
   },
   {
    "id": "te18",
    "section": "tech",
    "source": "Ars Technica",
-   "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-   "published": "2026-12-05T20:24:32+00:00",
+   "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+   "published": "2026-12-06T17:29:12+00:00",
    "title": {
-    "en": "US official: China tested a new kind of space weapon nobody else has",
-    "fa": "مقام رسمی آمریکا: چین نوع جدیدی از سلاح فضایی را آزمایش کرد که هیچ کس دیگری آن را ندارد."
+    "en": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+    "fa": "دانلود فیلم های Vought Rising در CCXP برزیل"
    },
    "summary": {
-    "en": "\"China appears to have done something the United States has not done.\"",
-    "fa": "به نظر می رسد چین کاری را انجام داده که آمریکا انجام نداده است.»"
+    "en": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+    "fa": "ما شما را از ابزارهای نظامی به نماد رفاه تبدیل خواهیم کرد.»"
    }
   },
   {
    "id": "te19",
    "section": "tech",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-   "published": "2026-12-05T13:49:59+00:00",
+   "link": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+   "published": "2026-12-06T16:24:50+00:00",
    "title": {
-    "en": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-    "fa": "دستورالعمل های غیر معمول کمک می کند تا کتابفروشان استفاده شوند، سوالات بالا بردن در مورد آموزش مدل A.I."
+    "en": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+    "fa": "جیمز راسل دیه او تکنولوژی را در پشت دیسک های Compact ایجاد کرد."
    },
    "summary": {
-    "en": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-    "fa": "این دستورها برای فروشندگان یک باد است، اما برخی گمان می کنند که از کتاب هایشان برای آموزش مدل های هوش مصنوعی که به عنوان تهدیدی برای معیشت خود می بینند، استفاده می شود."
+    "en": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+    "fa": "او ایده رمزگذاری دیجیتال نوری را درک کرد و اولین دستگاه را ساخت، اما هرگز اعتبار دریافت نکرد و یا به شیوه سود. او 95 ساله بود."
    }
   },
   {
@@ -522,230 +522,200 @@
   {
    "id": "ma21",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/06/hinge-ceo-jackie-jantos-blocks-three-hours-a-week-ai-learning-company-wide-future-of-work/",
-   "published": "2026-12-06T10:00:00+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative",
+   "published": "2026-12-07T11:07:00+00:00",
    "title": {
-    "en": "Hinge CEO blocks 3 hours a week on the company’s calendars to experiment with AI—and says non-stop learning is key to getting ahead",
-    "fa": "مدیر عامل شرکت Hinge 3 ساعت در هفته بر روی تقویم های شرکت برای آزمایش با AI مسدود می کند و می گوید یادگیری بدون توقف کلید پیشرفت است."
+    "en": "Want AI without the environmental cost? These chatbots offer an alternative",
+    "fa": "آیا AI بدون هزینه زیست محیطی می خواهد؟ این chatbots یک جایگزین ارائه می دهد"
    },
    "summary": {
-    "en": "After building a career at Coca-Cola, Spotify, and Hinge, Jackie Jantos says continuous learning is key to career success—and keeping up with AI.",
-    "fa": "پس از ساخت یک حرفه در Coca-Cola، Spotify و Hinge، جکی Jantos می گوید یادگیری مداوم کلید موفقیت شغلی است و با AI همراه است."
+    "en": "If you need to use AI but don’t like the environmental impact—or the risk that your data might not be private—there are a growing number of alternatives to ChatGPT and Claude. One of them, Toyboat , grew out of the frustration that Dan Knights, a University…",
+    "fa": "اگر شما نیاز به استفاده از AI دارید، اما اثرات زیست محیطی را دوست نداشته باشید – یا خطر اینکه داده های شما خصوصی نباشد – گزینه های زیادی برای ChatGPT و کلود وجود دارد. یکی از آنها، قایق اسباب بازی، از ناامیدی که دن نایتز، یک دانشگاه بزرگ شده است."
    }
   },
   {
    "id": "ma22",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91653390/offices-are-finally-half-full-again-workers",
-   "published": "2026-12-06T09:30:00+00:00",
+   "link": "https://www.fastcompany.com/91650448/toy-makers-face-impossible-holiday-math",
+   "published": "2026-12-07T11:00:00+00:00",
    "title": {
-    "en": "Offices are finally half full again. Workers are using them in a way employers didn’t expect",
-    "fa": "دفترها در نهایت دوباره نصف شده اند. کارگران از آنها به گونه ای استفاده می کنند که کارفرمایان انتظار نداشتند."
+    "en": "Toy makers face impossible holiday math: higher costs, lower prices",
+    "fa": "سازندگان اسباب بازی با ریاضیات تعطیلات غیر ممکن مواجه هستند: هزینه های بالاتر، قیمت پایین"
    },
    "summary": {
-    "en": "Employers who’ve required staff to spend more in-person time at work may have generated some employee unhappiness over reduced flexibility , but they’ve also attained considerable results from the effort. Among those achievements were pushing occupancy rates…",
-    "fa": "کارفرمایانی که به کارکنان نیاز دارند تا زمان بیشتری را در محل کار سپری کنند، ممکن است برخی از ناراحتی کارکنان را نسبت به کاهش انعطاف پذیری ایجاد کرده باشند، اما نتایج قابل توجهی از تلاش به دست آورده اند. در میان این دستاوردهای، نرخ های اشغالگری را در پی داشت..."
+    "en": "Walk into a big box store this holiday season and you’ll find aisles of cheap toys. At Target, you’ll find a Barbie collectible figure , a mini animal from the Littlest Pet Shop , and a Disney plush toy for $6 or less. At Walmart, a Hot Wheels car is $1.28…",
+    "fa": "در این فصل تعطیلات به یک فروشگاه بزرگ بروید و اسباب بازی های ارزان قیمت را پیدا خواهید کرد. در هدف، شما یک عدد جمع آوری شده باربی، یک حیوان کوچک از فروشگاه Littlest Pet، و یک اسباب بازی دیزنی پلاس برای $ 6 یا کمتر پیدا کنید. در Walmart، یک ماشین چرخ داغ 1.28 دلار است."
    }
   },
   {
    "id": "ma23",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/06/mlb-team-owners-2-45-billion-contracts-13-3-billion-never-again/",
-   "published": "2026-12-06T09:00:00+00:00",
+   "link": "https://fortune.com/2026/12/07/ai-encryption-threat-akamai-ceo-tom-leighton/",
+   "published": "2026-12-07T10:38:38+00:00",
    "title": {
-    "en": "MLB team owners committed nearly $2.45 billion in contracts this offseason. They’re risking $13.3 billion to make it never happen again",
-    "fa": "صاحبان تیم MLB تقریبا 2.45 میلیارد دلار در قرارداد این فصل متعهد هستند. آنها در معرض خطر 13.3 میلیارد دلار قرار دارند تا دوباره اتفاق نیفتد."
+    "en": "Rushing to patch for AI’s encryption threat could backfire, Akamai’s CEO warns",
+    "fa": "افزایش پچ برای تهدید رمزگذاری AI می تواند به آتش بازگردد، مدیر عامل Akamai هشدار می دهد"
    },
    "summary": {
-    "en": "The echoes of 1994 carry into 2026—with team owners and players back at odds over a salary cap in the MLB.",
-    "fa": "اکوs of 1994 به 2026 - با صاحبان تیم و بازیکنان بازگشت به شانس بیش از یک کلاه حقوق و دستمزد در MLB."
+    "en": "Also: All the news and watercooler chat from Fortune.",
+    "fa": "همچنین: تمام اخبار و چت های Watercooler از Fortune"
    }
   },
   {
    "id": "ma24",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91653381/fbi-cia-missing-jensen-huangs-espionage-probe-congress",
-   "published": "2026-12-06T09:00:00+00:00",
+   "link": "https://www.fastcompany.com/91631727/ai-can-do-more-than-make-people-more-productive-it-can-turn-workers-into-owners-technology-ai-employee-ownership",
+   "published": "2026-12-07T10:35:00+00:00",
    "title": {
-    "en": "Why are the FBI and CIA missing from Jensen Huang’s espionage probe? A counterintelligence expert weighs in",
-    "fa": "چرا FBI و CIA از تحقیقات جاسوسی جنسن هوانگ گم شده اند؟ یک متخصص ضد هوش در وزن"
+    "en": "AI can do more than make people more productive. It can turn workers into owners",
+    "fa": "هوش مصنوعی می تواند بیش از این عمل کند که مردم را کارآمدتر کند. می تواند کارگران را به صاحبان تبدیل کند"
    },
    "summary": {
-    "en": "The hearings in Congress focusing on chip giant Nvidia and the actions of its leader, Jensen Huang , have revolved around smuggling, sex and spying, all related to advanced Nvidia chips and how China may have procured them. But what is being overlooked in…",
-    "fa": "شنوایی در کنگره با تمرکز بر غول تراشه Nvidia و اقدامات رهبر آن، Jensen Huang، حول قاچاق، رابطه جنسی و جاسوسی، همه چیز مربوط به تراشه های پیشرفته Nvidia و اینکه چگونه چین ممکن است آنها را خریداری کرده است، متمرکز شده است. اما آنچه در ..."
+    "en": "The debate about AI and work tends to focus on one question: How many jobs will AI eliminate? There’s no doubt artificial intelligence will change the way we work. But job loss is not the only possible path. Even as we talk about keeping “humans in the loop,”…",
+    "fa": "بحث در مورد AI و کار تمایل به تمرکز بر یک سوال دارد: هوش مصنوعی چند شغل را از بین می برد؟ شکی نیست که هوش مصنوعی شیوه کار ما را تغییر خواهد داد. اما از دست دادن شغل تنها راه ممکن نیست. همانطور که ما در مورد نگه داشتن \"انسان در حلقه\" صحبت می کنیم، ..."
    }
   },
   {
    "id": "ma25",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/06/glp-1-medicare-cost-oxford-economics-food-spending/",
-   "published": "2026-12-06T08:46:00+00:00",
+   "link": "https://fortune.com/2026/12/07/ai-agents-leverage-equity-oversight-stress-test/",
+   "published": "2026-12-07T10:30:00+00:00",
    "title": {
-    "en": "‘It’s already in our taxes’: GLP-1 drugs could cost Medicare $107 billion, three times the CBO’s estimate",
-    "fa": "\"این در حال حاضر در مالیات ما\": داروهای GLP-1 می توانند هزینه Medicare 107 میلیارد دلار، سه بار برآورد CBO را پرداخت کنند."
+    "en": "AI is leverage. Most companies are short on equity",
+    "fa": "AI اهرم است. اکثر شرکت ها در عدالت کوتاه هستند"
    },
    "summary": {
-    "en": "Oxford Economics projects nearly 60 million Americans on GLP-1s by 2030. Whether Medicare ever breaks even depends on how long patients stay on the drugs.",
-    "fa": "اقتصاد آکسفورد نزدیک به 60 میلیون آمریکایی را در GLP-1s تا سال 2030 انجام می دهد. این که آیا Medicare تا به حال استراحت می کند بستگی به این دارد که بیماران تا چه حد به مواد مخدر مبتلا می شوند."
+    "en": "Verification is the interest on AI leverage.",
+    "fa": "یکپارچه سازی علاقه به اهرم AI است."
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91651579/the-wellness-world-is-obsessed-with-the-vagus-nerve-should-you-be",
-   "published": "2026-12-06T07:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/07/music-industry-ai-paid-fairly/",
+   "published": "2026-12-07T09:07:11+00:00",
    "title": {
-    "en": "The wellness world is obsessed with the vagus nerve. Should you be?",
-    "fa": "جهان سلامتی با عصب واگ وسواس دارد. آیا باید باشید؟"
+    "en": "The music industry is slowly making peace with AI. It just wants to be paid fairly",
+    "fa": "صنعت موسیقی به آرامی با AI صلح می کند. فقط می خواهد پرداخت منصفانه"
    },
    "summary": {
-    "en": "The most powerful part of the body you might never have heard of, the vagus nerve, is made of around 200,000 nerve fibers. It runs from the brain stem to all the major internal organs, ferrying information to and fro around the rest of the body. It is also…",
-    "fa": "قدرتمندترین بخش بدن که ممکن است هرگز از آن نشنیده باشید، عصب واگ از حدود ۲۰۰ هزار فیبر عصبی ساخته شده است. این کار از مغز به تمام اندام های اصلی داخلی منجر می شود، اطلاعات را به و در اطراف بقیه بدن منتقل می کند. همچنین ..."
+    "en": "Generative AI is inundating users with cheap content, including AI-generated microdramas, feature films and songs.",
+    "fa": "AI Generative کاربران را با محتوای ارزان، از جمله microdramas تولید شده AI، فیلم ها و آهنگ ها، شگفت زده می کند."
    }
   },
   {
-   "id": "ma27",
-   "section": "management",
-   "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
-   "published": "",
+   "id": "tr27",
+   "section": "trade",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+   "published": "2026-12-07T11:45:34+00:00",
    "title": {
-    "en": "Reflections from COP31: For companies, ‘a practical shift to action’",
-    "fa": "انعکاس از COP31: برای شرکت ها، \"یک تغییر عملی به عمل\""
+    "en": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+    "fa": "گزارش شده است که توافق نامه 300 میلیون دلاری TikTok برای D.C Trump استفاده شده است."
    },
    "summary": {
-    "en": "The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean…",
-    "fa": "مذاکرات رسمی منجر به توافق نشد، اما کنفرانس کشورهای عضو سازمان ملل در آنتالیا پرونده تجاری را برای اقدامات اقلیمی برجسته کرد - چه بازگشت سه برابر در هزینه های سازگاری و یا به طور فزاینده ای تمیز است."
+    "en": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+    "fa": "گزارش شده است که پرداخت به حساب خدمات پارک ملی به عنوان قانون گذاران برای پاسخ بیش از صدها میلیون در کمک های مالی بسته نشده است."
    }
   },
   {
-   "id": "ma28",
-   "section": "management",
-   "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
-   "published": "",
+   "id": "tr28",
+   "section": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+   "published": "2026-12-07T11:38:12+00:00",
    "title": {
-    "en": "Heeding the call to serve: An interview with Doug Beck",
-    "fa": "درخواست خدمت: مصاحبه ای با داگ بک"
+    "en": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+    "fa": "سهام Nvidia 4٪ در تجارت پیش از بازار پس از تاخیر به گزارش فصلی سقوط می کند"
    },
    "summary": {
-    "en": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
-    "fa": "مدیر اجرایی سابق اپل، کهنه سرباز و مدیر واحد نوآوری دفاعی، در مورد رهبری خدمات محور، سوالات اساسی AI و چگونگی همکاری می تواند آینده آمریکا را شکل دهد."
+    "en": "Chipmaker’s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges",
+    "fa": "کاهش Chipmaker فشار بر سهام فناوری در اولین جلسه پیش از بازار برای مبادلات وال استریت"
    }
   },
   {
-   "id": "ma29",
-   "section": "management",
-   "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
-   "published": "",
+   "id": "tr29",
+   "section": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
+   "published": "2026-12-07T11:35:08+00:00",
    "title": {
-    "en": "Bridging the AI value gap",
-    "fa": "رفع شکاف ارزش AI"
+    "en": "Accenture fires Americas chief over relationship with employee",
+    "fa": "Accenture رئیس جمهور آمریکا را در رابطه با کارمند آتش می زند"
    },
    "summary": {
-    "en": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
-    "fa": "کمبود ارزش از AI یک مشکل تکنولوژی نیست – این یک عامل سازمانی است. رهبران کسب و کار باید از آزمایش های پراکنده به یک طراحی مجدد کامل از مدل عملیاتی خود دور شوند."
+    "en": "John Walsh forced out after 40-year career at the IT consulting group",
+    "fa": "جان والش پس از 40 سال کار در گروه مشاوره IT"
    }
   },
   {
    "id": "tr30",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-   "published": "2026-12-06T10:24:14+00:00",
+   "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+   "published": "2026-12-07T11:30:01+00:00",
    "title": {
-    "en": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-    "fa": "OpenAI و Anthropic می گویند که آنها در تلاش برای جلوگیری از حملات رمزنگاری هستند."
+    "en": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+    "fa": "داروهای چاقی نسل بعدی Eli Lilly برای اولین بار برای ضرب و شتم Zepbound در کاهش وزن در یک محاکمه مستقیم دیر مرحله ای"
    },
    "summary": {
-    "en": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
-    "fa": "آنها گفتند که محققان آنها به طور جداگانه ضعف هایی را در برخی از رمزنگاری هایی که از اینترنت محافظت می کنند در حالی که مدل های AI منتشر نشده را آزمایش می کنند."
+    "en": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+    "fa": "لیلی قصد دارد برای صدور مجوز اداره غذا و دارو برای چاقی در سه ماهه اول سال 2027 ثبت نام کند."
    }
   },
   {
    "id": "tr31",
    "section": "trade",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-   "published": "2026-12-06T06:00:01+00:00",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+   "published": "2026-12-07T11:22:45+00:00",
    "title": {
-    "en": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-    "fa": "از مواد مخدر گرفته تا کلینیک های IVF، حملات سایبری داده های حساس بیمار را در معرض خطر قرار می دهند"
+    "en": "Wall Street begins 23-hour trading",
+    "fa": "وال استریت تجارت 23 ساعته را آغاز می کند"
    },
    "summary": {
-    "en": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
-    "fa": "یک لیست رو به رشد از نقض های سایبری مراقبت های بهداشتی در سال جاری نشان می دهد که چگونه اغلب سوابق حساس بیمار می تواند در دست هکرها قرار گیرد، حتی زمانی که عملیات در حال اجرا است."
+    "en": "Start of US stock exchange activity moves up to Asia morning",
+    "fa": "شروع فعالیت مبادله سهام آمریکا به آسیا صبح"
    }
   },
   {
    "id": "tr32",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-   "published": "2026-12-06T06:00:01+00:00",
+   "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "published": "2026-12-07T11:08:31+00:00",
    "title": {
-    "en": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-    "fa": "هوش مصنوعی در حال تغییر کار هنری مهندسی است. آیا می تواند به حل کمبود مهارت های خود کمک کند؟"
+    "en": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+    "fa": "چین سلاح فضایی را آزمایش کرد که می تواند موشک ها را از مدار به سمت «نخستین» پرتاب کند، مقام ارشد ایالات متحده می گوید."
    },
    "summary": {
-    "en": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
-    "fa": "افزایش استفاده از فن آوری هایی مانند AI، هواپیماهای بدون سرنشین و دوقلوهای دیجیتال در حال تغییر حرفه مهندسی است."
+    "en": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+    "fa": "این آزمایش سهام واشنگتن را در منطقه نوظهور رقابت نظامی در فضا، از جمله رهگیری موشک ها از مدار افزایش می دهد."
    }
   },
   {
    "id": "tr33",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
-   "published": "2026-12-06T05:01:47+00:00",
+   "source": "Supply Chain Dive",
+   "link": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
+   "published": "2026-12-07T10:00:00+00:00",
    "title": {
-    "en": "Could Buffett have thrived in a post-American world?",
-    "fa": "آیا بافت می تواند در یک جهان پس از آمریکا رشد کند؟"
+    "en": "How goods-to-person automation helps distributors increase throughput without adding space",
+    "fa": "چگونه اتوماسیون کالا به شخص کمک می کند تا توزیع کنندگان بدون اضافه کردن فضا افزایش یابند"
    },
    "summary": {
-    "en": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
-    "fa": "مرگ اوماها مرگ نوعی سرمایه داری متمرکز آمریکا را منعکس می کند"
+    "en": "How distributors are boosting throughput, ergonomics and labor efficiency in existing facilities.",
+    "fa": "چگونه توزیع کنندگان از طریقput، ارگونومی و بهره وری نیروی کار در امکانات موجود تقویت می شوند."
    }
   },
   {
    "id": "tr34",
-   "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
-   "published": "2026-12-06T05:00:15+00:00",
-   "title": {
-    "en": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
-    "fa": "خرید یک آتش خاموش کننده از یک متخصص بانکداران در مورد خطر هوش مصنوعی Big Tech"
-   },
-   "summary": {
-    "en": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
-    "fa": "سرخوردگی هزینه محافظت از سیستم های مالی جهان از حملات سایبری را افزایش می دهد"
-   }
-  },
-  {
-   "id": "tr35",
-   "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-   "published": "2026-12-06T05:00:15+00:00",
-   "title": {
-    "en": "Wall Street prepares to pull an all-nighter on stock trading",
-    "fa": "وال استریت آماده است تا یک شب را در معامله سهام قرار دهد"
-   },
-   "summary": {
-    "en": "NYSE and Nasdaq extend their opening hours to cater to global investors",
-    "fa": "NYSE و Nasdaq ساعات افتتاحیه خود را برای ارائه به سرمایه گذاران جهانی گسترش می دهند"
-   }
-  },
-  {
-   "id": "tr36",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/",
@@ -760,29 +730,14 @@
    }
   },
   {
-   "id": "tr37",
-   "section": "trade",
-   "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
-   "published": "2026-12-04T15:24:00+00:00",
-   "title": {
-    "en": "How B2B payments are evolving",
-    "fa": "چگونه پرداخت B2B در حال تحول است"
-   },
-   "summary": {
-    "en": "Technology catalysts, including ERP system integration, may finally help steer business-to-business payments to electronic rails, benefiting supplier-buyer transactions.",
-    "fa": "کاتالیزور های فناوری، از جمله ادغام سیستم ERP، ممکن است در نهایت به هدایت پرداخت های کسب و کار به راه آهن الکترونیکی، بهره برداری از معاملات خریدار کمک کنند."
-   }
-  },
-  {
-   "id": "tr38",
+   "id": "tr35",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/spotlight/datawatch/japan-s-funding-squeeze-has-researchers-worried-about-future",
+   "link": "https://asia.nikkei.com/politics/china-picks-vice-premier-zhang-to-replace-ousted-shanghai-party-chief",
    "published": "",
    "title": {
-    "en": "Japan's funding squeeze has researchers worried about future",
-    "fa": "فشار بودجه ژاپن، محققان نگران آینده هستند"
+    "en": "China picks Vice Premier Zhang to replace ousted Shanghai party chief",
+    "fa": "چین معاون ارشد ژانگ را انتخاب می کند تا جایگزین رئیس حزب شانگهای شود"
    },
    "summary": {
     "en": "",
@@ -790,14 +745,14 @@
    }
   },
   {
-   "id": "tr39",
+   "id": "tr36",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/travel-leisure/tokyo-hotel-to-echo-1933-isetan-store-s-art-deco-exterior",
+   "link": "https://asia.nikkei.com/business/finance/japanese-state-backed-lender-partners-with-temasek-for-asean-buyout-fund",
    "published": "",
    "title": {
-    "en": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
-    "fa": "هتل توکیو در سال 1933 میلادی Art Deco Out"
+    "en": "Japanese state-backed lender partners with Temasek for ASEAN buyout fund",
+    "fa": "شرکای وام دهنده تحت حمایت ژاپن با Temasek برای صندوق خرید آسه آن"
    },
    "summary": {
     "en": "",
