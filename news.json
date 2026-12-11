@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T17:13:18+00:00",
- "date": "2026-12-10",
+ "generated_at": "2026-12-11T18:37:11+00:00",
+ "date": "2026-12-11",
  "translated": true,
  "translator": "argos",
  "translator_error": "",
@@ -148,10 +148,9 @@
   {
    "section": "management",
    "source": "MIT Sloan Management Review",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "dropped": 0,
-   "error": ""
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "section": "management",
@@ -223,120 +222,120 @@
    "id": "ec1",
    "section": "economy",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html",
-   "published": "2026-12-10T17:01:20+00:00",
+   "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+   "published": "2026-12-11T18:29:47+00:00",
    "title": {
-    "en": "Inflation Eased in November, but Price Increases Remain Widespread",
-    "fa": "تورم در ماه نوامبر افزایش می یابد، اما قیمت افزایش می یابد"
+    "en": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+    "fa": "دموکرات ها راه هایی برای بازسازی تعرفه های ترامپ و محدود کردن جنگ تجاری را مشاهده می کنند"
    },
    "summary": {
-    "en": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
-    "fa": "شاخص قیمت مصرف کننده با کاهش قیمت نفت، حتی به عنوان هزینه های انرژی در مناطق دیگر و مصرف کنندگان هزینه نگه داشته شده است."
+    "en": "The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries.",
+    "fa": "این حرکت به این دلیل است که دولت ترامپ تلاش می کند کنگره را تشویق کند تا برخی از وظایف را برای محافظت از صنایع حیاتی انجام دهد."
    }
   },
   {
    "id": "ec2",
    "section": "economy",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
-   "published": "2026-12-10T16:56:16+00:00",
+   "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+   "published": "2026-12-11T18:24:38+00:00",
    "title": {
-    "en": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
-    "fa": "Hogan Lovells و Cahill Gordon Merge به عنوان قانون بزرگ، بیشتر تقویت می کند"
+    "en": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+    "fa": "هک افشای جزئیات پاسپورت شاهزاده هری، بیل گیتس و رهبران بیشتر"
    },
    "summary": {
-    "en": "The deal comes as law firms look to gain scale to better compete for talent amid an escalating arms race for the most sought after lawyers.",
-    "fa": "این توافق به عنوان شرکت های حقوقی به دنبال به دست آوردن مقیاس برای رقابت بهتر برای استعداد در میان افزایش نژاد اسلحه برای وکلا است."
+    "en": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+    "fa": "یک محقق گفت که او سیستم های کنترل مرزی شش کشور را نقض کرده و به اسناد مسافرتی امانوئل ماکرون، نارا مودی، شاهزاده هری، بیل گیتس و دیگران دسترسی دارد."
    }
   },
   {
    "id": "ec3",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/india-is-sleeper-market-heading-into-2027-says-chopra-video",
-   "published": "2026-12-10T16:51:56+00:00",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
+   "published": "2026-12-11T18:20:47+00:00",
    "title": {
-    "en": "India is 'Sleeper Market' Heading into 2027, Says Rohit Chopra",
-    "fa": "هند \"بازار خواب\" است که در سال 2027 به سر می برد."
+    "en": "Executive Dialogue: Financing China’s Transition",
+    "fa": "گفتگوی اجرایی: تأمین مالی انتقال چین"
    },
    "summary": {
-    "en": "Rohit Chopra, EM Equity Portfolio Manager at Lazard Asset Management, discusses the emerging market landscape and what to watch going into the new year. (Source: Bloomberg)",
-    "fa": "Rohit Chopra، مدیر نمونه کارها EM Equity در مدیریت دارایی Lazard بحث در مورد چشم انداز بازار در حال ظهور و آنچه که در سال جدید تماشا کنید. (منبع: Bloomberg)"
+    "en": "China’s energy transition is becoming increasingly global, strengthening the links between its domestic economy and international capital markets. Growing demand for clean technology, competition in artificial intelligence and changes in global energy systems…",
+    "fa": "انتقال انرژی چین به طور فزاینده ای جهانی شده و ارتباط بین اقتصاد داخلی و بازارهای سرمایه بین المللی را تقویت می کند. افزایش تقاضا برای تکنولوژی پاک، رقابت در هوش مصنوعی و تغییرات در سیستم های انرژی جهانی"
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/investors-are-buying-voo-spym-vti-qqm-selling-oef-iwm-mtum-qual",
-   "published": "2026-12-10T16:45:24+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
+   "published": "2026-12-11T18:12:00+00:00",
    "title": {
-    "en": "Investors Are Buying VOO, SPYM, VTI, QQM, Selling OEF, IWM, MTUM, QUAL",
-    "fa": "سرمایه گذاران VOO، SPYM، VTI، QQM، فروش OEF، IWM، MTUM، QUAL"
+    "en": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
+    "fa": "Icahn Enterprises Bondants به حقایق تقسیم می شود"
    },
    "summary": {
-    "en": "Investors use ETFs to put money to work, hedge their bets or simply stay in the game.",
-    "fa": "سرمایه گذاران از ETF ها برای قرار دادن پول برای کار استفاده می کنند، شرط های خود را بالا می برند یا به سادگی در بازی باقی می مانند."
+    "en": "Creditors of Carl Icahn’s holding company are consulting with two separate law firms as a major debt maturity approaches.",
+    "fa": "اعتبار دهندگان شرکت هلدینگ کارل ایل با دو شرکت حقوقی جداگانه به عنوان یک رویکرد عمده برای رشد بدهی مشورت می کنند."
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
-   "published": "2026-12-10T16:44:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
+   "published": "2026-12-11T18:11:43+00:00",
    "title": {
-    "en": "Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
-    "fa": "سقوط طلا در فدرال رزرو نرخ-Hike Outlook پس از تورم داده های ایالات متحده"
+    "en": "US Backs Latin America Tech Fund to Counter Chinese Influence",
+    "fa": "آمریکا به صندوق تکنولوژی آمریکای لاتین برای مقابله با نفوذ چین بازگشت"
    },
    "summary": {
-    "en": "Gold prices fell after the latest U.S. inflation data matched expectations, as the prospect of further Federal Reserve interest-rate hikes next year weighed on bullion’s outlook.",
-    "fa": "قیمت طلا پس از آخرین داده های تورم ایالات متحده با انتظارات مطابقت داشت، به عنوان چشم انداز افزایش بهره فدرال رزرو در سال آینده با توجه به چشم انداز صعودی وزن."
+    "en": "The US government approved an investment vehicle of up to $400 million on Friday to back technology companies across Latin America, seeking to provide an alternative to China’s growing presence in the region’s digital economy.",
+    "fa": "دولت آمریکا در روز جمعه حدود ۴۰۰ میلیون دلار برای بازگشت شرکت های فناوری در سراسر آمریکای لاتین تصویب کرد و به دنبال جایگزینی برای حضور رو به رشد چین در اقتصاد دیجیتال منطقه بود."
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=rss_markets_main",
-   "published": "2026-12-10T16:43:00+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/2026/dec/11/john-healey-orders-petrol-retailers-making-extra-profits-due-to-iran-war-to-drop-prices",
+   "published": "2026-12-11T18:00:11+00:00",
    "title": {
-    "en": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
-    "fa": "Vanda Rebuffs Bausch Health 454 میلیون دلار خرید، تصویب برنامه حقوق"
+    "en": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
+    "fa": "Healey به خرده فروشان بنزین سفارش می دهد تا به دلیل جنگ ایران سود بیشتری به دست آورند"
    },
    "summary": {
-    "en": "Vanda Pharmaceuticals rejected an unsolicited $7-a-share takeover proposal and adopted a stockholder rights plan to block any hostile share accumulation.",
-    "fa": "شرکت Vanda داروسازی یک پیشنهاد هفت دلاری را رد کرد و یک طرح حقوق سهامداران را برای مسدود کردن هرگونه انباشت خصمانه به اشتراک گذاشت."
+    "en": "Chancellor ‘very concerned’ about report identifying vendors not passing on price reductions at pumps John Healey has ordered petrol retailers making extra profits as a result of the Iran war to drop their prices, saying he would call them in to warn them “we…",
+    "fa": "رئیس جمهور \"بسیار نگران\" در مورد گزارش شناسایی فروشندگان که از کاهش قیمت در پمپ های پمپ جان هیلی عبور نمی کنند، به خرده فروشان بنزین سفارش داده است که سود بیشتری را در نتیجه جنگ ایران برای کاهش قیمت های خود به دست آورند و گفت که او آنها را به هشدار \"ما ..."
    }
   },
   {
    "id": "ec7",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
-   "published": "2026-12-10T15:50:52+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-11T17:48:00+00:00",
    "title": {
-    "en": "JP Morgan to build giant glass pyramid by Thames for London HQ",
-    "fa": "JP Morgan برای ساخت هرم شیشه ای غول پیکر توسط تامز برای لندن"
+    "en": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government",
+    "fa": "Stellantis فروش کارخانه کانادا را پس از معامله با دولت متوقف می کند"
    },
    "summary": {
-    "en": "Planned 265-metre-high skyscraper with triangular facade will dwarf other high-rises in Canary Wharf finance district Business live – latest updates JP Morgan is poised to build a giant glass pyramid by the River Thames to serve as its new London headquarters…",
-    "fa": "برنامه ریزی شده 265 متر ارتفاع آسمان خراش با نمای مثلثی دیگر را در منطقه مالی Canary Wharf زندگی می کند - آخرین به روز رسانی های JP Morgan آماده ساخت یک هرم شیشه ای غول پیکر توسط رودخانه تامز برای خدمت به عنوان مقر جدید لندن است."
+    "en": "Canadian officials have agreed to pay Stellantis roughly $330 million over the next three years after the automaker scrapped the sale of its Toronto-area assembly plant to a local defense firm.",
+    "fa": "مقامات کانادایی موافقت کرده اند که در سه سال آینده حدود ۳۳۰ میلیون دلار پرداخت کنند، پس از آنکه خودروساز فروش کارخانه مونتاژ تورنتو-آرتا را به یک شرکت دفاع محلی واگذار کرد."
    }
   },
   {
    "id": "ec8",
    "section": "economy",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T15:32:07+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T13:53:36+00:00",
    "title": {
-    "en": "Woman claims £12m lottery prize after ticket thrown in bin",
-    "fa": "زن ادعا می کند جایزه لاتاری 12 میلیون پوند پس از پرتاب بلیط در بن"
+    "en": "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "fa": "قیمت نفت از ماه اوت به پایین ترین حد در صلح جنگ آمریکا و ایران است"
    },
    "summary": {
-    "en": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
-    "fa": "بلیط برنده شدن کاترین به طور تصادفی قبل از اینکه یک تحقیق شش ماهه ادعای او را تایید کند، پرتاب شد."
+    "en": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "fa": "قیمت نفت در ایالات متحده و اسرائیل پس از حوادث سقوط می کند و امید به کاهش خصومت ها در خاورمیانه را دارد."
    }
   },
   {
@@ -373,379 +372,394 @@
    "id": "te11",
    "section": "tech",
    "source": "The Verge",
-   "link": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-   "published": "2026-12-10T17:01:08+00:00",
+   "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+   "published": "2026-12-11T18:20:53+00:00",
    "title": {
-    "en": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-    "fa": "رئیس FCC، برندان کار نشان می دهد که ممنوعیت های تکنولوژی چین بیشتر است"
+    "en": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+    "fa": "گزارش شده است که Netflix تا 4 میلیارد دلار برای جریان دو جام جهانی بعدی پرداخت می کند."
    },
    "summary": {
-    "en": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise Institute event on…",
-    "fa": "رئیس کمیسیون ارتباطات فدرال، برندان کار در حال برنامه ریزی برای جلوگیری از واردات حتی بیشتر محصولات فن آوری از چین و دیگر کشورها \"در سال آینده و سال آینده\" است. در یک رویداد موسسه شرکت آمریکایی در ..."
+    "en": "Netflix will stream the 2030 and 2024 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\" Bloomberg says, while the New York Post reports…",
+    "fa": "Netflix رویدادهای جام جهانی مردان ۲۰۳۰ و ۲۰۲۴ را پخش خواهد کرد و به جای رقبایی مانند فاکس و آمازون، این حقوق را به دست خواهد آورد. این توافق بین 3.5 میلیارد دلار و 4 میلیارد دلار ارزش دارد، در حالی که بلومبرگ می گوید نیویورک پست گزارش می دهد."
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-   "published": "2026-12-10T16:50:15+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+   "published": "2026-12-11T18:13:47+00:00",
    "title": {
-    "en": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-    "fa": "Apple’s New “مدیریت مالی” برنامه های آیفون را غیرفعال می کند اگر به موقع پرداخت نکنید"
+    "en": "Why I didn’t miss CarPlay while driving the Rivian R2",
+    "fa": "چرا در هنگام رانندگی اتومبیل بازی را از دست ندادم"
    },
    "summary": {
-    "en": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several…",
-    "fa": "آیفون های خریداری شده از طریق برنامه جدید \"مدیریت مالی\" اپل ممکن است به حالت محدود شده که برنامه ها را غیرفعال می کند اگر مشتری پرداخت را از دست بدهد، با توجه به یک سند پشتیبانی در وب سایت آن. اگر حالت محدود است، شما هنوز هم به چندین..."
+    "en": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+    "fa": "UI / UX Rivian من را تحت تاثیر قرار می دهد، اما زندگی بدون CarPlay ممکن است هزینه ای داشته باشد."
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
-   "published": "2026-12-10T16:47:24+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+   "published": "2026-12-11T18:10:38+00:00",
    "title": {
-    "en": "Stocks Fall on AI Financing Jitters, Threat of More Fed Rate Hikes",
-    "fa": "سهام سقوط در AI تامین مالی Jitters، تهدید بیشتر فدرال رزرو"
+    "en": "This is Microsoft’s new Windows 11 wallpaper",
+    "fa": "این مقاله جدید ویندوز 11 مایکروسافت است"
    },
    "summary": {
-    "en": "Peter Tchir of Academy Securities joins Bloomberg Surveillance to discuss renewed AI financing concerns and the Federal Reserve outlook for 2027. (Source: Bloomberg)",
-    "fa": "پیتر Tchir از آکادمی اوراق بهادار به نظارت بلومبرگ برای بحث در مورد نگرانی های مالی تجدید شده AI و چشم انداز فدرال رزرو برای 2027 پیوست. (منبع: Bloomberg)"
+    "en": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs…",
+    "fa": "در اوایل ماه جاری، من فاش کردم که مایکروسافت قصد دارد کاغذ دیواری پیش فرض را در ویندوز 11، پنج سال پس از شروع سیستم عامل تغییر دهد. امروز، مایکروسافت مجموعه جدید خود از ویندوز 11 را با مجموعه ای از طرح های ..."
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/nyse-picks-clear-street-to-run-blockchain-stock-trading-platform",
-   "published": "2026-12-10T16:39:59+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/arts-culture/books/readers-clash-over-the-use-of-ai-in-literature-44faffa0?mod=rss_Technology",
+   "published": "2026-12-11T18:00:00+00:00",
    "title": {
-    "en": "NYSE Picks Clear Street to Run Blockchain Stock Trading Platform",
-    "fa": "NYSE Picks Clear Street برای اجرای پلتفرم معاملاتی Blockchain Stock"
+    "en": "Readers Clash Over the Use of AI in Literature",
+    "fa": "خوانندگان درگیر در استفاده از AI در ادبیات"
    },
    "summary": {
-    "en": "The New York Stock Exchange has picked broking firm Clear Street to operate a new platform that will instantly settle tokenized equity trades, as Wall Street looks to adopt approaches to trading and settlement pioneered in the cryptocurrency market.",
-    "fa": "بورس اوراق بهادار نیویورک خیابان را برای اجرای یک پلت فرم جدید انتخاب کرده است که بلافاصله معاملات سهام توکن را حل می کند، زیرا وال استریت به دنبال اتخاذ رویکردهای تجاری و حل و فصل پیشگام در بازار رمزنگاری است."
+    "en": "An essay about AI-generated fiction ignites a reader debate",
+    "fa": "مقاله ای در مورد داستان های تولید شده توسط AI یک بحث خواننده را ایجاد می کند"
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-   "published": "2026-12-10T16:38:40+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video",
+   "published": "2026-12-11T17:55:47+00:00",
    "title": {
-    "en": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-    "fa": "Nvidia سال تحصیلی Jensen Huang را به 1 دلار کاهش می دهد و خطرات جدیدی در فیلیپین دارد"
+    "en": "AI Jitters Persist as Brent Drops Below $85",
+    "fa": "AI Jitters Persist به عنوان برنت در زیر 85 دلار"
    },
    "summary": {
-    "en": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
-    "fa": "سازنده تراشه A.I که تحت بررسی امنیت ملی آمریکا و قاچاق تراشه به چین قرار گرفته است، گفت: \"مسائل اضافی ممکن است به نور برسد\" همانطور که کسب و کار خود را بررسی می کند."
+    "en": "Get a jump start on the US trading day with “Bloomberg Open Interest.” Tech stocks try to shake off AI jitters despite another setback for the data center buildout. Meanwhile, oil plunges as growth concerns add to fears of oversupply heading into 2027. And…",
+    "fa": "یک پرش در روز معاملاتی ایالات متحده با \"Bloomberg Open Interest\" شروع کنید. سهام تکنولوژی تلاش می کند تا با وجود یک راه حل دیگر برای ساخت مرکز داده، از هوش مصنوعی خارج شود. در همین حال، نفت به عنوان نگرانی های رشد به ترس از عرضه بیش از حد به 2027 اضافه می شود. و ..."
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
-   "published": "2026-12-10T16:19:39+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/health/wellness/men-want-eight-pack-abs-but-are-they-even-attainable-50eb43d7?mod=rss_Technology",
+   "published": "2026-12-11T17:55:00+00:00",
    "title": {
-    "en": "The 2027 Rivian R2 more than lives up to the hype",
-    "fa": "2027 Rivian R2 بیش از زندگی تا هیپ"
+    "en": "Men Want Eight-Pack Abs. But Are They Even Attainable?",
+    "fa": "مردان ۸-Pack Abs را می خواهند، اما آیا آنها حتی قابل تحمل هستند؟"
    },
    "summary": {
-    "en": "The electric midsize SUV goes right to the head of the pack.",
-    "fa": "SUV متوسط الکتریکی به سمت سر بسته می رود."
+    "en": "Only a minority of people have the genetics to achieve eight-pack abs. That hasn’t stopped men from trying. Plus, the tea coming for matcha’s dominance and ‘Spin Wars.’",
+    "fa": "تنها اقلیتی از مردم ژنتیک را برای دستیابی به آب های هشت بسته دارند. این مانع از تلاش مردان نشده است. علاوه بر این، چای برای تسلط بازیا و \"جنگ های پین\" می آید."
    }
   },
   {
    "id": "te17",
    "section": "tech",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T16:09:02+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T17:19:25+00:00",
    "title": {
-    "en": "ChatGPT spots man is having stroke in chat about tech support",
-    "fa": "ChatGPT نشان می دهد که انسان در چت در مورد پشتیبانی تکنولوژی حرکت می کند"
+    "en": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "fa": "به نظر می رسد هری، مگان و گذرنامه های سابق PM در معرض نفوذ قرار گرفته اند"
    },
    "summary": {
-    "en": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-    "fa": "ChatGPT کلمات را در پیام های خود مشاهده کرد و از او خواست تا به دنبال مراقبت های پزشکی باشد."
+    "en": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+    "fa": "محقق امنیتی در مرکز این نفوذ می گوید که در سیستم های مهاجرتی شش کشور نقص هایی ایجاد کرده و به او اجازه دسترسی به میلیون ها پاسپورت و ویزا را می دهد."
    }
   },
   {
    "id": "te18",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
-   "published": "2026-12-10T15:28:00+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+   "published": "2026-12-11T16:25:10+00:00",
    "title": {
-    "en": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
-    "fa": "پس از سوختگیری، غول های AI 200 میلیون دلار به سمت مسکن سان فرانسیسکو می روند"
+    "en": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+    "fa": "آیا می خواهید از نیش پشه ها جلوگیری کنید؟ فقط آبجو را بردارید و تنها بخوابید."
    },
    "summary": {
-    "en": "OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.",
-    "fa": "OpenAI و Anthropic تازه عمومی با این شهر همکاری می کنند تا توسعه بی نظیر را در جایی که کمبود موجب جنگ های شدید مناقصه شده است، متوقف کنند."
+    "en": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+    "fa": "اگر قصد دارید نیش پشه را به حداقل برسانید، شاید بر روی آبجو آهسته بروید و یک لایه اضافی از کرم ضد آفتاب اضافه کنید."
    }
   },
   {
    "id": "te19",
    "section": "tech",
-   "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-   "published": "2026-12-10T13:10:00+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+   "published": "2026-12-11T15:27:08+00:00",
    "title": {
-    "en": "The Download: An AI doomsday forecast and the end of gas stations",
-    "fa": "دانلود زیرنویس فارسی فیلم A AI Deathsday پیش بینی و پایان ایستگاه های گاز"
+    "en": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+    "fa": "قانون مجوز جدید منجر به خطوط قدرت بیشتر و خطوط لوله خواهد شد"
    },
    "summary": {
-    "en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released…",
-    "fa": "این نسخه امروز از The Download است، خبرنامه هفته ای ما که یک دوز روزانه از آنچه در دنیای تکنولوژی اتفاق می افتد را فراهم می کند. گزارش برجسته ای که پیش بینی می کند تا سال 2030 از بین رفته است. ما بررسی کردیم که آیا در آوریل 2025، پروژه آینده AI منتشر شد."
+    "en": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
+    "fa": "قانونی که توسط رئیس جمهور ترامپ امضا شده است، تصویب فدرال را برای پروژه های زیربنایی که شرکت های انرژی به مدت طولانی به دنبال آن بودند، تسهیل می کند."
    }
   },
   {
    "id": "te20",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
-   "published": "2026-12-10T10:04:37+00:00",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+   "published": "2026-12-11T13:10:00+00:00",
    "title": {
-    "en": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
-    "fa": "مدیر عامل Nvidia Jensen Huang برای تست قبل از پانل اطلاعات خانه در جلسه بسته"
+    "en": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "fa": "دانلود بازی AI’s IVF قمارباز و برنامه ضد زنگ زدن Nvidia"
    },
    "summary": {
-    "en": "The embattled Nvidia chief executive will appear before lawmakers for the third time in two weeks. He is expected to discuss classified matters behind closed doors.",
-    "fa": "مدیر اجرایی شرکت Nvidia در دو هفته قبل از قانونگذاران ظاهر خواهد شد. انتظار می رود او در مورد مسائل طبقه بندی شده در پشت درب های بسته بحث کند."
+    "en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating…",
+    "fa": "این نسخه امروز از The Download است، خبرنامه هفته ای ما که یک دوز روزانه از آنچه در دنیای تکنولوژی اتفاق می افتد را فراهم می کند. هوش مصنوعی در حال تحریک IVF است. ما نمی دانیم که آیا واقعا کمک می کند. هوش مصنوعی به سرعت در حال نفوذ است ..."
    }
   },
   {
    "id": "ma21",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91654519/employee-vs-independent-contractor-status-may-change-new-dol-rules-2027",
-   "published": "2026-12-10T16:31:00+00:00",
+   "link": "https://www.fastcompany.com/91645805/luxurys-next-growth-lever-is-strategic-intrigue-not-mass-visibility-luxury-marketing",
+   "published": "2026-12-11T17:44:50+00:00",
    "title": {
-    "en": "Are you an employee or an independent contractor? New DOL rules for 2027 may change the answer",
-    "fa": "آیا شما یک کارمند یا یک پیمانکار مستقل هستید؟ قوانین جدید DOL برای 2027 ممکن است پاسخ را تغییر دهد"
+    "en": "Luxury’s next growth lever is strategic intrigue, not mass visibility",
+    "fa": "مزیت رشد بعدی لوکس، جذابیت استراتژیک است، نه دید جمعی"
    },
    "summary": {
-    "en": "Are you an employee or a contractor? In recent years, it’s been remarkably tricky to figure out. In 2021, shortly before leaving office, the Trump administration published new worker classification rules —effectively defining who is an “employee” rather than…",
-    "fa": "آیا شما یک کارمند هستید یا یک پیمانکار؟ در سال های اخیر، به طور قابل توجهی دشوار بوده است که آن را پیدا کنید. در سال ۲۰۲۱، اندکی قبل از ترک دفتر، دولت ترامپ قوانین طبقه بندی کارگر جدید را منتشر کرد که به طور موثر تعریف می کند که چه کسی به جای ..."
+    "en": "Burberry closed London Fashion Week in September with a show that felt genuinely unpredictable yet unmistakably Burberry. Rather than chasing a generic modern look, the brand went back to its historic codes and put its British heritage front and center. Then…",
+    "fa": "بربری هفته مد لندن را در ماه سپتامبر با یک نمایش بسته است که واقعا غیر قابل پیش بینی است، اما به طور قابل توجهی بربری. به جای دنبال یک نگاه مدرن عمومی، نام تجاری به کدهای تاریخی خود بازگشت و میراث بریتانیا را در جلو و مرکز قرار داد. سپس ..."
    }
   },
   {
    "id": "ma22",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91653178/let-ai-plan-your-daily-calendar",
-   "published": "2026-12-10T16:15:21+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/",
+   "published": "2026-12-11T17:41:46+00:00",
    "title": {
-    "en": "Let AI plan your daily calendar",
-    "fa": "اجازه دهید AI تقویم روزانه خود را برنامه ریزی کند"
+    "en": "Texas Gov. Greg Abbott lost his job over $4 trillion of unbuilt data centers. His new audit exposes a lot more than missing customers",
+    "fa": "فرماندار تگزاس، گرگ ابوت شغل خود را بیش از ۴ تریلیون مرکز داده های ساخته نشده از دست داد. حسابرسی جدید او بیش از مشتریان گمشده را افشا می کند"
    },
    "summary": {
-    "en": "As a solopreneur , my week is filled with a combination of client work, meetings, emails, and the admin-type stuff I need to do to keep my business going . Even though—for many of my projects—the steps are usually the same, I still have to figure out how…",
-    "fa": "به عنوان یک راننده، هفته من پر از ترکیبی از کار مشتری، جلسات، ایمیل ها، و ویژگی های مدیریتی است که باید برای ادامه کسب و کار خود انجام دهم. با این حال، برای بسیاری از پروژه های من، مراحل معمولا یکسان هستند، هنوز باید بفهمم که چگونه ..."
+    "en": "“Most facilities are seeking interconnection before they have a customer,” the state’s grid operator found: about two-thirds of them.",
+    "fa": "\"اکثر امکانات قبل از اینکه مشتری داشته باشند، به دنبال اتصال هستند\"، اپراتور شبکه دولتی پیدا کرد: حدود دو سوم آنها."
    }
   },
   {
    "id": "ma23",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/10/mike-rowe-learn-to-weld-skilled-trades-college-grads/",
-   "published": "2026-12-10T15:49:11+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91656861/how-much-can-democrats-actually-deliver-on-affordability-once-they-take-over-congress",
+   "published": "2026-12-11T17:30:00+00:00",
    "title": {
-    "en": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: ‘Learn to weld’",
-    "fa": "Mike Rowe با برق های مرکز داده در کمتر از 30 دلار درآمد تا 220000 دلار ملاقات کرد. توصیه های او برای فارغ التحصیلان کالج: \"یادگیری برای جوش\""
+    "en": "How much can Democrats actually deliver on affordability once they take over Congress?",
+    "fa": "دموکرات ها در واقع چه میزان می توانند پس از ورود به کنگره، در اختیار دارند؟"
    },
    "summary": {
-    "en": "The Dirty Jobs host calls welding an on-ramp to electrical and plumbing work as data center construction runs at a record $105.2 billion pace.",
-    "fa": "میزبان مشاغل کثیف، جوشکاری را به کار الکتریکی و لوله کشی می نامد، زیرا ساخت و ساز مرکز داده با سرعت 105.2 میلیارد دلار اجرا می شود."
+    "en": "Democrats are returning to power in Congress after a campaign in which they pledged to address affordability . But they may run into the same problem as Joe Biden and Donald Trump: There are limits to what the federal government can do to lower prices and…",
+    "fa": "دموکرات ها پس از کمپینی که در آن متعهد شدند به قدرت در کنگره باز می گردند. اما ممکن است به همان مشکل جو بایدن و دونالد ترامپ وارد شوند: محدودیت هایی برای آنچه دولت فدرال می تواند برای کاهش قیمت ها و ..."
    }
   },
   {
    "id": "ma24",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91654847/2778-researchers-predicted-date-ai-will-take-over-dont-wait-out",
-   "published": "2026-12-10T15:01:01+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+   "published": "2026-12-11T17:25:54+00:00",
    "title": {
-    "en": "2,778 researchers predicted the date AI will take over. Don’t wait it out",
-    "fa": "2,778 محققان پیش بینی کردند که تاریخ AI به پایان خواهد رسید. منتظر آن نباشید"
+    "en": "His dad grew up with ‘little money for savings.’ Now Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids",
+    "fa": "پدرش با «پول کوچک برای پس انداز» بزرگ شد. در حال حاضر یکی از بنیانگذاران Anthropic تام براون سهام را به حدود 20 میلیون کودک می دهد"
    },
    "summary": {
-    "en": "The singularity is the point when AI surpasses human intelligence and begins improving itself faster than people can keep up. In 2005, futurist Ray Kurzweil predicted the singularity will arrive around 2045. Some still think it’s further out. Others think…",
-    "fa": "منحصر به فرد بودن زمانی است که هوش مصنوعی از هوش انسانی فراتر می رود و شروع به بهبود سریع تر از آن می کند که افراد بتوانند آن را حفظ کنند. در سال 2005، Ray Kurzweil پیش بینی کرد که منحصر به فرد حدود 2045 خواهد رسید. برخی هنوز هم فکر می کنند که بیشتر است. دیگران فکر می کنند ..."
+    "en": "Brown and his wife will give a share to every child born from 2022 through 2026, following Musk, Shotwell and the Dells after Anthropic’s record IPO.",
+    "fa": "براون و همسرش به هر کودکی که از سال ۲۰۲۲ تا ۲۰۲۶ به دنیا آمده اند، پس از ماسک، شوول و دل ها پس از رکورد IPO Anthropic به اشتراک می گذارند."
    }
   },
   {
    "id": "ma25",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/10/the-fed-latest-rate-hike-puts-cfo-2027-budgets-to-the-test/",
-   "published": "2026-12-10T13:39:13+00:00",
+   "link": "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/",
+   "published": "2026-12-11T17:16:29+00:00",
    "title": {
-    "en": "The Fed’s latest rate hike puts CFOs’ 2027 budgets to the test",
-    "fa": "آخرین نرخ پیاده روی فدرال رزرو، 2027 بودجه CFOs را برای آزمایش قرار می دهد."
+    "en": "Fed Chair Kevin Warsh’s ‘family fight’ at the Fed included a ‘massive revolt’ from his colleagues over a sacred cow: lunch",
+    "fa": "رئیس فدرال رزرو، \"مبارزه خانوادگی\" کوین وارش در فدرال رزرو شامل یک \"شورشی\" از همکارانش بر روی یک گاو مقدس بود: ناهار"
    },
    "summary": {
-    "en": "An EY corporate finance expert explains which assumption CFOs should revisit first.",
-    "fa": "یک کارشناس مالی شرکت EY توضیح می دهد که چه فرضیه ای باید ابتدا بازبینی شود."
+    "en": "\"I haven't made that mistake again. Yesterday we took the full hour. So I'm taking some lessons from the rank and file as well.\"",
+    "fa": "«من دیگر این اشتباه را نکرده ام. دیروز تمام ساعت را گرفتیم. بنابراین من هم از رتبه و فایل درس می گیرم.»"
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/10/kevin-warsh-housing-market-american-dream-wrong-direction/",
-   "published": "2026-12-10T13:31:39+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91656981/gme-stock-down-today-why-gamestop-investors-are-rattled",
+   "published": "2026-12-11T16:41:00+00:00",
    "title": {
-    "en": "Kevin Warsh says he’s the product of the American Dream—but acknowledges the housing market, a key part of it, is ‘going in the wrong direction’",
-    "fa": "کوین وارش می گوید که او محصول رویای آمریکایی است، اما بازار مسکن را به رسمیت می شناسد، بخش مهمی از آن، \"در مسیر اشتباه\" است."
+    "en": "GameStop shares are sinking. Here’s why investors are sending GME stock lower today",
+    "fa": "سهام GameStop در حال غرق شدن است. به همین دلیل است که سرمایه گذاران امروز سهام GME را پایین تر می فرستند."
    },
    "summary": {
-    "en": "\"Housing wealth is an important part of the American Dream, and the housing markets have been going in the wrong direction for quite some time,\" Warsh said this week.",
-    "fa": "\"ثروت بخش مهمی از رویای آمریکایی است و بازارهای مسکن برای مدتی در مسیر اشتباه قرار دارند.\""
+    "en": "Shares in GameStop Corp. (NYSE: GME), the meme-stock poster child that is desperate to shake that image, are sinking in early trading this morning after the video game retailer announced news that is rattling investors. The company is considering issuing up…",
+    "fa": "به اشتراک گذاری در GameStop Corp. (NYSE: GME)، کودک پوستر meme-stock که ناامید به لرزش آن تصویر است، صبح زود هنگام در تجارت غرق می شود پس از خرده فروش بازی های ویدئویی خبر داد که سرمایه گذاران را به چالش می کشد. این شرکت در حال بررسی صدور ..."
    }
   },
   {
    "id": "ma27",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+   "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
    "published": "",
    "title": {
-    "en": "Business value and disruption from AI",
-    "fa": "ارزش کسب و کار و اختلال از AI"
+    "en": "The more AI can do, the more purpose matters",
+    "fa": "هوش مصنوعی بیشتر می تواند انجام دهد، هدف بیشتر"
    },
    "summary": {
-    "en": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
-    "fa": "هوش مصنوعی ارزش را گسترش می دهد در حالی که مختل می کند چه کسی آن را نگه می دارد. با حداکثر 12 تریلیون دلار در سهام تا 2035، کسب و کارها باید به مزایای رقابتی که AI تقویت می کند و به زودی حرکت می کند، نگاه کنند."
+    "en": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices aligned with the organization’s goals.",
+    "fa": "AI امکانات را گسترش می دهد، اما مردم تعیین می کنند که کدام یک ارزش دنبال کردن دارند. از آنجایی که کار انسانی در مورد قضاوت بیشتر می شود، هدف به کارکنان کمک می کند تا انتخاب های خود را با اهداف سازمان هماهنگ کنند."
    }
   },
   {
    "id": "ma28",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+   "link": "https://www.mckinsey.com/industries/healthcare/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
    "published": "",
    "title": {
-    "en": "The future of marketing: Unlocking enterprise growth with AI",
-    "fa": "آینده بازاریابی: باز کردن رشد سازمانی با AI"
+    "en": "Scaling agentic AI across the healthcare revenue cycle",
+    "fa": "Scaling Agentic AI در سراسر چرخه درآمد بهداشتی"
    },
    "summary": {
-    "en": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools.",
-    "fa": "مدیران اجرایی انتظار رشد قابل اندازه گیری از بازاریابی را دارند. CMO ها می توانند بازاریابی را با استفاده از هوش مصنوعی عامل به عنوان یک موتور واقعی رشد بازسازی کنند، اما موفقیت نیاز به طراحی مجدد سازمان دارد، نه فقط به کارگیری ابزار."
+    "en": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
+    "fa": "اکثر سیستم های بهداشتی در حال حاضر از AI در چرخه درآمد استفاده می کنند، اما تعداد کمی از آنها نتایج ملموسی را مشاهده کرده اند. موفقیت ناشی از همکاری در سراسر توابع و ایجاد سیستم عامل برای ارکستر، هوش و کنترل کیفیت است."
    }
   },
   {
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
+   "link": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
    "published": "",
    "title": {
-    "en": "Why OpenAI’s chief economist is bullish on humans",
-    "fa": "چرا اقتصاددان ارشد OpenAI بر روی انسان فاسد می شود"
+    "en": "Supply chain resilience in a semiconductor-powered world",
+    "fa": "انعطاف پذیری زنجیره تامین در یک جهان نیمه هادی"
    },
    "summary": {
-    "en": "Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth.",
-    "fa": "Ronnie Chatterji توضیح می دهد که چرا برخی از پروژه های AI موفق می شوند و برخی دیگر شکست می خورند و چرا قضاوت انسان برای تبدیل سرمایه گذاری هوش مصنوعی به رشد حیاتی است."
+    "en": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",
+    "fa": "در میان افزایش ریسک های بی ثباتی و اختلالات ژئوپلتیک، تولید کنندگانی که گزینه های تراشه را به عنوان تصمیم های استراتژیک درمان می کنند و ثبات عرضه بلند مدت را ایجاد می کنند، مزیت رقابتی به دست خواهند آورد."
    }
   },
   {
    "id": "tr30",
    "section": "trade",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "published": "2026-12-10T17:06:47+00:00",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+   "published": "2026-12-11T18:20:58+00:00",
    "title": {
-    "en": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "fa": "ترامپ می گوید که رئیس فدرال «نمی خواهد سوار هیئت مدیره شود»"
+    "en": "Bessent’s market interventions fade as investors bet against ‘the house’",
+    "fa": "مداخلات بازار Bessent از بین می رود زیرا سرمایه گذاران در برابر \"خانه\" شرط می گیرند."
    },
    "summary": {
-    "en": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh, even as he hints at new shades of discontent.",
-    "fa": "آخرین نظرات Trump در مورد تصمیم نرخ بهره فدرال رزرو نشان می دهد که او توسط رئیس جمهور کوین وارش ایستاده است، حتی همانطور که او در سایه های جدید نارضایتی اشاره می کند."
+    "en": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+    "fa": "ین تقریبا تمام دستاوردهای ناشی از مداخله را به دست می آورد، در حالی که بازپرداخت ها نتوانسته اند خزانه های آمریکا را بلند کنند."
    }
   },
   {
    "id": "tr31",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "published": "2026-12-10T17:01:28+00:00",
+   "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+   "published": "2026-12-11T18:05:32+00:00",
    "title": {
-    "en": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-    "fa": "IBM 30 میلیارد دلار در پتانسیل درآمد کوانتومی سالانه در عرض یک دهه"
+    "en": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+    "fa": "ترامپ می گوید پوتین در جنگ با اوکراین موافقت کرد"
    },
    "summary": {
-    "en": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-    "fa": "IBM رویداد سرمایه گذار \"Quantum Day\" خود را در اختیار دارد و به روز رسانی هایی را برای سرمایه گذاران در استراتژی کوانتومی خود ارائه می دهد."
+    "en": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+    "fa": "دونالد ترامپ گفت که در گفتگو با ولادیمیر پوتین، رهبر روسیه، جزئیات یک مبادله 3404 نفره با اوکراین را نهایی کردند."
    }
   },
   {
    "id": "tr32",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
-   "published": "2026-12-10T16:51:44+00:00",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "published": "2026-12-11T17:59:51+00:00",
    "title": {
-    "en": "US inflation lodged at 3.7% as price rises pulse across American economy",
-    "fa": "تورم آمریکا با 3.7% افزایش قیمت در سراسر اقتصاد آمریکا"
+    "en": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+    "fa": "Netflix آمازون، Fox-Univision را برای حقوق ایالات متحده تا سال 2030، 2034 جام جهانی"
    },
    "summary": {
-    "en": "Persistent cost pressures bolster bets on further interest rate increases by Federal Reserve",
-    "fa": "فشار مداوم هزینه افزایش شرط بر نرخ بهره بیشتر توسط فدرال رزرو"
+    "en": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+    "fa": "Netflix برنده حقوق پخش ایالات متحده به 2030، 2034 جام جهانی با پیشنهاد حدود 3.8 میلیارد دلار برای هر دو."
    }
   },
   {
    "id": "tr33",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1",
-   "published": "2026-12-10T16:39:03+00:00",
+   "link": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
+   "published": "2026-12-11T17:56:22+00:00",
    "title": {
-    "en": "KPMG headcount falls for first time since 2010",
-    "fa": "KPMG Headcount برای اولین بار از سال 2010 سقوط می کند"
+    "en": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
+    "fa": "شرکت سرمایه گذاری دونالد ترامپ جونیور ۹۴ میلیون دلار برای اولین پروژه املاک و مستغلات دریافت می کند"
    },
    "summary": {
-    "en": "Big Four firm reports slight reduction in 276,000-person workforce",
-    "fa": "چهار شرکت بزرگ گزارش می دهد کاهش جزئی در 276000 نیروی کار شخصی"
+    "en": "Funding provided by Arkansas-based lender to help begin work on a housing development in Florida",
+    "fa": "بودجه ارائه شده توسط وام دهنده مبتنی بر آرکانزاس برای کمک به شروع کار بر توسعه مسکن در فلوریدا"
    }
   },
   {
    "id": "tr34",
    "section": "trade",
    "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
-   "published": "2026-12-10T15:29:00+00:00",
+   "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+   "published": "2026-12-11T17:30:00+00:00",
    "title": {
-    "en": "Fed raises main rate by quarter point, seeking to curb rising inflation",
-    "fa": "فدرال نرخ اصلی را تا سه مرحله افزایش می دهد و به دنبال جلوگیری از افزایش تورم است"
+    "en": "BMW to pay almost $24M for tariff evasion allegations",
+    "fa": "BMW برای پرداخت تقریبا 24 میلیون دلار برای اتهامات فرار از تعرفه"
    },
    "summary": {
-    "en": "Robust economic growth and labor market stability gave the central bank leeway to raise the federal funds rate for the second time in three months.",
-    "fa": "رشد اقتصادی و ثبات بازار کار به بانک مرکزی کمک کرد تا نرخ بودجه فدرال را برای دومین بار در سه ماه افزایش دهد."
+    "en": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.",
+    "fa": "تولید کننده خودرو ادعا می کند که بخش 301 را با شناسایی نادرست کشور مبدا برای ریل های سقف مورد استفاده برای SUV X7 خود، با توجه به DOJ، از دست داد."
    }
   },
   {
    "id": "tr35",
    "section": "trade",
    "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
-   "published": "2026-12-10T15:17:01+00:00",
+   "link": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+   "published": "2026-12-11T15:00:00+00:00",
    "title": {
-    "en": "Amazon tests robots in Texas that can assist delivery drivers",
-    "fa": "آمازون ربات ها را در تگزاس آزمایش می کند که می توانند به رانندگان تحویل کمک کنند"
+    "en": "Amazon expands coverage of same-day delivery with fresh groceries",
+    "fa": "آمازون پوشش تحویل یک روزه با مواد غذایی تازه را گسترش می دهد"
    },
    "summary": {
-    "en": "The technology remains in an early development phase, the company cautioned, but added that it could improve safety for delivery associates.",
-    "fa": "این تکنولوژی در مرحله توسعه اولیه باقی می ماند، این شرکت هشدار داد، اما اضافه کرد که می تواند امنیت را برای همکاران تحویل بهبود بخشد."
+    "en": "The company has added hundreds of new markets to the service over the past year alongside a dedicated “Grocery” tab to its Amazon Shopping app and website.",
+    "fa": "این شرکت در طول سال گذشته صدها بازار جدید را در کنار یک برگه اختصاصی “Grocery” به برنامه خرید آمازون و وب سایت خود اضافه کرده است."
    }
   },
   {
    "id": "tr36",
+   "section": "trade",
+   "source": "World Trade Organization",
+   "link": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+   "published": "2026-12-11T00:00:00+00:00",
+   "title": {
+    "en": "Barometer signals resilient goods trade through the end of 2026",
+    "fa": "Barometer نشان می دهد که تجارت کالاهای انعطاف پذیر از طریق پایان 2026"
+   },
+   "summary": {
+    "en": "Global goods trade is expected to remain resilient through the fourth quarter of 2026 according to the WTO Goods Trade Barometer released on 11 December. Merchandise trade volumes should be supported by rising export orders, resurgent container shipping and…",
+    "fa": "انتظار می رود تجارت جهانی کالاها از طریق چهارم 2026 با توجه به سازمان تجارت جهانی کالا بارومتر در 11 دسامبر انعطاف پذیر باقی بماند. حجم معاملات Merchandise باید با افزایش سفارشات صادرات، حمل و نقل مجدد کانتینر و ..."
+   }
+  },
+  {
+   "id": "tr37",
    "section": "trade",
    "source": "World Trade Organization",
    "link": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
@@ -760,29 +774,14 @@
    }
   },
   {
-   "id": "tr37",
-   "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
-   "published": "2026-12-08T00:00:00+00:00",
-   "title": {
-    "en": "Trade Policy Review: European Union",
-    "fa": "بررسی سیاست تجاری: اتحادیه اروپا"
-   },
-   "summary": {
-    "en": "The sixteenth review of the trade policies and practices of the European Union takes place on 8 and 10 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the European Union.",
-    "fa": "بررسی شانزدهم سیاست های تجاری و شیوه های اتحادیه اروپا در 8 و 10 دسامبر 2026 صورت می گیرد. اساس این بررسی گزارشی توسط دبیرخانه سازمان تجارت جهانی و گزارش اتحادیه اروپا است."
-   }
-  },
-  {
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/editor-s-picks/interview/india-s-assam-invites-japanese-supply-chain-investment-ahead-of-tata-chip-plant-start",
+   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
    "published": "",
    "title": {
-    "en": "India's Assam invites Japanese supply chain investment ahead of Tata chip plant start",
-    "fa": "Assam هند سرمایه گذاری زنجیره تامین ژاپن را پیش از شروع گیاه Tata دعوت می کند"
+    "en": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+    "fa": "رونق هوش مصنوعی خط لوله بدون پرده ژاپن را برای ثبت ۱۹ شرکت افزایش می دهد"
    },
    "summary": {
     "en": "",
@@ -793,11 +792,11 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity",
+   "link": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules",
    "published": "",
    "title": {
-    "en": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
-    "fa": "پاناسونیک از دم کردن از اتصالات Nvidia لذت می برد، ظرفیت باتری"
+    "en": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
+    "fa": "تقاضای چین برای آپارتمان های توکیو در قوانین سخت گیرانه ویزای ژاپن کاهش می یابد"
    },
    "summary": {
     "en": "",
