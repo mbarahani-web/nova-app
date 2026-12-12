@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T18:37:11+00:00",
- "date": "2026-12-11",
+ "generated_at": "2026-12-12T17:16:40+00:00",
+ "date": "2026-12-12",
  "translated": true,
  "translator": "argos",
  "translator_error": "",
@@ -85,7 +85,7 @@
    "section": "economy",
    "source": "Deutsche Welle",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "dropped": 0,
    "error": ""
   },
@@ -148,9 +148,10 @@
   {
    "section": "management",
    "source": "MIT Sloan Management Review",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "dropped": 0,
+   "error": ""
   },
   {
    "section": "management",
@@ -212,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "dropped": 0,
    "error": ""
   }
@@ -221,121 +222,121 @@
   {
    "id": "ec1",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
-   "published": "2026-12-11T18:29:47+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-12T17:00:00+00:00",
    "title": {
-    "en": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
-    "fa": "دموکرات ها راه هایی برای بازسازی تعرفه های ترامپ و محدود کردن جنگ تجاری را مشاهده می کنند"
+    "en": "StubHub Rewrites the Rules for Customers Who Complain",
+    "fa": "StubHub قوانین را برای مشتریانی که شکایت می کنند بازنویسی می کند"
    },
    "summary": {
-    "en": "The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries.",
-    "fa": "این حرکت به این دلیل است که دولت ترامپ تلاش می کند کنگره را تشویق کند تا برخی از وظایف را برای محافظت از صنایع حیاتی انجام دهد."
+    "en": "Arbitration is how StubHub customers often get their money back. The process now costs money to file, closes after a year and must be kept secret.",
+    "fa": "داوری این است که مشتریان StubHub اغلب پول خود را پس می گیرند. این فرآیند در حال حاضر هزینه فایل را دارد و بعد از یک سال بسته می شود و باید مخفی نگه داشته شود."
    }
   },
   {
    "id": "ec2",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-   "published": "2026-12-11T18:24:38+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+   "published": "2026-12-12T16:17:01+00:00",
    "title": {
-    "en": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-    "fa": "هک افشای جزئیات پاسپورت شاهزاده هری، بیل گیتس و رهبران بیشتر"
+    "en": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+    "fa": "شهر منچستر ممکن است از پرداخت تا £ 58، تجزیه و تحلیل نشان می دهد"
    },
    "summary": {
-    "en": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-    "fa": "یک محقق گفت که او سیستم های کنترل مرزی شش کشور را نقض کرده و به اسناد مسافرتی امانوئل ماکرون، نارا مودی، شاهزاده هری، بیل گیتس و دیگران دسترسی دارد."
+    "en": "Thinktank claims club’s £10m-a-year payments to players for ‘image rights’ were largely disguised wages Manchester City may have avoided paying as much as £58m of tax in just eight seasons, according to expert analysis. The club is facing investigations into…",
+    "fa": "Thinktank ادعا می کند که پرداخت های 10 میلیون پوندی باشگاه به بازیکنان برای \"حقوق تصویر\" به طور عمده نشان داده شده است دستمزد منچستر شهر ممکن است اجتناب از پرداخت به اندازه 58 میلیون پوند مالیات تنها در هشت فصل، با توجه به تجزیه و تحلیل کارشناسان. باشگاه با تحقیقات در مورد ..."
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
-   "published": "2026-12-11T18:20:47+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+   "published": "2026-12-12T16:00:38+00:00",
    "title": {
-    "en": "Executive Dialogue: Financing China’s Transition",
-    "fa": "گفتگوی اجرایی: تأمین مالی انتقال چین"
+    "en": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+    "fa": "انگلیسی ها قمار را بر سر وام های خود نگه می دارند. آنها نیاز به کمک برای به دست آوردن شانس بهتر دارند"
    },
    "summary": {
-    "en": "China’s energy transition is becoming increasingly global, strengthening the links between its domestic economy and international capital markets. Growing demand for clean technology, competition in artificial intelligence and changes in global energy systems…",
-    "fa": "انتقال انرژی چین به طور فزاینده ای جهانی شده و ارتباط بین اقتصاد داخلی و بازارهای سرمایه بین المللی را تقویت می کند. افزایش تقاضا برای تکنولوژی پاک، رقابت در هوش مصنوعی و تغییرات در سیستم های انرژی جهانی"
+    "en": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every throw of the dice. Across parts of the…",
+    "fa": "تنها اقدام مشترک از دولت و بانک انگلستان می تواند فشار مالی نرخ متغیر را کاهش دهد که بریتانیا دارای یک مشکل قمار است. و به عنوان یک ملت قماربازان، ما از زمان و پول با هر پرتاب تاس فرار می کنیم. در قسمت هایی از ..."
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
-   "published": "2026-12-11T18:12:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
+   "published": "2026-12-12T15:50:16+00:00",
    "title": {
-    "en": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
-    "fa": "Icahn Enterprises Bondants به حقایق تقسیم می شود"
+    "en": "Anduril CEO Says US Must Scale Up Weapons Production",
+    "fa": "مدیر عامل Anduril می گوید که ایالات متحده باید تولید اسلحه را افزایش دهد"
    },
    "summary": {
-    "en": "Creditors of Carl Icahn’s holding company are consulting with two separate law firms as a major debt maturity approaches.",
-    "fa": "اعتبار دهندگان شرکت هلدینگ کارل ایل با دو شرکت حقوقی جداگانه به عنوان یک رویکرد عمده برای رشد بدهی مشورت می کنند."
+    "en": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President…",
+    "fa": "Brian SchimPF، بنیانگذار و مدیرعامل Anduril به بلومبرگ می گوید که این هفته میزبان دیوید گانورا و کریستینا رافالینی است که چرا گسترش تولید سلاح های آمریکایی برای مقابله با ایجاد نظامی چین و تقویت بازدارندگی حیاتی است. شوف همچنین درباره رئیس جمهور بحث می کند..."
    }
   },
   {
    "id": "ec5",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
-   "published": "2026-12-11T18:11:43+00:00",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-12/rubio-and-vance-navigate-political-paths-beyond-trump-video",
+   "published": "2026-12-12T15:42:56+00:00",
    "title": {
-    "en": "US Backs Latin America Tech Fund to Counter Chinese Influence",
-    "fa": "آمریکا به صندوق تکنولوژی آمریکای لاتین برای مقابله با نفوذ چین بازگشت"
+    "en": "Rubio and Vance Navigate Political Paths Beyond Trump",
+    "fa": "Rubio و Vance به مسیر های سیاسی فراتر از Trump می روند"
    },
    "summary": {
-    "en": "The US government approved an investment vehicle of up to $400 million on Friday to back technology companies across Latin America, seeking to provide an alternative to China’s growing presence in the region’s digital economy.",
-    "fa": "دولت آمریکا در روز جمعه حدود ۴۰۰ میلیون دلار برای بازگشت شرکت های فناوری در سراسر آمریکای لاتین تصویب کرد و به دنبال جایگزینی برای حضور رو به رشد چین در اقتصاد دیجیتال منطقه بود."
+    "en": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business roundtable ahead of the G-20 summit and how Vance and…",
+    "fa": "جف میسون، خبرنگار کاخ سفید بلومبرگ به بلومبرگ ملحق می شود که میزبان دیوید گلورا و لیزا ماتئو، همراه با کریستینا رافالینی در میامی است، تا در مورد کسب و کار معاون رئیس جمهور JD Vance پیش از اجلاس G-20 و چگونگی Vance و ..."
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/business/2026/dec/11/john-healey-orders-petrol-retailers-making-extra-profits-due-to-iran-war-to-drop-prices",
-   "published": "2026-12-11T18:00:11+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html",
+   "published": "2026-12-12T15:24:18+00:00",
    "title": {
-    "en": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
-    "fa": "Healey به خرده فروشان بنزین سفارش می دهد تا به دلیل جنگ ایران سود بیشتری به دست آورند"
+    "en": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
+    "fa": "هلن هان لود، یک نیروی هالیوود با یک داستان سیندرلا، Has Died"
    },
    "summary": {
-    "en": "Chancellor ‘very concerned’ about report identifying vendors not passing on price reductions at pumps John Healey has ordered petrol retailers making extra profits as a result of the Iran war to drop their prices, saying he would call them in to warn them “we…",
-    "fa": "رئیس جمهور \"بسیار نگران\" در مورد گزارش شناسایی فروشندگان که از کاهش قیمت در پمپ های پمپ جان هیلی عبور نمی کنند، به خرده فروشان بنزین سفارش داده است که سود بیشتری را در نتیجه جنگ ایران برای کاهش قیمت های خود به دست آورند و گفت که او آنها را به هشدار \"ما ..."
+    "en": "Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.",
+    "fa": "رویکرد سخت او، او را به یک معامله گر ارشد در دیزنی و DreamWorks SKG و یکی از قدرتمندترین زنان در کسب و کار فیلم تبدیل کرد. او 78 ساله بود."
    }
   },
   {
    "id": "ec7",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-11T17:48:00+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T11:14:55+00:00",
    "title": {
-    "en": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government",
-    "fa": "Stellantis فروش کارخانه کانادا را پس از معامله با دولت متوقف می کند"
+    "en": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "fa": "Ryanair و Jet2 با نفوذ داده ها در 575،000 مسافر"
    },
    "summary": {
-    "en": "Canadian officials have agreed to pay Stellantis roughly $330 million over the next three years after the automaker scrapped the sale of its Toronto-area assembly plant to a local defense firm.",
-    "fa": "مقامات کانادایی موافقت کرده اند که در سه سال آینده حدود ۳۳۰ میلیون دلار پرداخت کنند، پس از آنکه خودروساز فروش کارخانه مونتاژ تورنتو-آرتا را به یک شرکت دفاع محلی واگذار کرد."
+    "en": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "fa": "رایان ایر گفت که این نقض اطلاعات در حدود ۵۰۰ هزار مسافر بوده است، در حالی که جت ۲ گفته است ۷۰۰۰ مشتری «اطلاعات شخصی محدود» خود را تحت تاثیر قرار داده اند."
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T13:53:36+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/us-news/news-quiz-for-dec-12-2026-b8ed08e0?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-12T11:00:00+00:00",
    "title": {
-    "en": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "fa": "قیمت نفت از ماه اوت به پایین ترین حد در صلح جنگ آمریکا و ایران است"
+    "en": "News Quiz for Dec. 12, 2026",
+    "fa": "دانلود فیلم Quiz for 12 دسامبر 2026"
    },
    "summary": {
-    "en": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-    "fa": "قیمت نفت در ایالات متحده و اسرائیل پس از حوادث سقوط می کند و امید به کاهش خصومت ها در خاورمیانه را دارد."
+    "en": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz.",
+    "fa": "دانش خود را در مورد رویدادهای هفته با وال استریت ژورنال Quiz امتحان کنید."
    }
   },
   {
@@ -372,240 +373,240 @@
    "id": "te11",
    "section": "tech",
    "source": "The Verge",
-   "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-   "published": "2026-12-11T18:20:53+00:00",
+   "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+   "published": "2026-12-12T15:38:37+00:00",
    "title": {
-    "en": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-    "fa": "گزارش شده است که Netflix تا 4 میلیارد دلار برای جریان دو جام جهانی بعدی پرداخت می کند."
+    "en": "The Verge’s 2026 holiday gift guide",
+    "fa": "راهنمای هدیه تعطیلات 2026"
    },
    "summary": {
-    "en": "Netflix will stream the 2030 and 2024 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\" Bloomberg says, while the New York Post reports…",
-    "fa": "Netflix رویدادهای جام جهانی مردان ۲۰۳۰ و ۲۰۲۴ را پخش خواهد کرد و به جای رقبایی مانند فاکس و آمازون، این حقوق را به دست خواهد آورد. این توافق بین 3.5 میلیارد دلار و 4 میلیارد دلار ارزش دارد، در حالی که بلومبرگ می گوید نیویورک پست گزارش می دهد."
+    "en": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a…",
+    "fa": "هدیه دادن فقط در مورد گرفتن چیزی جامد تحت محدودیت هزینه تعیین شده نیست. این یک بیان عشق است، یک راه برای نشان دادن کسی که واقعا آنها را می شناسید. این بدان معنا نیست که شما باید همه چیز را به تنهایی انجام دهید. گاهی فقط به یک ..."
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-   "published": "2026-12-11T18:13:47+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+   "published": "2026-12-12T14:46:00+00:00",
    "title": {
-    "en": "Why I didn’t miss CarPlay while driving the Rivian R2",
-    "fa": "چرا در هنگام رانندگی اتومبیل بازی را از دست ندادم"
+    "en": "Teenage Engineering’s KO-Amp is almost a knockout",
+    "fa": "KO-Amp مهندسی نوجوان تقریبا یک شکست است"
    },
    "summary": {
-    "en": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
-    "fa": "UI / UX Rivian من را تحت تاثیر قرار می دهد، اما زندگی بدون CarPlay ممکن است هزینه ای داشته باشد."
+    "en": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest…",
+    "fa": "KO-Amp 35 محصول مهندسی نوجوان شما است. به نوعی بهتر از آن است که حق داشته باشد. و در برخی دیگر، این یک مدیر ارشد است که تنها یک محصول مهندسی نوجوان می تواند باشد. و البته به نظر می رسد به عنوان جهنم سرد است. باهوش ترین ..."
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-   "published": "2026-12-11T18:10:38+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+   "published": "2026-12-12T12:53:21+00:00",
    "title": {
-    "en": "This is Microsoft’s new Windows 11 wallpaper",
-    "fa": "این مقاله جدید ویندوز 11 مایکروسافت است"
+    "en": "Nvidia’s Business Model Faces Major Overhaul",
+    "fa": "مدل کسب و کار Nvidia چهره های بزرگ Overhaul"
    },
    "summary": {
-    "en": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs…",
-    "fa": "در اوایل ماه جاری، من فاش کردم که مایکروسافت قصد دارد کاغذ دیواری پیش فرض را در ویندوز 11، پنج سال پس از شروع سیستم عامل تغییر دهد. امروز، مایکروسافت مجموعه جدید خود از ویندوز 11 را با مجموعه ای از طرح های ..."
+    "en": "Bloomberg News Senior Editor for Technology and Strategic Industries Mike Shepard joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss Nvidia’s plans to retain ownership of chips supplied to regional cloud providers to prevent illegal…",
+    "fa": "سردبیر ارشد اخبار بلومبرگ برای فناوری و صنایع استراتژیک مایک Shepard به بلومبرگ ملحق می شود که میزبان دیوید Gura و Lisa Mateo برای بحث در مورد برنامه های Nvidia برای حفظ مالکیت تراشه های عرضه شده به ارائه دهندگان ابر منطقه ای برای جلوگیری از غیر قانونی است."
    }
   },
   {
    "id": "te14",
    "section": "tech",
    "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/arts-culture/books/readers-clash-over-the-use-of-ai-in-literature-44faffa0?mod=rss_Technology",
-   "published": "2026-12-11T18:00:00+00:00",
+   "link": "https://www.wsj.com/lifestyle/you-got-invited-so-why-wont-you-rsvp-60ff7f04?mod=rss_Technology",
+   "published": "2026-12-12T12:50:00+00:00",
    "title": {
-    "en": "Readers Clash Over the Use of AI in Literature",
-    "fa": "خوانندگان درگیر در استفاده از AI در ادبیات"
+    "en": "You Got Invited. So Why Won’t You RSVP?",
+    "fa": "شما دعوت کرده اید. چرا RSVP نخواهید داشت؟"
    },
    "summary": {
-    "en": "An essay about AI-generated fiction ignites a reader debate",
-    "fa": "مقاله ای در مورد داستان های تولید شده توسط AI یک بحث خواننده را ایجاد می کند"
+    "en": "Plus, ChatGPT’s conversations with a homicidal teen, what credit-card travel insurance won’t cover and the best tech gear of 2026.",
+    "fa": "علاوه بر این، مکالمات ChatGPT با یک نوجوان همجنسگرا، چه بیمه مسافرتی کارت اعتباری پوشش نمی دهد و بهترین ابزار تکنولوژی 2026."
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video",
-   "published": "2026-12-11T17:55:47+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+   "published": "2026-12-12T12:11:14+00:00",
    "title": {
-    "en": "AI Jitters Persist as Brent Drops Below $85",
-    "fa": "AI Jitters Persist به عنوان برنت در زیر 85 دلار"
+    "en": "For sale: Custom space program, ready to launch",
+    "fa": "برای فروش: برنامه فضایی سفارشی، آماده راه اندازی"
    },
    "summary": {
-    "en": "Get a jump start on the US trading day with “Bloomberg Open Interest.” Tech stocks try to shake off AI jitters despite another setback for the data center buildout. Meanwhile, oil plunges as growth concerns add to fears of oversupply heading into 2027. And…",
-    "fa": "یک پرش در روز معاملاتی ایالات متحده با \"Bloomberg Open Interest\" شروع کنید. سهام تکنولوژی تلاش می کند تا با وجود یک راه حل دیگر برای ساخت مرکز داده، از هوش مصنوعی خارج شود. در همین حال، نفت به عنوان نگرانی های رشد به ترس از عرضه بیش از حد به 2027 اضافه می شود. و ..."
+    "en": "Countries no longer need a national space program. What does that mean for geopolitics?",
+    "fa": "کشورها دیگر نیازی به برنامه فضایی ملی ندارند. چه معنایی برای ژئوپلیتیکها دارد؟"
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/health/wellness/men-want-eight-pack-abs-but-are-they-even-attainable-50eb43d7?mod=rss_Technology",
-   "published": "2026-12-11T17:55:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data",
+   "published": "2026-12-12T10:32:11+00:00",
    "title": {
-    "en": "Men Want Eight-Pack Abs. But Are They Even Attainable?",
-    "fa": "مردان ۸-Pack Abs را می خواهند، اما آیا آنها حتی قابل تحمل هستند؟"
+    "en": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+    "fa": "Jet2 به Ryanair Flling Third-party BRAN از داده های مسافربری ملحق می شود"
    },
    "summary": {
-    "en": "Only a minority of people have the genetics to achieve eight-pack abs. That hasn’t stopped men from trying. Plus, the tea coming for matcha’s dominance and ‘Spin Wars.’",
-    "fa": "تنها اقلیتی از مردم ژنتیک را برای دستیابی به آب های هشت بسته دارند. این مانع از تلاش مردان نشده است. علاوه بر این، چای برای تسلط بازیا و \"جنگ های پین\" می آید."
+    "en": "Jet2 Plc said a data breach at a third-party payment service provider affected about 75,000 of its customers, a day after Ryanair Holdings Plc confirmed a similar incident involving the same platform.",
+    "fa": "Jet2 Plc گفت که نقض داده ها در یک ارائه دهنده خدمات پرداخت شخص ثالث، حدود ۷۵۰۰۰ مشتری را تحت تاثیر قرار داد، یک روز پس از اینکه Ryanair Holdings Plc یک حادثه مشابه را با همان پلتفرم تایید کرد."
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T17:19:25+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+   "published": "2026-12-12T10:01:04+00:00",
    "title": {
-    "en": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-    "fa": "به نظر می رسد هری، مگان و گذرنامه های سابق PM در معرض نفوذ قرار گرفته اند"
+    "en": "Iran War Could Usher in a New Energy World Order",
+    "fa": "جنگ ایران می تواند در یک نظم جهانی انرژی جدید"
    },
    "summary": {
-    "en": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-    "fa": "محقق امنیتی در مرکز این نفوذ می گوید که در سیستم های مهاجرتی شش کشور نقص هایی ایجاد کرده و به او اجازه دسترسی به میلیون ها پاسپورت و ویزا را می دهد."
+    "en": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+    "fa": "جنگ با ایران موجب سرمایه گذاری در وسایل نقلیه الکتریکی، پانل های خورشیدی و سایر فن آوری هایی شده است که مردم را از قیمت های بالای نفت و گاز دور می کند. آیا اگر قیمت سوخت کاهش یابد؟"
    }
   },
   {
    "id": "te18",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-   "published": "2026-12-11T16:25:10+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=rss_Technology",
+   "published": "2026-12-12T04:39:00+00:00",
    "title": {
-    "en": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-    "fa": "آیا می خواهید از نیش پشه ها جلوگیری کنید؟ فقط آبجو را بردارید و تنها بخوابید."
+    "en": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+    "fa": "SoftBank راه اندازی Data-Center را در دسترس آلیس هوانگ لینک قرار داد"
    },
    "summary": {
-    "en": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-    "fa": "اگر قصد دارید نیش پشه را به حداقل برسانید، شاید بر روی آبجو آهسته بروید و یک لایه اضافی از کرم ضد آفتاب اضافه کنید."
+    "en": "Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank’s Masayoshi Son.",
+    "fa": "مدیر عامل شرکت Nvidia Jensen Huang از شرکت، SkyVault، به پسر Masayoshi SoftBank صحبت کرده بود."
    }
   },
   {
    "id": "te19",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-   "published": "2026-12-11T15:27:08+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T01:00:00+00:00",
    "title": {
-    "en": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-    "fa": "قانون مجوز جدید منجر به خطوط قدرت بیشتر و خطوط لوله خواهد شد"
+    "en": "Tech Now",
+    "fa": "تکنولوژی Now"
    },
    "summary": {
-    "en": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
-    "fa": "قانونی که توسط رئیس جمهور ترامپ امضا شده است، تصویب فدرال را برای پروژه های زیربنایی که شرکت های انرژی به مدت طولانی به دنبال آن بودند، تسهیل می کند."
+    "en": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+    "fa": "Adrienne موری در فنلاند است تا ببیند که چگونه تکنولوژی به گله داران کمک می کند."
    }
   },
   {
    "id": "te20",
    "section": "tech",
    "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-   "published": "2026-12-11T13:10:00+00:00",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "published": "2026-12-11T18:23:07+00:00",
    "title": {
-    "en": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-    "fa": "دانلود بازی AI’s IVF قمارباز و برنامه ضد زنگ زدن Nvidia"
+    "en": "Why dim software factories are the way forward",
+    "fa": "چرا کارخانه های نرم افزار کوچک راه پیش رو هستند"
    },
    "summary": {
-    "en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating…",
-    "fa": "این نسخه امروز از The Download است، خبرنامه هفته ای ما که یک دوز روزانه از آنچه در دنیای تکنولوژی اتفاق می افتد را فراهم می کند. هوش مصنوعی در حال تحریک IVF است. ما نمی دانیم که آیا واقعا کمک می کند. هوش مصنوعی به سرعت در حال نفوذ است ..."
+    "en": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992…",
+    "fa": "در دهه ۱۹۸۰، بیشتر اتومبیل ها و همچنین امروزه ساخته نشده اند. اغلب قطعات به طور کامل با هم مناسب نبودند و هنوز هم به کار نیاز داشتند. تولید کنندگان در حال ساخت برای حجم بودند، با یک ذهنیت ثابت. سپس در سال 1992 ..."
    }
   },
   {
    "id": "ma21",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91645805/luxurys-next-growth-lever-is-strategic-intrigue-not-mass-visibility-luxury-marketing",
-   "published": "2026-12-11T17:44:50+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/",
+   "published": "2026-12-12T15:25:56+00:00",
    "title": {
-    "en": "Luxury’s next growth lever is strategic intrigue, not mass visibility",
-    "fa": "مزیت رشد بعدی لوکس، جذابیت استراتژیک است، نه دید جمعی"
+    "en": "AI attacks hit jobless systems in at least 17 states this month — and repurposed security tools mean a break-in takes hours instead of months",
+    "fa": "حملات AI در حداقل 17 ایالت در ماه جاری به سیستم های بدون شغل منجر می شود و ابزارهای امنیتی دوباره به این معنی است که یک وقفه ساعت ها به جای ماه به طول می انجامد."
    },
    "summary": {
-    "en": "Burberry closed London Fashion Week in September with a show that felt genuinely unpredictable yet unmistakably Burberry. Rather than chasing a generic modern look, the brand went back to its historic codes and put its British heritage front and center. Then…",
-    "fa": "بربری هفته مد لندن را در ماه سپتامبر با یک نمایش بسته است که واقعا غیر قابل پیش بینی است، اما به طور قابل توجهی بربری. به جای دنبال یک نگاه مدرن عمومی، نام تجاری به کدهای تاریخی خود بازگشت و میراث بریتانیا را در جلو و مرکز قرار داد. سپس ..."
+    "en": "The security firm Greynoise.io tracked more than 3 million attacks in the 90 days between Sept. 11 and Dec. 10, 2026, that may be attributable to AI.",
+    "fa": "شرکت امنیتی Greynoise.io بیش از 3 میلیون حمله را در 90 روز بین 11 سپتامبر و دسامبر 10، 2026 ردیابی کرد که ممکن است به AI مربوط شود."
    }
   },
   {
    "id": "ma22",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/",
-   "published": "2026-12-11T17:41:46+00:00",
+   "link": "https://fortune.com/2026/12/12/new-car-price-50000-weeks-of-pay-1990-insurance-maintenance/",
+   "published": "2026-12-12T15:25:31+00:00",
    "title": {
-    "en": "Texas Gov. Greg Abbott lost his job over $4 trillion of unbuilt data centers. His new audit exposes a lot more than missing customers",
-    "fa": "فرماندار تگزاس، گرگ ابوت شغل خود را بیش از ۴ تریلیون مرکز داده های ساخته نشده از دست داد. حسابرسی جدید او بیش از مشتریان گمشده را افشا می کند"
+    "en": "New cars cost over $50,000 on average — but they’re still cheaper than they were in 1990",
+    "fa": "اتومبیل های جدید به طور متوسط بیش از 50 هزار دلار هزینه دارند اما ارزان تر از سال 1990 هستند."
    },
    "summary": {
-    "en": "“Most facilities are seeking interconnection before they have a customer,” the state’s grid operator found: about two-thirds of them.",
-    "fa": "\"اکثر امکانات قبل از اینکه مشتری داشته باشند، به دنبال اتصال هستند\"، اپراتور شبکه دولتی پیدا کرد: حدود دو سوم آنها."
+    "en": "From 1990 to 2025, the cost of insuring a car increased by almost a factor of four, while inflation roughly doubled.",
+    "fa": "از سال 1990 تا 2025، هزینه بیمه یک ماشین تقریباً به یک عامل چهار افزایش یافت، در حالی که تورم تقریباً دو برابر شد."
    }
   },
   {
    "id": "ma23",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91656861/how-much-can-democrats-actually-deliver-on-affordability-once-they-take-over-congress",
-   "published": "2026-12-11T17:30:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/12/giving-pledge-billionaires-moral-duty-tax-breaks/",
+   "published": "2026-12-12T15:24:16+00:00",
    "title": {
-    "en": "How much can Democrats actually deliver on affordability once they take over Congress?",
-    "fa": "دموکرات ها در واقع چه میزان می توانند پس از ورود به کنگره، در اختیار دارند؟"
+    "en": "Nearly 70% of billionaires who signed the Giving Pledge since 2020 call giving a duty, up from 37% in 2010 — and none mention the tax breaks",
+    "fa": "نزدیک به ۷۰ درصد از میلیاردرهایی که از سال ۲۰۲۰ به امضا رسیده اند، از ۳۷ درصد در سال ۲۰۱۰ به یک وظیفه عمل می کنند و هیچ کدام از آنها معافیت مالیاتی را ذکر نکرده اند."
    },
    "summary": {
-    "en": "Democrats are returning to power in Congress after a campaign in which they pledged to address affordability . But they may run into the same problem as Joe Biden and Donald Trump: There are limits to what the federal government can do to lower prices and…",
-    "fa": "دموکرات ها پس از کمپینی که در آن متعهد شدند به قدرت در کنگره باز می گردند. اما ممکن است به همان مشکل جو بایدن و دونالد ترامپ وارد شوند: محدودیت هایی برای آنچه دولت فدرال می تواند برای کاهش قیمت ها و ..."
+    "en": "The total of more than 250 Giving Pledge signatories from over 30 countries represent 7%-8% of the world’s more than 3,000 billionaires.",
+    "fa": "مجموع بیش از ۲۵۰ امضا کننده از بیش از ۳۰ کشور، ۷-۸ درصد از بیش از ۳۰۰۰ میلیاردر جهان را تشکیل می دهد."
    }
   },
   {
    "id": "ma24",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
-   "published": "2026-12-11T17:25:54+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91652738/why-silent-speech-is-ais-new-frontier",
+   "published": "2026-12-12T12:00:00+00:00",
    "title": {
-    "en": "His dad grew up with ‘little money for savings.’ Now Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids",
-    "fa": "پدرش با «پول کوچک برای پس انداز» بزرگ شد. در حال حاضر یکی از بنیانگذاران Anthropic تام براون سهام را به حدود 20 میلیون کودک می دهد"
+    "en": "Why ‘silent speech’ is AI’s new frontier",
+    "fa": "چرا \"سخنرانی خاموش\" مرز جدید AI است"
    },
    "summary": {
-    "en": "Brown and his wife will give a share to every child born from 2022 through 2026, following Musk, Shotwell and the Dells after Anthropic’s record IPO.",
-    "fa": "براون و همسرش به هر کودکی که از سال ۲۰۲۲ تا ۲۰۲۶ به دنیا آمده اند، پس از ماسک، شوول و دل ها پس از رکورد IPO Anthropic به اشتراک می گذارند."
+    "en": "We are headed into the era of the always-on AI agent in which we will all have one or several personal minions ready to obey our every command. It’s the premise of Meta’s Muse Charm or OpenAI’s Dots . Speak thy word, Master. And so thou dost speak. 24/7. On a…",
+    "fa": "ما به عصر عامل همیشه در AI هدایت می شویم که در آن همه ما یک یا چند دقیقه شخصی آماده برای اطاعت از هر دستور داریم. این فرضیه از Muse Meta یا OpenAI’s Dots است. کلمه خود را بگویید، استاد. شما سخن می گویید. 24/7 در یک ..."
    }
   },
   {
    "id": "ma25",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/11/fed-chair-kevin-warsh-massive-revolt-lunch-rate-hikes-family-fight-forward-guidance/",
-   "published": "2026-12-11T17:16:29+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91656942/college-football-programs-are-using-fake-nil-deals-to-cheat-and-regulators-cant-stop-it",
+   "published": "2026-12-12T11:00:00+00:00",
    "title": {
-    "en": "Fed Chair Kevin Warsh’s ‘family fight’ at the Fed included a ‘massive revolt’ from his colleagues over a sacred cow: lunch",
-    "fa": "رئیس فدرال رزرو، \"مبارزه خانوادگی\" کوین وارش در فدرال رزرو شامل یک \"شورشی\" از همکارانش بر روی یک گاو مقدس بود: ناهار"
+    "en": "College football programs are using fake NIL deals to cheat, and regulators can’t stop it",
+    "fa": "برنامه های فوتبال کالج از معاملات جعلی NIL برای تقلب استفاده می کنند و قانونگذاران نمی توانند آن را متوقف کنند."
    },
    "summary": {
-    "en": "\"I haven't made that mistake again. Yesterday we took the full hour. So I'm taking some lessons from the rank and file as well.\"",
-    "fa": "«من دیگر این اشتباه را نکرده ام. دیروز تمام ساعت را گرفتیم. بنابراین من هم از رتبه و فایل درس می گیرم.»"
+    "en": "Remember when colleges cheated by paying student-athletes the old-fashioned way: under the table, off the books, through wealthy boosters? Those were the days. Now, top college athletes can make millions selling the rights to their name, image, and likeness…",
+    "fa": "به یاد داشته باشید که وقتی کالج ها با پرداخت هزینه های دانشجویی به شیوه قدیمی فریب خوردند: زیر میز، از طریق تقویت کننده های ثروتمند؟ آن روزها بودند. در حال حاضر، ورزشکاران برتر می توانند میلیون ها نفر را به فروش حقوق به نام، تصویر و شباهت خود وادار کنند."
    }
   },
   {
    "id": "ma26",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91656981/gme-stock-down-today-why-gamestop-investors-are-rattled",
-   "published": "2026-12-11T16:41:00+00:00",
+   "link": "https://www.fastcompany.com/91657254/housing-market-homebuilder-toll-brothers-is-preparing-to-buy-land-from-distressed-builders",
+   "published": "2026-12-12T11:00:00+00:00",
    "title": {
-    "en": "GameStop shares are sinking. Here’s why investors are sending GME stock lower today",
-    "fa": "سهام GameStop در حال غرق شدن است. به همین دلیل است که سرمایه گذاران امروز سهام GME را پایین تر می فرستند."
+    "en": "Giant luxury homebuilder Toll Brothers is preparing to buy land from housing market distressed builders",
+    "fa": "بزرگ خانه ساز لوکس برادران تول آماده خرید زمین از سازندگان بازار مسکن پریشان"
    },
    "summary": {
-    "en": "Shares in GameStop Corp. (NYSE: GME), the meme-stock poster child that is desperate to shake that image, are sinking in early trading this morning after the video game retailer announced news that is rattling investors. The company is considering issuing up…",
-    "fa": "به اشتراک گذاری در GameStop Corp. (NYSE: GME)، کودک پوستر meme-stock که ناامید به لرزش آن تصویر است، صبح زود هنگام در تجارت غرق می شود پس از خرده فروش بازی های ویدئویی خبر داد که سرمایه گذاران را به چالش می کشد. این شرکت در حال بررسی صدور ..."
+    "en": "Want more housing market stories from Lance Lambert’s ResiClub in your inbox? Subscribe to the ResiClub newsletter . While the pace has ebbed and flowed, the nationally aggregated housing market has been passing through a post-boom cyclical cooling window…",
+    "fa": "آیا می خواهید داستان های بازار مسکن بیشتری از لیدل لمبرت در صندوق ورودی خود داشته باشید؟ اشتراک خبرنامه ResiClub در حالی که سرعت از بین رفته و جریان یافته است، بازار مسکن در سطح ملی از طریق یک پنجره خنک کننده پس ازboom عبور کرده است."
    }
   },
   {
@@ -627,7 +628,22 @@
    "id": "ma28",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/healthcare/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
+   "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
+   "published": "",
+   "title": {
+    "en": "AI’s next power play: Perspectives on the future of AI infrastructure",
+    "fa": "بازی قدرت بعدی AI: چشم انداز در آینده زیرساخت های AI"
+   },
+   "summary": {
+    "en": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two decades.",
+    "fa": "مراکز داده در فضا، خنک کننده پیشرفته، انرژی هسته ای: فن آوری های جدید و نوآوری ها می توانند به طور چشمگیری زیرساخت های AI را طی دو دهه آینده تبدیل کنند."
+   }
+  },
+  {
+   "id": "ma29",
+   "section": "management",
+   "source": "McKinsey",
+   "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
    "published": "",
    "title": {
     "en": "Scaling agentic AI across the healthcare revenue cycle",
@@ -635,86 +651,86 @@
    },
    "summary": {
     "en": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
-    "fa": "اکثر سیستم های بهداشتی در حال حاضر از AI در چرخه درآمد استفاده می کنند، اما تعداد کمی از آنها نتایج ملموسی را مشاهده کرده اند. موفقیت ناشی از همکاری در سراسر توابع و ایجاد سیستم عامل برای ارکستر، هوش و کنترل کیفیت است."
-   }
-  },
-  {
-   "id": "ma29",
-   "section": "management",
-   "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
-   "published": "",
-   "title": {
-    "en": "Supply chain resilience in a semiconductor-powered world",
-    "fa": "انعطاف پذیری زنجیره تامین در یک جهان نیمه هادی"
-   },
-   "summary": {
-    "en": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",
-    "fa": "در میان افزایش ریسک های بی ثباتی و اختلالات ژئوپلتیک، تولید کنندگانی که گزینه های تراشه را به عنوان تصمیم های استراتژیک درمان می کنند و ثبات عرضه بلند مدت را ایجاد می کنند، مزیت رقابتی به دست خواهند آورد."
+    "fa": "اکثر سیستم های بهداشتی در حال حاضر از AI در چرخه درآمد استفاده می کنند، اما تعداد کمی از آنها نتایج ملموسی را مشاهده کرده اند. موفقیت ناشی از همکاری در سراسر توابع و ساخت سیستم عامل برای ارکستر، هوش و کنترل کیفیت است."
    }
   },
   {
    "id": "tr30",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-   "published": "2026-12-11T18:20:58+00:00",
+   "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+   "published": "2026-12-12T16:32:56+00:00",
    "title": {
-    "en": "Bessent’s market interventions fade as investors bet against ‘the house’",
-    "fa": "مداخلات بازار Bessent از بین می رود زیرا سرمایه گذاران در برابر \"خانه\" شرط می گیرند."
+    "en": "11 dead and over 1,000 injured in Serbian arms factory explosions",
+    "fa": "11 کشته و بیش از 1000 زخمی در انفجار کارخانه اسلحه صربستان"
    },
    "summary": {
-    "en": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
-    "fa": "ین تقریبا تمام دستاوردهای ناشی از مداخله را به دست می آورد، در حالی که بازپرداخت ها نتوانسته اند خزانه های آمریکا را بلند کنند."
+    "en": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+    "fa": "مقامات در حال بررسی خرابکاری بالقوه به عنوان حادثه تخریب شهر کوچک جنوب غربی بلگراد هستند"
    }
   },
   {
    "id": "tr31",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-   "published": "2026-12-11T18:05:32+00:00",
+   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "published": "2026-12-12T16:28:45+00:00",
    "title": {
-    "en": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-    "fa": "ترامپ می گوید پوتین در جنگ با اوکراین موافقت کرد"
+    "en": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+    "fa": "از شانه های ورزشی گرفته تا قراردادهای انتخاباتی، اینجا جایی است که معاملات بزرگ بلوک Kalshi اتفاق می افتد"
    },
    "summary": {
-    "en": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
-    "fa": "دونالد ترامپ گفت که در گفتگو با ولادیمیر پوتین، رهبر روسیه، جزئیات یک مبادله 3404 نفره با اوکراین را نهایی کردند."
+    "en": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+    "fa": "تجزیه و تحلیل CNBC یک تمرکز بزرگ از معاملات بلوک Kalshi درگیر قراردادهای ورزشی به عنوان موسسات استفاده از پلت فرم برای مقابله با خطرات خاص رویداد."
    }
   },
   {
    "id": "tr32",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-   "published": "2026-12-11T17:59:51+00:00",
+   "link": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+   "published": "2026-12-12T15:33:14+00:00",
    "title": {
-    "en": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-    "fa": "Netflix آمازون، Fox-Univision را برای حقوق ایالات متحده تا سال 2030، 2034 جام جهانی"
+    "en": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+    "fa": "تامین مالی هوش مصنوعی ترس ها و سهام یک چکش فدرال رای می دهد. این چیزی است که ما خرید و فروش می کنیم"
    },
    "summary": {
-    "en": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
-    "fa": "Netflix برنده حقوق پخش ایالات متحده به 2030، 2034 جام جهانی با پیشنهاد حدود 3.8 میلیارد دلار برای هر دو."
+    "en": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+    "fa": "ما تعدادی از موقعیت های برش را تنظیم کردیم و به طور انتخابی دی را در نام های دیگر خریداری کردیم."
    }
   },
   {
    "id": "tr33",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
-   "published": "2026-12-11T17:56:22+00:00",
+   "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+   "published": "2026-12-12T14:00:06+00:00",
    "title": {
-    "en": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
-    "fa": "شرکت سرمایه گذاری دونالد ترامپ جونیور ۹۴ میلیون دلار برای اولین پروژه املاک و مستغلات دریافت می کند"
+    "en": "Iran expands attacks to throttle Gulf oil exports",
+    "fa": "ایران حملات را به صادرات نفت خلیج فارس گسترش می دهد"
    },
    "summary": {
-    "en": "Funding provided by Arkansas-based lender to help begin work on a housing development in Florida",
-    "fa": "بودجه ارائه شده توسط وام دهنده مبتنی بر آرکانزاس برای کمک به شروع کار بر توسعه مسکن در فلوریدا"
+    "en": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+    "fa": "مالکان کشتی پس از اینکه کشتی ها از Fujairah در خلیج عمان خارج شدند، مجدداً به سیستم انتقال تجدید نظر می کنند."
    }
   },
   {
    "id": "tr34",
+   "section": "trade",
+   "source": "Supply Chain Dive",
+   "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+   "published": "2026-12-11T20:12:00+00:00",
+   "title": {
+    "en": "Gofo restricts heavier package entry amid peak season volume surge",
+    "fa": "Gofo ورودی بسته سنگین تر را در میان افزایش حجم فصل اوج محدود می کند"
+   },
+   "summary": {
+    "en": "Shippers should \"make every effort to route\" affected parcels to other carriers during the holiday stretch, per a customer communication.",
+    "fa": "شرکت کنندگان باید \"هر تلاش برای مسیر\" بسته های آسیب دیده به سایر حامل ها در طول تعطیلات، در هر یک از ارتباطات مشتری."
+   }
+  },
+  {
+   "id": "tr35",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
@@ -726,21 +742,6 @@
    "summary": {
     "en": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.",
     "fa": "تولید کننده خودرو ادعا می کند که بخش 301 را با شناسایی نادرست کشور مبدا برای ریل های سقف مورد استفاده برای SUV X7 خود، با توجه به DOJ، از دست داد."
-   }
-  },
-  {
-   "id": "tr35",
-   "section": "trade",
-   "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
-   "published": "2026-12-11T15:00:00+00:00",
-   "title": {
-    "en": "Amazon expands coverage of same-day delivery with fresh groceries",
-    "fa": "آمازون پوشش تحویل یک روزه با مواد غذایی تازه را گسترش می دهد"
-   },
-   "summary": {
-    "en": "The company has added hundreds of new markets to the service over the past year alongside a dedicated “Grocery” tab to its Amazon Shopping app and website.",
-    "fa": "این شرکت در طول سال گذشته صدها بازار جدید را در کنار یک برگه اختصاصی “Grocery” به برنامه خرید آمازون و وب سایت خود اضافه کرده است."
    }
   },
   {
@@ -777,11 +778,11 @@
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
+   "link": "https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup",
    "published": "",
    "title": {
-    "en": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
-    "fa": "رونق هوش مصنوعی خط لوله بدون پرده ژاپن را برای ثبت ۱۹ شرکت افزایش می دهد"
+    "en": "7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup",
+    "fa": "7-Eleven Japan woos 1mn ویتنامی، ساکنان نپال با خط غذایی جدید"
    },
    "summary": {
     "en": "",
@@ -792,11 +793,11 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules",
+   "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
    "published": "",
    "title": {
-    "en": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
-    "fa": "تقاضای چین برای آپارتمان های توکیو در قوانین سخت گیرانه ویزای ژاپن کاهش می یابد"
+    "en": "US-China AI safety talks falter under fresh chip export curbs",
+    "fa": "امنیت AI ایالات متحده و چین در زیر محدودیت های صادرات تراشه های تازه مذاکره می کند"
    },
    "summary": {
     "en": "",
