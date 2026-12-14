@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T16:35:28+00:00",
- "date": "2026-12-13",
+ "generated_at": "2026-12-14T17:57:00+00:00",
+ "date": "2026-12-14",
  "translated": true,
  "translator": "argos",
  "translator_error": "",
@@ -53,7 +53,7 @@
    "section": "economy",
    "source": "The Economist",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "dropped": 0,
    "error": ""
   },
@@ -61,7 +61,7 @@
    "section": "economy",
    "source": "The Economist",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "dropped": 0,
    "error": ""
   },
@@ -85,7 +85,7 @@
    "section": "economy",
    "source": "Deutsche Welle",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "dropped": 0,
    "error": ""
   },
@@ -213,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "dropped": 0,
    "error": ""
   }
@@ -222,530 +222,545 @@
   {
    "id": "ec1",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-   "published": "2026-12-13T16:23:19+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-14T17:52:09+00:00",
    "title": {
-    "en": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-    "fa": "Nvidia Saga یک تغییر بازی برای روابط اروپا با ایالات متحده و چین است"
+    "en": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+    "fa": "شرکت سرمایه گذاری AJ Bell با مظنون به حمله سایبری روبرو می شود"
    },
    "summary": {
-    "en": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-    "fa": "اروپا مدت ها است که در وسط جادوگری ابرقدرت برای برتری تکنولوژی بوده است. در حال حاضر، منافع خود را در میان سوء ظن های افزایش یافته با شواهدی از ایالات متحده ضعیف است."
+    "en": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+    "fa": "این شرکت می گوید که \"یک حادثه امنیتی\" را شناسایی کرده و با مشتریان آسیب دیده ارتباط دارد."
    }
   },
   {
    "id": "ec2",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video",
-   "published": "2026-12-13T16:00:11+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-sachs-cuts-2027-us-growth-forecast-after-market-wobbles",
+   "published": "2026-12-14T17:49:14+00:00",
    "title": {
-    "en": "Bookmarked: News Stories On Our Reading List",
-    "fa": "بایگانی برچسب ها: News Stories On Our reading List"
+    "en": "Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles",
+    "fa": "گلدمن ساکس پیش بینی رشد 2027 ایالات متحده پس از بازار را کاهش می دهد"
    },
    "summary": {
-    "en": "Join hosts David Gura, Lisa Mateo and Alexis Christoforous on Bloomberg This Weekend for Bookmarked, where they share stories that caught their attention over the past week. (Source: Bloomberg)",
-    "fa": "پیوستن به میزبان David Gura، Lisa Mateo و الکسیس Christoforous در بلومبرگ این آخر هفته برای Bookmarked، جایی که آنها داستان هایی را به اشتراک می گذارند که در هفته گذشته توجه خود را جلب کرده اند. (منبع: Bloomberg)"
+    "en": "Goldman Sachs Group Inc. lowered its US economic growth forecast little more than a month after releasing its 2027 macro outlook — incorporating recent financial volatility that’s tempered some enthusiasm over artificial intelligence.",
+    "fa": "Goldman Sachs Group Inc. پیش بینی رشد اقتصادی ایالات متحده را کمی بیش از یک ماه پس از انتشار چشم انداز 2027 کلان خود کاهش داد - با استفاده از نوسانات مالی اخیر که برخی از شور و شوق بیش از هوش مصنوعی را از بین می برد."
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
-   "published": "2026-12-13T16:00:00+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
+   "published": "2026-12-14T17:46:10+00:00",
    "title": {
-    "en": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
-    "fa": "وال استریت از \"Washout\" عمیق تر می ترسد نیاز به سهام Rebound"
+    "en": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
+    "fa": "آیا کنگره به سگ ها و گربه ها یک درمان برای تعطیلات می دهد؟"
    },
    "summary": {
-    "en": "For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.",
-    "fa": "برای ماه ها، سرمایه گذاران بیهوده به مجموعه ای از رویدادهای مهم نگاه کرده اند که امیدوار بودند روح حیوانات وال استریت را احیا کنند و یک بازگشت سالانه در سهام ایجاد کنند."
+    "en": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
+    "fa": "فروشگاه های بزرگ جعبه حیوانات غذایی را به جای اهدا کردن آن دور می کنند، زیرا آنها می ترسند اگر یک حیوان بیمار شود. لایحه ای که از مسئولیت آنها محافظت می کند، در نهایت برای رای گیری است."
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-   "published": "2026-12-13T15:54:09+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/imf-says-zimbabwe-s-performance-under-program-has-been-strong",
+   "published": "2026-12-14T17:45:58+00:00",
    "title": {
-    "en": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-    "fa": "برنامه ریزی برای 1 میلیون مرکز داده در فضا با \"هزینه قابل توجه\" به انسان و محیط زیست خواهد آمد"
+    "en": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong",
+    "fa": "صندوق بین المللی پول می گوید برنامه اجرایی زیمبابوه قوی بوده است"
    },
    "summary": {
-    "en": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network…",
-    "fa": "FCC شبکه واقعیت مجازی را بدون هیچ گونه بررسی زیست محیطی تایید کرد، زیرا فضا Advocates قلمرو ایالات متحده نیست که این تصمیم توسط کمیسیون ارتباطات فدرال دولت ترامپ (FCC) برای تایید درخواست مجوز شبکه ذهن ستاره ایکس باکس است."
+    "en": "The International Monetary Fund said it had reached agreement with Zimbabwe on the third review of the southern African country’s staff-monitored program, noting its performance “has been strong.”",
+    "fa": "صندوق بین المللی پول گفت که در بررسی سوم برنامه نظارت کارکنان آفریقای جنوبی با زیمبابوه به توافق رسیده است و عملکرد آن \"قوی بوده است\"."
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
-   "published": "2026-12-13T15:25:28+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+   "published": "2026-12-14T17:38:50+00:00",
    "title": {
-    "en": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
-    "fa": "متوقف کردن دموکراسی انگلیس برای تبدیل شدن به «نژاد اسلحه بین میلیاردرها»"
+    "en": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+    "fa": "لیزا کوک، فرماندار فدرال رزرو که توسط Trump هدف قرار گرفته است، به Face Fresh Scrutiny در جلسه بسته شده -Door Hear"
    },
    "summary": {
-    "en": "Donations cap in elections bill is about ‘more than party funding’, says letter from organisations including Greenpeace UK Andy Burnham has been urged to stop British democracy becoming “an arms race between billionaires”,before a battle over political…",
-    "fa": "یادداشت ها در لایحه انتخابات در مورد \"بیش از بودجه حزب\" است، می گوید نامه ای از سازمان هایی از جمله Greenpeace UK Andy Burnham خواسته شده است تا دموکراسی بریتانیا را متوقف کند تا \"نژاد تسلیحاتی بین میلیاردرها\" شود، قبل از نبرد بر سر سیاست..."
+    "en": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
+    "fa": "یک سوم نمایندگان رئیس جمهور ترامپ در حال تحقیق در مورد Lisa D. Cook، یک فرماندار فدرال رزرو است که آقای ترامپ در تلاش است تا اتهامات اثبات نشده تقلب وام مسکن را به آتش بکشد."
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "The Economist",
-   "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
-   "published": "2026-12-13T11:27:47+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-756f5a85?mod=rss_markets_main",
+   "published": "2026-12-14T17:24:00+00:00",
    "title": {
-    "en": "European banks lack continental scale. Can they bulk up?",
-    "fa": "بانک های اروپایی فاقد مقیاس قاره ای هستند. آیا می توانند بزرگ شوند؟"
+    "en": "Financial Services Roundup: Market Talk",
+    "fa": "خدمات مالی Roundup: Market Talk"
    },
    "summary": {
-    "en": "Consolidation is happening, but only country by country",
-    "fa": "ثبات در حال وقوع است، اما تنها کشور توسط کشور"
+    "en": "Find insight on Ebitcoin, European insurance stocks and more in the latest Market Talks covering Financial Services.",
+    "fa": "پیدا کردن بینش در Ebitcoin، سهام بیمه اروپا و بیشتر در آخرین مذاکرات بازار پوشش خدمات مالی."
    }
   },
   {
    "id": "ec7",
    "section": "economy",
    "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=rss_markets_main",
-   "published": "2026-12-13T10:30:00+00:00",
+   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2c2c1f06?mod=rss_markets_main",
+   "published": "2026-12-14T17:24:00+00:00",
    "title": {
-    "en": "One Company Has Cracked the Code to Selling Luxury Online",
-    "fa": "یک شرکت کد فروش لوکس آنلاین را رد کرده است"
+    "en": "Basic Materials Roundup: Market Talk",
+    "fa": "Roundup مواد پایه: Market Talk"
    },
    "summary": {
-    "en": "Online bargains for luxury goods are getting harder to find while this retailer is keeping things high-end.",
-    "fa": "معامله آنلاین برای کالاهای لوکس سخت تر می شود در حالی که این خرده فروش نگه داشتن همه چیز بالا است."
+    "en": "Find insight on gold’s selloff, Whitehaven Coal’s mine-stake acquisition and more in the latest Market Talks covering Basic Materials.",
+    "fa": "کشف بینش در مورد فروش طلا، استخراج معادن زغال سنگ سفید و بیشتر در آخرین مذاکرات بازار پوشش مواد پایه."
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html",
-   "published": "2026-12-13T10:00:39+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "published": "2026-12-14T17:21:14+00:00",
    "title": {
-    "en": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
-    "fa": "نوجوانان به تمام چیزهایی که غیر واقعی یا Uncool هستند: \"این A.I است.\""
+    "en": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
+    "fa": "کاخ سفید در مورد لیزا کوک به عنوان پیشنهاد برای برکناری فرماندار فدرال همچنان شنیده است"
    },
    "summary": {
-    "en": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
-    "fa": "در مواجهه با اختلالات هوش مصنوعی، جوانان تکنولوژی را به یک خط مشت تبدیل می کنند."
+    "en": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday, with White House officials conducting a…",
+    "fa": "کاخ سفید همچنان به بررسی فرماندار فدرال فدرال رزرو با وجود اخراج عالی دادگاه ترامپ از جنگ غیرقانونی دونالد ترامپ برای برکناری فرماندار فدرال رزرو ایالات متحده، لیزا کوک از صندلی خود ادامه می دهد و مقامات کاخ سفید در حال انجام..."
    }
   },
   {
    "id": "ec9",
    "section": "economy",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-13T07:13:08+00:00",
+   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-14T15:44:55+00:00",
    "title": {
-    "en": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-    "fa": "من کریسمس را برای پسرم انتخاب می کنم تا درد دندانم را برطرف کنم - نمی توانم هر دو را تحمل کنم"
+    "en": "Trade wars, real wars and the economics of the G20",
+    "fa": "جنگ های تجاری، جنگ های واقعی و اقتصاد G20"
    },
    "summary": {
-    "en": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
-    "fa": "لوسی متیوز کار می کند و اعتبار جهانی دارد، اما می گوید که نمی تواند دندان خود را ثابت کند."
+    "en": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+    "fa": "از جنگ های تجاری گرفته تا جنگ های واقعی و خطرات ناشی از هوش مصنوعی، اسلام فال بی بی بی سی مسائل بزرگ روی میز را در اجلاس G20 پنهان می کند."
    }
   },
   {
    "id": "ec10",
    "section": "economy",
-   "source": "Deutsche Welle",
-   "link": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
-   "published": "2026-12-10T10:25:00+00:00",
+   "source": "The Economist",
+   "link": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+   "published": "2026-12-14T15:10:48+00:00",
    "title": {
-    "en": "How China's WTO membership changed global trade forever",
-    "fa": "چگونه عضویت چین در سازمان تجارت جهانی برای همیشه تغییر کرد"
+    "en": "Bartleby newsletter: Codename Amnesia",
+    "fa": "خبرنامه Bartleby: Codename Amnesia"
    },
    "summary": {
-    "en": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?",
-    "fa": "موج های شوک از چین که به سازمان تجارت جهانی پیوسته اند، همچنان اقتصاد جهانی را پس از ۲۵ سال تغییر می دهند. آیا عضویت در غرب یک خطای بزرگ بود یا مزایای آن بیش از هزینه ها بود؟"
+    "en": "Andrew Palmer, our Bartleby columnist, on the naming of projects",
+    "fa": "اندرو پالمر، ستون نویس بارتلبی ما، در نامگذاری پروژه ها"
    }
   },
   {
    "id": "te11",
    "section": "tech",
    "source": "The Verge",
-   "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-   "published": "2026-12-13T16:08:41+00:00",
+   "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "published": "2026-12-14T17:37:01+00:00",
    "title": {
-    "en": "Boox’s Picco takes the tiny e-reader crown",
-    "fa": "Box’s Picco تاج کوچک e-reader را می گیرد"
+    "en": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "fa": "John Ternus مدیرعامل اپل می گوید که از هوش مصنوعی “چند بار در روز” استفاده می کند و نه فقط سیری"
    },
    "summary": {
-    "en": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android…",
-    "fa": "Palma تلفن Box یکی از اولین خوانندگان الکترونیکی جیبی بود و دستگاه های Xteink در طول سال گذشته به سرعت به یک جایگزین محبوب برای کوچکتر و ارزان تر شدن تبدیل شدند. Picco تلاش Box برای رقابت با خوانندگان الکترونیکی Xteink با تجارت Android است."
+    "en": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier…",
+    "fa": "اگر از John Ternus سوال می کنید، اپل در AI “passive” نیست، فقط نمی خواهد “تکنولوژی را به خاطر تکنولوژی” بسازد. عقب نشینی اپل از ویژگی های AI آن یکی از بزرگترین مشکلات با مدیر عامل جدید اپل بود که او قبل از آن برای تیم کوک به پایان رسید."
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/the-battle-of-new-york-4206c8f2?mod=rss_Technology",
-   "published": "2026-12-13T15:55:00+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+   "published": "2026-12-14T17:31:20+00:00",
    "title": {
-    "en": "The Battle of New York",
-    "fa": "نبرد نیویورک"
+    "en": "The best games of 2026",
+    "fa": "بهترین بازی های 2026"
    },
    "summary": {
-    "en": "Plus, pricey gear promises a good night’s sleep, the leading labs are losing market share to cheap Chinese models, new signs of strain on America’s AI bet and more.",
-    "fa": "علاوه بر این، دنده های گران قیمت وعده خواب شبانه خوبی را می دهند، آزمایشگاه های پیشرو سهم بازار را به مدل های ارزان چینی، نشانه های جدید فشار بر شرط هوش مصنوعی آمریکا و موارد دیگر از دست می دهند."
+    "en": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking…",
+    "fa": "هر گونه بحث در مورد بازی های ویدئویی در سال 2026 به طور کامل در تاریخ 19 نوامبر تغییر کرد، زمانی که یک سایه بزرگ Theft Auto VI شکل بر صنعت و بسیاری از فرهنگ پاپ فرود آمد. از آن زمان، تقریبا غیرممکن است که در مورد بازی ها بدون صحبت کردن صحبت کنیم."
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
-   "published": "2026-12-13T15:44:44+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
+   "published": "2026-12-14T17:20:58+00:00",
    "title": {
-    "en": "Rep Quigley Seeks Nvidia National Security Assessment",
-    "fa": "Rep Quigley به دنبال ارزیابی امنیت ملی Nvidia است"
+    "en": "The Nissan Sentra review: Someone remembered how to make a good car",
+    "fa": "بررسی نیسان Sentra: کسی به یاد آورد که چگونه یک ماشین خوب بسازد"
    },
    "summary": {
-    "en": "Democratic Representative Mike Quigley of Illinois tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why he is calling for an independent investigation and an intelligence assessment of the alleged diversion of Nvidia chips to China following CEO…",
-    "fa": "نماینده دموکراتیک مایک کویی از ایلینوی به بلومبرگ می گوید که این تعطیلات آخر هفته میزبان دیوید گلورا و لیزا ماتئو است چرا او خواستار یک تحقیق مستقل و ارزیابی اطلاعاتی از انحراف ادعا شده از Nvidia به چین پس از مدیرعامل است."
+    "en": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
+    "fa": "هنوز ۳۰ هزار سد وجود دارد و این یکی واقعاً خوب است."
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-   "published": "2026-12-13T15:42:06+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+   "published": "2026-12-14T17:10:12+00:00",
    "title": {
-    "en": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-    "fa": "دان در مقابل Avengers یک مبارزه برای روح فیلم های پرفروش است"
+    "en": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+    "fa": "میمون ها \"مشکل لمسی\" را با استفاده از روش هایی مانند الگوریتم ها حل می کنند"
    },
    "summary": {
-    "en": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in…",
-    "fa": "این مرحله بازگشت است، خبرنامه هفتگی که یک داستان ضروری از دنیای تکنولوژی را از بین می برد. برای بیشتر در دنیای دائما در حال تغییر سرگرمی، Andrew Webster را دنبال کنید. بازگشت به صندوق های مشترک ما در یکشنبه 8AM ET می رسد. انتخاب در ..."
+    "en": "Evidence suggests they identify an upper bounds on the best possible result.",
+    "fa": "شواهد نشان می دهد که آنها یک محدوده بالا را در بهترین نتیجه ممکن شناسایی می کنند."
    }
   },
   {
    "id": "te15",
    "section": "tech",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
-   "published": "2026-12-13T15:00:02+00:00",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/kkr-warns-of-tougher-markets-in-2027-video",
+   "published": "2026-12-14T17:04:49+00:00",
    "title": {
-    "en": "Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking",
-    "fa": "Apple 2027 Product Roadmap: iPhone 20، عینک، ربات، M7؛ iOS 28 Multitasking"
+    "en": "KKR Warns of Tougher Markets in 2027",
+    "fa": "KKR Warns از بازارهای سخت تر در سال 2027"
    },
    "summary": {
-    "en": "Also: The company is working on a multitasking rethink for iOS 28.",
-    "fa": "همچنین: این شرکت در حال کار بر روی یک تجدید نظر چند وظیفه ای برای iOS 28 است."
+    "en": "KKR’s Henry McVey joins Bloomberg Open Interest to warn that the easy-money era is giving way to a tougher investment landscape in 2027. He explains why the next AI opportunity extends beyond chips and data centers, and how higher borrowing costs, stubborn…",
+    "fa": "هنری مک ویی KKR به بلومبرگ Open Interest ملحق می شود تا هشدار دهد که دوره پول آسان در حال ارائه راه به یک چشم انداز سرمایه گذاری سخت تر در سال 2027 است. او توضیح می دهد که چرا فرصت بعدی AI فراتر از تراشه ها و مراکز داده گسترش می یابد و هزینه های قرض گرفتن بالاتر، سرسختانه ..."
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-   "published": "2026-12-13T12:05:14+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+   "published": "2026-12-14T17:01:07+00:00",
    "title": {
-    "en": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-    "fa": "ال Niños می تواند باعث بروز بیماری شود. آیا نظارت می تواند از آن پیشی بگیرد؟"
+    "en": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says",
+    "fa": "Perplexity Valued با 35 میلیارد دلار در صندوق جدید، مدیر عامل می گوید"
    },
    "summary": {
-    "en": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-    "fa": "همانطور که “Super El Niño” رکورد را می شکند، یک مدل اولیه می تواند به تشخیص بیماری کمک کند."
+    "en": "Perplexity, an artificial intelligence search startup, has raised a new round of funding at a $35 billion valuation, according to Chief Executive Officer Aravind Srinivas.",
+    "fa": "گیج کننده بودن، یک استارت آپ جستجوی هوش مصنوعی، یک دور جدید از بودجه را با ارزش گذاری ۳۵ میلیارد دلاری، با توجه به مدیر ارشد اجرایی Aravind Srinivas، افزایش داده است."
    }
   },
   {
    "id": "te17",
    "section": "tech",
    "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/ai/wall-streets-feared-investor-fights-to-save-his-crumbling-empire-5c4c75a4?mod=rss_Technology",
-   "published": "2026-12-13T12:01:00+00:00",
+   "link": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+   "published": "2026-12-14T17:00:00+00:00",
    "title": {
-    "en": "Wall Street’s Feared Investor Fights to Save His Crumbling Empire",
-    "fa": "ترس وال استریت از سرمایه گذاران برای نجات امپراتوری وحشی او"
+    "en": "Google Unveils Redesigned Personal Agent for Gemini",
+    "fa": "Google Unveils Redesign Personal Agent برای Gemini"
    },
    "summary": {
-    "en": "Plus, the world’s hardest math class has a problem even AI can’t solve and our personal tech columnist tests pricey gear promising a good night’s sleep.",
-    "fa": "علاوه بر این، سخت ترین کلاس ریاضی جهان دارای مشکل است حتی AI نمی تواند حل کند و تست های ستون فقرات شخصی ما امیدوار کننده یک خواب خوب شبانه است."
+    "en": "The agent gives Google an offering that more directly competes with Instinct, Meta’s Muse and OpenAI’s Dot.",
+    "fa": "این عامل به گوگل ارائه می دهد که به طور مستقیم با Instinct، Meta’s Muse و OpenAI’s Dot رقابت می کند."
    }
   },
   {
    "id": "te18",
    "section": "tech",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
-   "published": "2026-12-12T23:53:21+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+   "published": "2026-12-14T16:04:09+00:00",
    "title": {
-    "en": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-    "fa": "سان فرانسیسکو میزبان یک مسابقه Jensen Huang Look-Alike است"
+    "en": "The Deepening Challenges Facing A.I. Data Center Companies",
+    "fa": "چالش های عمیق در مواجهه با شرکت های مرکز داده A.I."
    },
    "summary": {
-    "en": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
-    "fa": "دوازده نفر در روز شنبه در سان فرانسیسکو ژاکت های چرمی را به نمایش گذاشتند تا بیشتر شبیه به مدیر ارشد Nvidia، یک قهرمان محلی که تبدیل به یک شخصیت فرهنگ پاپی شده است، ظاهر شوند. جایزه نقدی 100 دلار بود."
+    "en": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+    "fa": "شرکت های جوان A.I. به عنوان “neoclouds” شناخته می شوند، به طور فزاینده ای در معرض خطر قرار می گیرند زیرا نگرانی ها در مورد تامین مالی آنها افزایش می یابد."
    }
   },
   {
    "id": "te19",
    "section": "tech",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T11:14:55+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-14T15:57:56+00:00",
    "title": {
-    "en": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "fa": "Ryanair و Jet2 با نفوذ داده ها در 575،000 مسافر"
+    "en": "UK must build more data centres to support AI, says ex-PM Blair",
+    "fa": "انگلستان باید مراکز داده بیشتری برای حمایت از هوش مصنوعی ایجاد کند و می گوید که بلر سابق"
    },
    "summary": {
-    "en": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-    "fa": "رایان ایر گفت که این نقض اطلاعات در حدود ۵۰۰ هزار مسافر بوده است، در حالی که جت ۲ گفته است ۷۰۰۰ مشتری «اطلاعات شخصی محدود» خود را تحت تاثیر قرار داده اند."
+    "en": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+    "fa": "تونی بلر می گوید هوش مصنوعی بدون مراکز داده مانند انقلاب صنعتی بدون زغال سنگ است."
    }
   },
   {
    "id": "te20",
    "section": "tech",
    "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "published": "2026-12-11T18:23:07+00:00",
+   "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+   "published": "2026-12-14T13:10:00+00:00",
    "title": {
-    "en": "Why dim software factories are the way forward",
-    "fa": "چرا کارخانه های نرم افزار کوچک راه پیش رو هستند"
+    "en": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "fa": "دانلود موسیقی متن فیلم The Download: AI کلون های پزشکان و Not-quite-breaks"
    },
    "summary": {
-    "en": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992…",
-    "fa": "در دهه ۱۹۸۰، بیشتر اتومبیل ها و همچنین امروزه ساخته نشده اند. اغلب قطعات به طور کامل با هم مناسب نبودند و هنوز هم به کار نیاز داشتند. تولید کنندگان در حال ساخت برای حجم بودند، با یک ذهنیت ثابت. سپس در سال 1992 ..."
+    "en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars…",
+    "fa": "این نسخه امروز از The Download است، خبرنامه هفته ای ما که یک دوز روزانه از آنچه در دنیای تکنولوژی اتفاق می افتد را فراهم می کند. پزشکان ۵۰۰ دلار در ساعت برای ایجاد کلون های AI از شرکت های دارویی خود پرداخت می کنند و میلیاردها دلار به پزشکان پرداخت می کنند."
    }
   },
   {
    "id": "ma21",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/article/godfather-of-ai-geoffrey-hinton-radiologists-job-replacement-tech-future-of-work/",
-   "published": "2026-12-13T14:24:43+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91657684/new-ap-poll-shows-americas-frustration-cost-living-hits-year-end-high",
+   "published": "2026-12-14T17:10:41+00:00",
    "title": {
-    "en": "A decade after the ‘Godfather of AI’ said radiologists were obsolete, their salaries are up to $571K and demand is growing fast",
-    "fa": "یک دهه پس از \"پدر خدا\" گفت که رادیولوژیست ها منسوخ شده اند، حقوق آنها تا 571K دلار است و تقاضا به سرعت در حال رشد است."
+    "en": "New AP poll shows America’s frustration with the cost of living hits a year-end high",
+    "fa": "نظرسنجی جدید AP نشان می دهد که سرخوردگی آمریکا با هزینه زندگی یک سال به پایان می رسد"
    },
    "summary": {
-    "en": "\"As long as AI doesn't make this quantum leap of becoming sort of AGI,” most jobs are going to be reasonably safe, said one economist.",
-    "fa": "\"تا زمانی که AI این جهش کوانتومی را از تبدیل شدن به نوعی AGI ایجاد نکند، اکثر مشاغل به طور منطقی ایمن خواهند بود، یک اقتصاددان گفت."
+    "en": "Democrats won sweeping victories in the midterms by harnessing anguish over the rising cost of living . Now Americans want the federal government to deliver , a new AP-NORC poll finds. About two-thirds of U.S. adults want Washington to prioritize lowering…",
+    "fa": "دموکرات ها پیروزی های گسترده ای را در میان دوره ها با مهار غم و اندوه بر افزایش هزینه زندگی به دست آوردند. اکنون آمریکایی ها خواهان تحویل دولت فدرال هستند، یک نظرسنجی جدید AP-NORC پیدا می کند. حدود دو سوم از بزرگسالان آمریکایی می خواهند که واشنگتن اولویت خود را در کاهش ..."
    }
   },
   {
    "id": "ma22",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/article/personal-finance-expert-suze-orman-eating-out-a-waste-of-money-cooks-at-home-as-multimillionaire/",
-   "published": "2026-12-13T14:22:09+00:00",
+   "link": "https://fortune.com/2026/12/14/nsa-post-quantum-encryption-rules-federal-contractors/",
+   "published": "2026-12-14T17:08:02+00:00",
    "title": {
-    "en": "Despite being a multimillionaire, Suze Orman still cooks at home whenever possible—and says eating out is one of the biggest wastes of money",
-    "fa": "علی رغم مولتی میلیونر بودن، سوزه اورمن هر زمان که ممکن است در خانه آشپزی می کند و می گوید خوردن یکی از بزرگترین زباله های پول است."
+    "en": "‘Like building the airplane while it’s flying’: Federal contractors brace for upcoming encryption rules that could cost millions",
+    "fa": "مثل ساخت هواپیما در حین پرواز: پیمانکاران فدرال برای قوانین رمزگذاری آینده تلاش می کنند که می تواند میلیون ها دلار هزینه داشته باشد"
    },
    "summary": {
-    "en": "Suze Orman has millions in the bank—but she still remains frugal by refusing to eat out or go on a Starbucks run.",
-    "fa": "Suze Orman دارای میلیون ها نفر در بانک است، اما هنوز هم با امتناع از خوردن غذا یا رفتن به یک استارباکس، همچنان از کار افتاده است."
+    "en": "The government faces a Dec. 19 deadline to propose new encryption requirements for contractors.",
+    "fa": "دولت با مهلت 19 دسامبر برای پیشنهاد الزامات رمزگذاری جدید برای پیمانکاران مواجه است."
    }
   },
   {
    "id": "ma23",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/article/indeed-chief-economist-says-were-entering-an-era-of-great-mismatch-thanks-to-a-generational-imbalance-of-workers/",
-   "published": "2026-12-13T14:18:38+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91657240/this-startup-just-made-solar-power-affordable-for-rural-americans",
+   "published": "2026-12-14T17:00:00+00:00",
    "title": {
-    "en": "Indeed chief economist says we’re entering an era of ‘great mismatch’ thanks to a generational imbalance of workers",
-    "fa": "در واقع، اقتصاددان ارشد می گوید که ما به لطف عدم تعادل نسلی کارگران وارد عصر «عدم تطابق بزرگ» می شویم."
+    "en": "This startup just made solar power affordable for rural Americans",
+    "fa": "این استارت آپ، انرژی خورشیدی را برای آمریکایی های روستایی مقرون به صرفه کرد"
    },
    "summary": {
-    "en": "Svenja Gudell, chief economist at Indeed, says baby boomers are retiring at a speed and magnitude that young generations can’t replace.",
-    "fa": "Svenja Gudell، اقتصاددان ارشد در واقع، می گوید که رونق کودکان با سرعت و اندازه ای که نسل های جوان نمی توانند جایگزین شوند، بازنشسته می شوند."
+    "en": "Most residential solar power in the U.S. goes on rooftops—and involves the expensive step of hiring a crew for an installation that can take days. But a new solar-plus-battery kit from Texas startup EG4 Electronics sits on the ground and is preassembled. The…",
+    "fa": "بیشتر انرژی خورشیدی مسکونی در ایالات متحده در پشت بام ها قرار دارد و شامل گام های گران قیمت استخدام یک خدمه برای نصب است که می تواند روزها طول بکشد. اما یک کیت جدید خورشیدی به اضافه کوچک از استارت آپ تگزاس EG4 Electronics روی زمین قرار دارد و از قبل جمع شده است. ..."
    }
   },
   {
    "id": "ma24",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91657257/housing-market-inventory-finally-hits-important-threshold-and-heres-where",
-   "published": "2026-12-13T11:00:00+00:00",
+   "link": "https://www.fastcompany.com/91657721/jack-in-the-box-store-closures-list-of-locations-that-lost-the-most",
+   "published": "2026-12-14T16:36:00+00:00",
    "title": {
-    "en": "National housing market inventory finally hits important threshold—and here’s where",
-    "fa": "فهرست بازار مسکن ملی در نهایت به آستانه مهم می رسد و در اینجا جایی است که"
+    "en": "Jack in the Box is closing more stores: See a list of locations where the fast food chain has been losing the most",
+    "fa": "جک در جعبه فروشگاه های بیشتری را بسته است: لیستی از مکان هایی که در آن زنجیره غذایی سریع از دست رفته است را ببینید"
    },
    "summary": {
-    "en": "Want more housing market stories from Lance Lambert’s ResiClub in your inbox? Subscribe to the ResiClub newsletter . Nationally aggregated inventory is up +8.3% on a year-over-year basis between November 30, 2025, and November 30, 2026. That marks five…",
-    "fa": "آیا می خواهید داستان های بازار مسکن بیشتری از لیدل لمبرت در صندوق ورودی خود داشته باشید؟ اشتراک خبرنامه ResiClub موجودی به طور ملی جمع آوری شده است +8.3٪ در یک سال بیش از سال بین 30 نوامبر 2025 و 30 نوامبر 2026. این پنج ..."
+    "en": "Jack in the Box plans to close more restaurants, and the total could grow by about 100 locations beyond its original plan. On a December 9 earnings call for its fiscal fourth quarter, interim CEO Mark King said the fast food chain has closed just over 100…",
+    "fa": "جک در جعبه قصد دارد رستوران های بیشتری را ببندد و کل آن می تواند تا حدود ۱۰۰ مکان فراتر از برنامه اصلی آن رشد کند. در 9 دسامبر، مدیر عامل شرکت مارک کینگ، مدیر عامل موقت، اعلام کرد که زنجیره غذایی سریع بیش از 100 بسته شده است."
    }
   },
   {
    "id": "ma25",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91655264/stop-protecting-high-performing-bullies",
-   "published": "2026-12-13T06:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/14/palmer-luckey-oculus-anduril-founder-billionaire-selling-bay-area-estate-pub-room-horse-stables/",
+   "published": "2026-12-14T16:02:56+00:00",
    "title": {
-    "en": "Stop protecting high-performing bullies",
-    "fa": "محافظت از گاوها با عملکرد بالا"
+    "en": "Billionaire Palmer Luckey is selling a 1930s mansion he bought after Facebook acquired his startup—it comes with a British pub room and horse stables",
+    "fa": "میلیاردر Palmer Luckey یک عمارت دهه ۱۹۳۰ را که پس از خرید فیس بوک خریداری کرد، به فروش می رساند و با یک اتاق غذاخوری بریتانیایی و پایداری اسب همراه است."
    },
    "summary": {
-    "en": "When I was working as a paralegal at my first job, I got a daily dose of abuse from a star attorney I’ll call Kellianne: being called stupid and incompetent, being screamed at well within earshot of the whole hallway, being blamed for her oversights. The…",
-    "fa": "هنگامی که من در اولین کار خود به عنوان یک فلج کار می کردم، یک دوز روزانه از سوء استفاده را از یک وکیل ستاره دریافت کردم، کلبرین را می نامم: احمق و بی کفایت نامیده می شود و به خوبی در گوش کل راهرو فریاد می زند و به خاطر نظارت هایش سرزنش می شود. ..."
+    "en": "“You won’t find a better place in San Mateo county,” says Ocuclus founder Palmer Luckey. The billionaire is selling his mansion on social media.",
+    "fa": "“شما جای بهتری در شهر سان ماتئو پیدا نخواهید کرد”، می گوید که موسس Ocuclus Luckey است. میلیاردر عمارت خود را در رسانه های اجتماعی می فروشد."
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91657295/overwhelmed-by-ai-start-with-these-3-time-saving-tricks",
-   "published": "2026-12-13T06:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/14/oscar-mayer-hiring-12-recent-college-grads-drive-wienermobile-paid-55k-travel-country-90-year-old-car/",
+   "published": "2026-12-14T15:53:35+00:00",
    "title": {
-    "en": "Overwhelmed by AI? Start with these 3 time-saving tricks",
-    "fa": "بیش از حد توسط AI با این 3 ترفند صرفه جویی در زمان شروع کنید"
+    "en": "Oscar Mayer is hiring 12 recent college grads to drive its Wienermobile—they’ll be paid $55K to travel the country in a 90-year-old car",
+    "fa": "اسکار مایر در حال استخدام 12 فارغ التحصیلان اخیر کالج برای رانندگی Wienermobile خود است - آنها 55K $ برای سفر به کشور در یک ماشین 90 ساله پرداخت خواهد شد"
    },
    "summary": {
-    "en": "If you’re an AI super user, this post isn’t for you. Carry on with writing those prompts and running those tasks. But if you are constantly hearing about AI and have no idea where to begin, you’re in the right place. As a time management coach, I’ve been…",
-    "fa": "اگر شما یک کاربر فوق العاده AI هستید، این پست برای شما مناسب نیست. با نوشتن این انگیزه ها و اجرای آن کارها ادامه دهید. اما اگر شما دائما در مورد هوش مصنوعی می شنوید و هیچ ایده ای در مورد اینکه از کجا شروع کنید ندارید، در جای مناسب قرار دارید. به عنوان یک مربی مدیریت زمان، من ..."
+    "en": "Oscar Mayer has opened up applications for its 40th class of “Hotdoggers”—and the roughly $55,000 in compensation is on par with other entry-level jobs.",
+    "fa": "اسکار مایر برنامه های خود را برای کلاس 40th خود را از \"Hotdoggers\" باز کرده است - و تقریبا 55000 در جبران در برابر دیگر مشاغل در سطح ورودی است."
    }
   },
   {
    "id": "ma27",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+   "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
    "published": "",
    "title": {
-    "en": "The more AI can do, the more purpose matters",
-    "fa": "هوش مصنوعی بیشتر می تواند انجام دهد، هدف بیشتر"
+    "en": "A new way to forecast and shape the future",
+    "fa": "یک راه جدید برای پیش بینی و شکل دادن به آینده"
    },
    "summary": {
-    "en": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices aligned with the organization’s goals.",
-    "fa": "AI امکانات را گسترش می دهد، اما مردم تعیین می کنند که کدام یک ارزش دنبال کردن دارند. از آنجایی که کار انسانی در مورد قضاوت بیشتر می شود، هدف به کارکنان کمک می کند تا انتخاب های خود را با اهداف سازمان هماهنگ کنند."
+    "en": "Grounding forecasts in business decisions and using AI to reveal underlying assumptions can improve outcomes.",
+    "fa": "پیش بینی های زمینی در تصمیمات تجاری و استفاده از AI برای نشان دادن فرضیات اساسی می تواند نتایج را بهبود بخشد."
    }
   },
   {
    "id": "ma28",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
+   "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
    "published": "",
    "title": {
-    "en": "AI’s next power play: Perspectives on the future of AI infrastructure",
-    "fa": "بازی قدرت بعدی AI: چشم انداز در آینده زیرساخت های AI"
+    "en": "How Visma is building a software business for the AI era",
+    "fa": "چگونه Visma ساخت یک کسب و کار نرم افزار برای عصر AI"
    },
    "summary": {
-    "en": "Data centers in space, advanced cooling, nuclear energy: New technologies and innovations could dramatically transform AI infrastructure over the next two decades.",
-    "fa": "مراکز داده در فضا، خنک کننده پیشرفته، انرژی هسته ای: فن آوری های جدید و نوآوری ها می توانند به طور چشمگیری زیرساخت های AI را طی دو دهه آینده تبدیل کنند."
+    "en": "What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change.",
+    "fa": "برای مقیاس یک کسب و کار نرم افزار در عصر AI چه می شود؟ مدیر عامل Visma، Merete Hverven درس هایی را در مورد خرید، نوآوری و ایجاد یک سازمان آماده برای تغییر به اشتراک می گذارد."
    }
   },
   {
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
+   "link": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
    "published": "",
    "title": {
-    "en": "Scaling agentic AI across the healthcare revenue cycle",
-    "fa": "Scaling Agentic AI در سراسر چرخه درآمد بهداشتی"
+    "en": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+    "fa": "دولت مراقبت از مشتری 2027: رهبران در رقابت برای ارزش نمایندگی"
    },
    "summary": {
-    "en": "Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control.",
-    "fa": "اکثر سیستم های بهداشتی در حال حاضر از AI در چرخه درآمد استفاده می کنند، اما تعداد کمی از آنها نتایج ملموسی را مشاهده کرده اند. موفقیت ناشی از همکاری در سراسر توابع و ساخت سیستم عامل برای ارکستر، هوش و کنترل کیفیت است."
+    "en": "McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning customer care AI into stronger economics, new ways of working, and better outcomes for customers.",
+    "fa": "ششمین ایالت مک کینزی در نظرسنجی مراقبت از مشتری پیدا می کند شرکت های پیشرو در حال تبدیل هوش مصنوعی مراقبت از مشتری به اقتصاد قوی تر، راه های جدید کار و نتایج بهتر برای مشتریان هستند."
    }
   },
   {
    "id": "tr30",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
-   "published": "2026-12-13T16:05:01+00:00",
+   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "published": "2026-12-14T17:51:44+00:00",
    "title": {
-    "en": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
-    "fa": "۱- پشیمانی ناشی از مرگ و میر – و آنچه مردم اغلب در مورد موفقیت تا پایان نمی دانند، با توجه به یک پرستار"
+    "en": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+    "fa": "سهام Stellantis سقوط به عنوان خودروساز کاهش تولید آمریکای شمالی برای کاهش مخترعان، هزینه ها"
    },
    "summary": {
-    "en": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
-    "fa": "جولی مک فالدن یک پرستار برای یک دهه بوده است. او با ارزش ترین درس هایی که در مورد موفقیت و زندگی خوب آموخته است، به اشتراک می گذارد."
+    "en": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+    "fa": "Stellantis قصد دارد تا گیاهان مونتاژ آمریکای شمالی را برای دوره های مختلف زمان به عنوان شرکت تلاش برای کاهش مخترعان و کاهش هزینه های."
    }
   },
   {
    "id": "tr31",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "published": "2026-12-13T15:46:31+00:00",
+   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "published": "2026-12-14T17:48:53+00:00",
    "title": {
-    "en": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-    "fa": "مدیر عامل Anthropic Amodei می گوید که فناوری AI \"غیرقابل پیش بینی\" است و رهبران صنعت باید عمیقا نگران باشند"
+    "en": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+    "fa": "گوگل عامل AI Gemini خود را برای رقابت بهتر با Muse و Dots بازسازی می کند"
    },
    "summary": {
-    "en": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-    "fa": "مدیر عامل Anthropic Dario Amodei گفت مردم در صنایع تراشه و نرم افزار، مانند Jensen Huang و مارک زاکربرگ، طبیعت سیستم های AI را درک نمی کنند."
+    "en": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+    "fa": "عامل طراحی مجدد گوگل Gemini می تواند خرید، تماس با کسب و کار و به طور فعال مدیریت برنامه های کاربران و صندوق های پستی."
    }
   },
   {
    "id": "tr32",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1",
-   "published": "2026-12-13T14:59:10+00:00",
+   "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+   "published": "2026-12-14T17:20:19+00:00",
    "title": {
-    "en": "Netanyahu says bid to return to power has ‘only just begun’",
-    "fa": "نتانیاهو می گوید پیشنهاد بازگشت به قدرت «فقط شروع شده» است."
+    "en": "Putin takes aim at sanctions and Ukraine’s leadership in G20 address",
+    "fa": "پوتین با هدف تحریم ها و رهبری اوکراین در آدرس G20"
    },
    "summary": {
-    "en": "Thousands of rightwing Israelis answered now former premier’s call to rally in Tel Aviv on Saturday night",
-    "fa": "هزاران اسرائیلی راستگرا به تماس نخست وزیر سابق در تل آویو در شب شنبه پاسخ دادند"
+    "en": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
+    "fa": "طیف وسیعی از مسائل از مقررات AI و امنیت سایبری برای تنش های تجاری و جنگ ها در استراحتگاه گلف رئیس جمهور آمریکا مورد بحث قرار خواهد گرفت"
    }
   },
   {
    "id": "tr33",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1",
-   "published": "2026-12-13T14:53:51+00:00",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "published": "2026-12-14T17:00:01+00:00",
    "title": {
-    "en": "Judge blocks Trump’s attempt to redesign historic public golf course",
-    "fa": "قاضی تلاش ترامپ برای طراحی مجدد دوره گلف عمومی تاریخی را مسدود می کند"
+    "en": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+    "fa": "اوراکل پس از زنگ درآمد را گزارش کرد. سرمایه گذاران نگران هزینه های سرمایه هستند"
    },
    "summary": {
-    "en": "Ruling is latest blow to president’s attempt to refashion Washington landmarks",
-    "fa": "Ruling آخرین ضربه به تلاش رئیس جمهور برای تغییر نقاط عطف واشنگتن است"
+    "en": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
+    "fa": "اوراکل به دنبال درآمد با پس زمینه چالش برانگیز است زیرا هزینه های سرمایه در حال افزایش است."
    }
   },
   {
    "id": "tr34",
    "section": "trade",
-   "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
-   "published": "2026-12-11T20:12:00+00:00",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1",
+   "published": "2026-12-14T16:45:47+00:00",
    "title": {
-    "en": "Gofo restricts heavier package entry amid peak season volume surge",
-    "fa": "Gofo ورودی بسته سنگین تر را در میان افزایش حجم فصل اوج محدود می کند"
+    "en": "Nscale executive accused of stealing trade secrets from rival",
+    "fa": "مدیر اجرایی Nscale متهم به سرقت اسرار تجاری از رقیب"
    },
    "summary": {
-    "en": "Shippers should \"make every effort to route\" affected parcels to other carriers during the holiday stretch, per a customer communication.",
-    "fa": "شرکت کنندگان باید \"هر تلاش برای مسیر\" بسته های آسیب دیده به سایر حامل ها در طول تعطیلات، در هر یک از ارتباطات مشتری."
+    "en": "Lawsuit filed by Applied Digital accused UK neocloud’s chief revenue officer of ‘ongoing corporate espionage’ after leaving competitor",
+    "fa": "قوانینی که توسط Digital اعمال می شود، مدیر درآمد ارشد نئوcloud بریتانیا را متهم کرد که پس از ترک رقیب، جاسوسی شرکتی را ادامه می دهد."
    }
   },
   {
    "id": "tr35",
    "section": "trade",
    "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
-   "published": "2026-12-11T17:30:00+00:00",
+   "link": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
+   "published": "2026-12-14T15:03:00+00:00",
    "title": {
-    "en": "BMW to pay almost $24M for tariff evasion allegations",
-    "fa": "BMW برای پرداخت تقریبا 24 میلیون دلار برای اتهامات فرار از تعرفه"
+    "en": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
+    "fa": "چشم انداز Q4 تولید کنندگان بهبود می یابد، اما فشارهای هزینه همچنان ادامه دارد"
    },
    "summary": {
-    "en": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.",
-    "fa": "تولید کننده خودرو ادعا می کند که بخش 301 را با شناسایی نادرست کشور مبدا برای ریل های سقف مورد استفاده برای SUV X7 خود، با توجه به DOJ، از دست داد."
+    "en": "Rising raw material costs ranked as manufacturers’ top business challenge, the National Association of Manufacturers said in its latest outlook survey.",
+    "fa": "افزایش هزینه های مواد خام به عنوان چالش کسب و کار برتر تولید کنندگان، انجمن ملی تولید کنندگان در آخرین نظرسنجی چشم انداز خود گفت."
    }
   },
   {
    "id": "tr36",
+   "section": "trade",
+   "source": "Supply Chain Dive",
+   "link": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
+   "published": "2026-12-14T10:00:00+00:00",
+   "title": {
+    "en": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+    "fa": "دید بالا حداقل اختلال خلبان جدید نشان می دهد وعده برای زنجیره تامین."
+   },
+   "summary": {
+    "en": "Could your RFID data be doing more? One pilot's results say yes.",
+    "fa": "آیا داده های RFID شما می توانند بیشتر کار کنند؟ نتایج یک خلبان می گوید بله."
+   }
+  },
+  {
+   "id": "tr37",
    "section": "trade",
    "source": "World Trade Organization",
    "link": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
@@ -760,29 +775,14 @@
    }
   },
   {
-   "id": "tr37",
-   "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
-   "published": "2026-12-10T00:00:00+00:00",
-   "title": {
-    "en": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
-    "fa": "دبیرخانه سازمان تجارت جهانی، پورتال وب جدیدی را برای گردآوری سالانه تصمیمات کلیدی سازمان تجارت جهانی راه اندازی می کند."
-   },
-   "summary": {
-    "en": "A new web portal has been launched by the WTO Secretariat to bring together annual compilations of key WTO decisions and reports. Published under the title of Basic Instruments and Selected Documents (BISD), each publication reproduces in full the key WTO…",
-    "fa": "یک پورتال وب جدید توسط دبیرخانه سازمان تجارت جهانی راه اندازی شده است تا مجموعه های سالانه تصمیمات و گزارش های کلیدی WTO را جمع آوری کند. منتشر شده تحت عنوان ابزار پایه و اسناد انتخاب شده (BISD)، هر انتشار در کل سازمان تجارت کلید."
-   }
-  },
-  {
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20",
+   "link": "https://asia.nikkei.com/business/china-tech/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap2",
    "published": "",
    "title": {
-    "en": "Takaichi seeks to win over Trump on Japan's defense spending at G20",
-    "fa": "Takaichi به دنبال پیروزی بر ترامپ در هزینه های دفاعی ژاپن در G20"
+    "en": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
+    "fa": "HarmonyOS Huawei از 100 دستگاه با مبارزه با شکاف برنامه فراتر می رود"
    },
    "summary": {
     "en": "",
@@ -793,11 +793,11 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict",
+   "link": "https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt",
    "published": "",
    "title": {
-    "en": "Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict",
-    "fa": "تصمیمات نرخ سیاست آسیا، G20 در میامی، حکم سارا دوتر"
+    "en": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT",
+    "fa": "رونق هوش مصنوعی میکرون با تهدیدات دوقلو مواجه است: قیمت های حافظه پیک و رقیب چین CXMT"
    },
    "summary": {
     "en": "",
