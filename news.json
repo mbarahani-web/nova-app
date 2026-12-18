@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T08:48:08+00:00",
- "date": "2026-12-17",
- "translated": true,
- "translator": "argos",
+ "generated_at": "2026-12-18T08:42:32+00:00",
+ "date": "2026-12-18",
+ "translated": false,
+ "translator": "",
  "translator_error": "",
  "brief": {
   "en": "",
@@ -85,7 +85,7 @@
    "section": "economy",
    "source": "Deutsche Welle",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "dropped": 0,
    "error": ""
   },
@@ -213,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "dropped": 0,
    "error": ""
   }
@@ -222,567 +222,567 @@
   {
    "id": "ec1",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-   "published": "2026-12-17T08:36:01+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T08:29:59+00:00",
    "title": {
-    "en": "UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live",
-    "fa": "نرخ بهره انگلستان می تواند امروز افزایش یابد؛ شکست شرکت های آب انگلیسی تحت مالکیت متقابل - کسب و کار زندگی می کنند"
+    "en": "Grand Theft Auto VI release boosts UK retail sales",
+    "fa": ""
    },
    "summary": {
-    "en": "Bank of England faces ‘knife-edge’ decision on whether to raise borrowing costs, as government lays out plans to tackle failing water companies The oil price has jumped by 2% this morning, which might concern central bankers in their fight against inflation.…",
-    "fa": "بانک مرکزی انگلستان با تصمیم \"خفی\" در مورد افزایش هزینه های وام دهی مواجه است، زیرا دولت برنامه هایی برای مقابله با شرکت های آب شکست خورده ارائه می دهد. قیمت نفت امروز صبح دو درصد افزایش یافته است که ممکن است به بانکداران مرکزی در مبارزه با تورم نگران باشد."
+    "en": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+    "fa": ""
    }
   },
   {
    "id": "ec2",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/deutsche-boerses-clearstream-ordered-to-surrender-1-98-billion-in-iranian-assets-bf515406?mod=rss_markets_main",
-   "published": "2026-12-17T08:35:00+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+   "published": "2026-12-18T08:23:33+00:00",
    "title": {
-    "en": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets",
-    "fa": "Deutsche Boerse's Clearstream Ordered برای تسلیم $1.98 میلیارد دلار در دارایی های ایران"
+    "en": "Grand Theft Auto VI launch helps British retail sales beat forecasts, despite soft consumer confidence – business live",
+    "fa": ""
    },
    "summary": {
-    "en": "The U.S district court in New York ruled that the money—along with accrued interest—must be moved to a U.S. settlement fund to pay judgment creditors.",
-    "fa": "دادگاه منطقه ای ایالات متحده در نیویورک تصریح کرد که پول - همراه با منافع متعهد - باید به صندوق حل و فصل ایالات متحده برای پرداخت طلبکاران داوری منتقل شود."
+    "en": "Rolling coverage of the latest economic and financial news Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free The recent drop in petrol and diesel prices also boosted retail sales in November. Automotive fuel sales…",
+    "fa": ""
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-   "published": "2026-12-17T08:30:19+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "published": "2026-12-18T08:22:11+00:00",
    "title": {
-    "en": "Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down",
-    "fa": "رستوران ها و Diners در لیمبو رها می شوند زیرا سیستم رزرو آنلاین از بین می رود"
+    "en": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+    "fa": ""
    },
    "summary": {
-    "en": "The Resy platform went offline after detecting “suspicious activity.” The company said early Thursday that it was gradually restoring service.",
-    "fa": "پلت فرم Resy پس از شناسایی \"فعالیت های مشکوک\" آفلاین شد. این شرکت روز پنجشنبه اعلام کرد که به تدریج در حال بازسازی خدمات است."
+    "en": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect…",
+    "fa": ""
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T08:26:10+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/de-cos-steps-down-as-bis-chief-ahead-of-his-switch-to-lead-ecb",
+   "published": "2026-12-18T08:16:34+00:00",
    "title": {
-    "en": "Poundland saved in last-minute rescue deal",
-    "fa": "پوندلند در آخرین جلسه نجات"
+    "en": "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
+    "fa": ""
    },
    "summary": {
-    "en": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
-    "fa": "خرده فروشی تخفیف از دولت نجات یافته است که بیش از ۱۰۰۰۰ شغل در معرض خطر قرار داده است."
+    "en": "Pablo Hernández de Cos is stepping down from the helm of the Bank for International Settlements ahead of his move to replace Christine Lagarde as European Central Bank president in February.",
+    "fa": ""
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main",
-   "published": "2026-12-17T08:16:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/ishihara-japan-firms-can-absorb-further-rate-hikes-video",
+   "published": "2026-12-18T07:58:41+00:00",
    "title": {
-    "en": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
-    "fa": "نام تجاری امپریالیستی آخرین رویکرد ۳۶ میلیارد دلاری را از کنسرسیوم Altria رد می کند"
+    "en": "Ishihara: Japan Firms Can Absorb Further Rate Hikes",
+    "fa": ""
    },
    "summary": {
-    "en": "The London-listed company said the latest takeover approach from Altria Group and Japan Tobacco significantly undervalued it.",
-    "fa": "شرکت لیست شده لندن گفت که آخرین رویکرد مصرف کننده از گروه Altria و ژاپنی تنباکو به طور قابل توجهی آن را کم ارزش کرده است."
+    "en": "The Bank of Japan has voted 7-2 to raise its policy rate by a quarter percentage point to 1.5%. The widely expected move marks the first time in 37 years that the central bank has raised rates three times in a single year. Hiromi Ishihara, Head of Equity…",
+    "fa": ""
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/funeral-wreaths-mark-bank-of-korea-staff-s-relocation-protest",
-   "published": "2026-12-17T08:13:09+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+   "published": "2026-12-18T07:50:01+00:00",
    "title": {
-    "en": "Funeral Wreaths Mark Bank of Korea Staff’s Relocation Protest",
-    "fa": "Funeral Wreaths Mark Bank of Korea Staff"
+    "en": "Japan Declares Its Deflationary Days Over",
+    "fa": ""
    },
    "summary": {
-    "en": "Bank of Korea employees lined central bank’s headquarters with funeral-style wreaths and announced plans for head-shaving protests as they mount a fierce campaign against a possible relocation out of Seoul.",
-    "fa": "کارکنان بانک کره دفتر مرکزی بانک مرکزی را با لباس های سبک تشییع جنازه پوشانده و برنامه هایی را برای اعتراض های سر و صدا اعلام کردند، زیرا آنها یک کمپین شدید علیه جابجایی احتمالی از سئول نصب کردند."
+    "en": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
+    "fa": ""
    }
   },
   {
    "id": "ec7",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
-   "published": "2026-12-17T08:03:11+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T07:48:21+00:00",
    "title": {
-    "en": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-    "fa": "پوندلند به سرمایه گذار املاک کم شناخته شده بلکبرن فروخته شد و ۱۰۰۰۰ شغل پس انداز کرد"
+    "en": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "fa": ""
    },
    "summary": {
-    "en": "Salim Patel, who co-founded Adhan property group, buys budget chain’s 600 stores in UK and Ireland Poundland has been sold to a little-known Blackburn-based businessman in a last-ditch rescue deal that will save more than 10,000 jobs. Salim Patel, the…",
-    "fa": "سلیم پاتل، که گروه مالکیت Adhan را تأسیس کرده است، 600 فروشگاه زنجیره بودجه در انگلستان و ایرلند را خریداری می کند، به یک تاجر کوچک شناخته شده مبتنی بر بلکبرن فروخته شده است که بیش از ۱۰۰۰۰ شغل را نجات می دهد. سلیم پاتل، ..."
+    "en": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+    "fa": ""
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-   "published": "2026-12-17T06:00:06+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+   "published": "2026-12-18T07:48:00+00:00",
    "title": {
-    "en": "Iran War Pushed Global Coal Use to a Record High",
-    "fa": "جنگ ایران استفاده جهانی زغال سنگ را به یک رکورد بالا سوق داد"
+    "en": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
+    "fa": ""
    },
    "summary": {
-    "en": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-    "fa": "اختلالات نفت و گاز در تنگه هرمز کاهش پیش بینی شده در تقاضای جهانی زغال سنگ، آژانس بین المللی انرژی پیدا کرد."
+    "en": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron’s lackluster guidance.",
+    "fa": ""
    }
   },
   {
    "id": "ec9",
    "section": "economy",
-   "source": "The Economist",
-   "link": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
-   "published": "2026-12-16T18:17:39+00:00",
+   "source": "Deutsche Welle",
+   "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-bus-2091-rdf",
+   "published": "2026-12-17T15:24:00+00:00",
    "title": {
-    "en": "Why nobody wants luxury stocks this Christmas",
-    "fa": "چرا هیچ کس این کریسمس را نمی خواهد"
+    "en": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
+    "fa": ""
    },
    "summary": {
-    "en": "A Madison Avenue safari",
-    "fa": "دانلود موسیقی متن فیلم A Madison Avenue safari"
+    "en": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.",
+    "fa": ""
    }
   },
   {
    "id": "ec10",
    "section": "economy",
-   "source": "Deutsche Welle",
-   "link": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
-   "published": "2026-12-16T09:39:00+00:00",
+   "source": "The Economist",
+   "link": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
+   "published": "2026-12-17T15:02:40+00:00",
    "title": {
-    "en": "EVs are booming in Europe, but German carmakers are falling behind",
-    "fa": "خودروهای برقی در اروپا در حال رونق هستند، اما خودروسازان آلمانی در حال سقوط هستند"
+    "en": "The ultimate team-bonding disaster",
+    "fa": ""
    },
    "summary": {
-    "en": "Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?",
-    "fa": "خطر صنعت خودرو آلمان در حال تغییر در تحرک الکتریکی، علی رغم ثبت نام EV است. چالش این است که یک مکان در زنجیره ارزش خودرو - اما کجا؟"
+    "en": "An independent report into a series of unfortunate incidents",
+    "fa": ""
    }
   },
   {
    "id": "te11",
    "section": "tech",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
-   "published": "2026-12-17T08:00:00+00:00",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/horizons-middle-east-africa-12-18-2026-video",
+   "published": "2026-12-18T07:36:00+00:00",
    "title": {
-    "en": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
-    "fa": "BAE سرمایه گذاری در استارت آپ ASML-Linked توسعه چیپ های امن"
+    "en": "Israel’s New FM Visits UAE, Eisenkot to Meet Trump in Florida, BOJ Hikes to 31-Year High",
+    "fa": ""
    },
    "summary": {
-    "en": "BAE Systems Plc is partnering with Dutch startup Fortaegis Technologies to trial secure semiconductors in several of the British company’s defense platforms.",
-    "fa": "BAE Systems Plc با استارت آپ هلندی Fortaegis Technologies همکاری می کند تا نیمه هادی ها را در چندین سیستم عامل دفاعی شرکت بریتانیا محاکمه کند."
+    "en": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head…",
+    "fa": ""
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/horizons-middle-east-africa-12-17-2026-video",
-   "published": "2026-12-17T07:51:30+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T07:06:04+00:00",
    "title": {
-    "en": "Oil Extends Gains as Iran Says Four Tankers Burn in Strait of Hormuz, New Shipping Controls Begin",
-    "fa": "نفت افزایش می یابد، زیرا ایران می گوید چهار تانک سوخته در تنگه هرمز، کنترل حمل و نقل جدید آغاز می شود"
+    "en": "Anthropic unveils hundreds of potential biological AI discoveries",
+    "fa": ""
    },
    "summary": {
-    "en": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head…",
-    "fa": "افق های خاورمیانه و آفریقا توجه روزانه شما به یکی از سریع ترین مناطق در حال رشد جهان است. ما از دبی زندگی می کنیم، ما آخرین بازارهای جهانی و تجزیه و تحلیل، به علاوه مصاحبه های خبری، با تمرکز ویژه بر MEA. همه اینها و بیشتر، همانطور که شما سر ..."
+    "en": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+    "fa": ""
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T03:28:01+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
+   "published": "2026-12-18T06:48:55+00:00",
    "title": {
-    "en": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-    "fa": "مایکروسافت و آمازون به توافق AI ترامپ ملحق می شوند زیرا رئیس فناوری هشدار می دهد که حملات سایبری در حال افزایش است."
+    "en": "Micron’s Outlook Falls Short of Expectations",
+    "fa": ""
    },
    "summary": {
-    "en": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-    "fa": "براد اسمیت، رئیس جمهور مایکروسافت، به بی بی سی گفت که صنعت فناوری «با حملات سایبری» مقابله می کند."
+    "en": "Micron slipped in postmarket trading after the largest US memory-chip maker delivered an underwhelming sales forecast. Bloomberg's Neil Campling has the details. (Source: Bloomberg)",
+    "fa": ""
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-   "published": "2026-12-17T02:54:58+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T02:13:28+00:00",
    "title": {
-    "en": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-    "fa": "شرکت های A.I چین از تبدیل شدن به Cannon Fodder می ترسند"
+    "en": "Crypto thefts soar past $9bn to new high, researchers say",
+    "fa": ""
    },
    "summary": {
-    "en": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
-    "fa": "با طراحی تراشه داخلی و تولید کوتاه، تجار در چین از محدودیت های جدید آمریکا در صادرات تراشه ها شکایت می کنند."
+    "en": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+    "fa": ""
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T02:23:09+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "published": "2026-12-18T02:01:55+00:00",
    "title": {
-    "en": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "fa": "سوالات کلیدی وزیر بازرگانی آمریکا لونیک می تواند با رسوایی Nvidia روبرو شود"
+    "en": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "fa": ""
    },
    "summary": {
-    "en": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-    "fa": "انتظار می رود که سناتورها لونیک، یک متحد نزدیک ترامپ را در زمانی که بخش او برای اولین بار متوجه شد که تراشه های پیشرفته Nvidia به چین می رسند، تحت فشار قرار دهند."
+    "en": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to…",
+    "fa": ""
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?mod=rss_Technology",
-   "published": "2026-12-17T01:00:00+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "published": "2026-12-18T00:37:57+00:00",
    "title": {
-    "en": "How Mamdani’s Amazon Delivery Bill Could Reverberate Across America",
-    "fa": "چگونه لایحه تحویل آمازون می تواند در سراسر آمریکا تقویت شود"
+    "en": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "fa": ""
    },
    "summary": {
-    "en": "The law tying the tech giant more closely to the drivers who wear its blue vests would likely be the first of many, say both fans and critics.",
-    "fa": "این قانون با نزدیک تر به رانندگانی که جلیقه آبی خود را می پوشند، احتمالا اولین کسی خواهد بود که هر دو طرفدار و منتقدان می گویند."
+    "en": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay…",
+    "fa": ""
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-   "published": "2026-12-16T22:59:38+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology",
+   "published": "2026-12-18T00:16:00+00:00",
    "title": {
-    "en": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-    "fa": "Apple Vision گزارش شده است که در اکثر فروشگاه های اپل خشک شده است"
+    "en": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+    "fa": ""
    },
    "summary": {
-    "en": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499…",
-    "fa": "Vision Pro دیگر برای وانت در تقریبا تمام فروشگاه های اپل در دسترس نیست، گزارش بلومبرگ، نشان می دهد که اپل ممکن است به جای آن به جای عینک های هوشمند توجه کند. به نظر می رسد اپل نسخه ارزان تری از 3،499 دلار خود داشته باشد."
+    "en": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
+    "fa": ""
    }
   },
   {
    "id": "te18",
    "section": "tech",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-   "published": "2026-12-16T22:37:16+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+   "published": "2026-12-17T23:09:06+00:00",
    "title": {
-    "en": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-    "fa": "تگزاس Flexs کامپیوتر خود را با TSMC و گسترش سامسونگ"
+    "en": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+    "fa": ""
    },
    "summary": {
-    "en": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
-    "fa": "امکانات برنامه ریزی شده آخرین نقاط عطف در تلاش طولانی مدت برای حرکت تولید نیمه هادی بیشتر به ایالات متحده است."
+    "en": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+    "fa": ""
    }
   },
   {
    "id": "te19",
    "section": "tech",
    "source": "Ars Technica",
-   "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "published": "2026-12-16T19:46:55+00:00",
+   "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "published": "2026-12-17T21:45:45+00:00",
    "title": {
-    "en": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-    "fa": "سیستم عامل تلویزیون ال جی نشان می دهد عملکرد تنظیم شده برای سایت بررسی، نه محتوای واقعی زندگی"
+    "en": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "fa": ""
    },
    "summary": {
-    "en": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-    "fa": "ال جی توضیح می دهد که چرا سیستم عامل تلویزیون آن به بررسی های \"RTINGS\" اشاره می کند."
+    "en": "OpenAI canceled plans to unveil the gadget this year.",
+    "fa": ""
    }
   },
   {
    "id": "te20",
    "section": "tech",
    "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-   "published": "2026-12-16T14:10:00+00:00",
+   "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+   "published": "2026-12-17T18:30:17+00:00",
    "title": {
-    "en": "The Download: The internet’s bot takeover and introducing AI @ Work",
-    "fa": "دانلود بازی The Internet’s bot Takeover و معرفی AI @ Work"
+    "en": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+    "fa": ""
    },
    "summary": {
-    "en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it…",
-    "fa": "این نسخه امروز از The Download است، خبرنامه هفته ای ما که یک دوز روزانه از آنچه در دنیای تکنولوژی اتفاق می افتد را فراهم می کند. ربات ها از اینترنت استفاده کرده اند. داده ها آن را تایید می کنند. اینترنت هرگز شلوغ نبوده است، اما در عین حال..."
+    "en": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil…",
+    "fa": ""
    }
   },
   {
    "id": "ma21",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
-   "published": "2026-12-17T08:02:00+00:00",
+   "link": "https://fortune.com/2026/12/18/the-netherlands-exit-tax-ultra-wealthy-residents-california-prop-40/",
+   "published": "2026-12-18T08:02:00+00:00",
    "title": {
-    "en": "Anthropic billionaire cofounder warns people to ‘get some sleep over Christmas’ because 2027 will be 10 times harder thanks to AI",
-    "fa": "یکی از بنیانگذاران میلیاردر Anthropic به مردم هشدار می دهد که \"برخی از خواب ها را در طول کریسمس\" به دلیل 2027 خواهد شد 10 بار سخت تر به لطف AI"
+    "en": "The Netherlands wants to charge its rich on the way out. Europe’s exit-tax history says it may backfire",
+    "fa": ""
    },
    "summary": {
-    "en": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic’s cofounder Jack Clark says it’s about to get 10X worse.",
-    "fa": "اگر تقاضای بهره وری سوخت AI و اخراج شما را در سال جاری باد، بالا بروید. جک کلارک، یکی از بنیانگذاران Anthropic می گوید که حدود 10X بدتر می شود."
+    "en": "Policy experts warn that despite Europe grappling with exit taxes for about a century, implementing them effectively is easier said than done.",
+    "fa": ""
    }
   },
   {
    "id": "ma22",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/17/great-housing-reset-2026-home-sales-lowest-since-2010/",
-   "published": "2026-12-17T08:02:00+00:00",
+   "link": "https://fortune.com/2026/12/18/stephan-winkelmann-lamborghini-ceo-paratrooper-luxury-cars/",
+   "published": "2026-12-18T08:00:00+00:00",
    "title": {
-    "en": "Redfin predicted 3% more home sales in 2026. Instead, sales fell 14.7% to the slowest pace since 2010",
-    "fa": "Redfin 3 درصد فروش خانه را در سال 2026 پیش بینی کرد. در عوض، فروش از سال 2010 به سرعت 14.7% کاهش یافت."
+    "en": "Stephan Winkelmann, the former paratrooper running Lamborghini, fell into luxury cars ‘a bit by chance.’ Now he’s selling ‘a dream for our customers’",
+    "fa": ""
    },
    "summary": {
-    "en": "Mortgage rates near 7.23%, 3.7% inflation and slowing wage growth turned 2026's forecast rebound into a 16-year sales low. Redfin sees little rate relief in 2027.",
-    "fa": "نرخ تورم در نزدیکی 7.2٪، 3.7% تورم و کاهش رشد دستمزد 2026 به کاهش فروش 16 ساله تبدیل شد. Redfin در سال 2027 کاهش نرخ را مشاهده کرد."
+    "en": "Stephan Winkelmann, a diplomat's son, has run Lamborghini longer than its founder—and is steering it through a luxury slowdown.",
+    "fa": ""
    }
   },
   {
    "id": "ma23",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/17/hunger-is-a-policy-choice-mackenzie-scotts-1-billion-food-bank-gift-lands-as-snap-cuts-hit-and-grocery-prices-keep-climbing/",
-   "published": "2026-12-17T08:01:00+00:00",
+   "link": "https://fortune.com/2026/12/18/inside-europes-fight-to-protect-technology-behind-chipmaking-edge-zeiss/",
+   "published": "2026-12-18T08:00:00+00:00",
    "title": {
-    "en": "‘Hunger is a policy choice’: MacKenzie Scott’s $1 billion food bank gift lands as SNAP cuts hit and grocery prices keep climbing",
-    "fa": "\"Hunger یک انتخاب سیاستی است\": هدیه بانک غذایی 1 میلیارد دلاری مک کیزی اسکات به عنوان کاهش قیمت SNAP و قیمت های مواد غذایی همچنان بالا می رود"
+    "en": "Inside Europe’s fight to protect the technology behind its chipmaking edge",
+    "fa": ""
    },
    "summary": {
-    "en": "Scott's largest publicly disclosed gift sends unrestricted money to every eligible food bank in Feeding America's network.",
-    "fa": "بزرگترین هدیه آشکار شده اسکات، پول نامحدود را به هر بانک غذایی واجد شرایط در تغذیه شبکه آمریکا ارسال می کند."
+    "en": "Two European companies play an outsized role in the world’s semiconductor supply chain. As Washington and Beijing compete for technological supremacy, protecting that advantage is becoming an increasingly pressing challenge.",
+    "fa": ""
    }
   },
   {
    "id": "ma24",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91643390/section-230-history",
-   "published": "2026-12-17T05:30:00+00:00",
+   "link": "https://www.fastcompany.com/91643382/icq-aim-history",
+   "published": "2026-12-18T05:30:00+00:00",
    "title": {
-    "en": "The first 30 years of Section 230, ‘the 26 words that created the internet’",
-    "fa": "30 سال اول بخش 230، \" 26 کلمه ای که اینترنت را ایجاد کرد\""
+    "en": "How instant messaging pioneer ICQ became the internet’s dial tone",
+    "fa": ""
    },
    "summary": {
-    "en": "In 1996, when we weren’t watching Seinfeld or Friends on TV, some of us were firing up our modems and logging on to this thing called the “information superhighway.” For our trouble, we were treated to ugly, blocky, text-heavy websites where we often watched…",
-    "fa": "در سال 1996، هنگامی که ما در حال تماشای Seinfeld یا Friends در تلویزیون نبودیم، برخی از ما مودم های خود را شلیک کردیم و به این موضوع به نام “Superhighway اطلاعات” وارد کردیم. برای مشکل ما، ما به وب سایت های زشت، مسدود کننده، متن سنگین که در آن ما اغلب تماشا کردیم، درمان شدیم."
+    "en": "“Oh, shit, we got scooped.” That’s how Barry Appelman remembers his team’s reaction when someone at America Online first told him about a new program from Israel. Appelman, the engineer behind AOL’s Buddy List feature, was deep into a secret project to bring…",
+    "fa": ""
    }
   },
   {
    "id": "ma25",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91659238/states-suing-anthropic-openai-meta-spacex-alphabet-over-ai-safety-concerns-what-theyre-demanding",
-   "published": "2026-12-16T21:00:00+00:00",
+   "link": "https://www.fastcompany.com/91660017/harry-potter-hbo-series-has-been-mired-in-controversy-for-months-ahead-of-its-christmas-release-heres-the-latest",
+   "published": "2026-12-17T22:30:00+00:00",
    "title": {
-    "en": "4 states suing Anthropic, OpenAI, Meta, SpaceX, Alphabet over AI safety concerns: Here’s what they’re demanding",
-    "fa": "4 حالت صدور Anthropic، OpenAI، Meta، SpaceX، آلفابت در مورد نگرانی های ایمنی AI: این چیزی است که آنها می خواهند"
+    "en": "HBO’s ‘Harry Potter’ series has been mired in controversy for months ahead of its Christmas release. Here’s the latest",
+    "fa": ""
    },
    "summary": {
-    "en": "Four U.S. states are sounding the alarm over AI . On Wednesday, attorneys general from Kentucky, New Hampshire, New Mexico, and Rhode Island sued major technology companies developing advanced “high-risk” artificial intelligence models, citing the risk of…",
-    "fa": "چهار ایالت آمریکا زنگ هشدار را بر سر AI می زنند. روز چهارشنبه، وکلای عمومی از کنتاکی، نیوهمپشایر، نیومکزیکو و رود آیلند از شرکت های تکنولوژی بزرگ که در حال توسعه مدل های هوش مصنوعی با ریسک بالا هستند، حمایت کردند."
+    "en": "Another snag has hit the Hogwarts Express as HBO’s Harry Potter reboot series nears its much-anticipated premiere. While the series’ cast and producers celebrated inside a London theater for the world premiere on Wednesday night, a small group of protesters…",
+    "fa": ""
    }
   },
   {
    "id": "ma26",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91659154/the-irs-says-americans-born-before-this-date-could-qualify-for-2-valuable-tax-breaks",
-   "published": "2026-12-16T20:15:00+00:00",
+   "link": "https://www.fastcompany.com/91659171/workers-are-finding-ways-to-cheat-through-onboarding-and-ai-is-making-it-easier",
+   "published": "2026-12-17T22:00:00+00:00",
    "title": {
-    "en": "The IRS says Americans born before this date could qualify for 2 valuable tax breaks",
-    "fa": "IRS می گوید که آمریکایی های متولد شده قبل از این تاریخ می توانند واجد شرایط 2 معافیت مالیاتی با ارزش باشند."
+    "en": "Workers are finding ways to cheat through onboarding—and AI is making it easier",
+    "fa": ""
    },
    "summary": {
-    "en": "Turning 65 is no longer synonymous with retirement for most Americans, but that milestone birthday still unlocks Medicare eligibility—and a relatively new tax break from the Internal Revenue Service . Thanks to a provision of the Working Families Tax…",
-    "fa": "تبدیل 65 دیگر مترادف با بازنشستگی برای اکثر آمریکایی ها نیست، اما این تولد عطف هنوز حق بیمه پزشکی را باز می کند و یک وقفه مالیاتی نسبتا جدید از درآمد خدمات داخلی است. با تشکر از ارائه مالیات بر خانواده های کاری ..."
+    "en": "Harsimrat Sandhawalia was given about zero onboarding when he was working at one of the five Big Tech companies. “I was given my computer and a person sitting next to me. I’m like, ‘What am I supposed to do?’ And he was like, ‘I don’t know, you’ve got to find…",
+    "fa": ""
    }
   },
   {
    "id": "ma27",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
    "published": "",
    "title": {
-    "en": "Agents need master data management, and it needs them",
-    "fa": "نمایندگان به مدیریت داده های کارشناسی ارشد نیاز دارند و به آنها نیاز دارند."
+    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+    "fa": ""
    },
    "summary": {
-    "en": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
-    "fa": "عوامل AI هر دو وابسته و ارکستر داده های کارشناسی ارشد هستند. آنها نیاز به داده های سازمان یافته برای کار دارند، اما همچنین می توانند کار خود را برای سازماندهی، قابل دسترس و قابل اعتماد انجام دهند."
+    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
+    "fa": ""
    }
   },
   {
    "id": "ma28",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+   "link": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
    "published": "",
    "title": {
-    "en": "The future of US consumer credit cards: Competing beyond the rewards race",
-    "fa": "آینده کارت های اعتباری مصرف کننده آمریکا: رقابت فراتر از پاداش"
+    "en": "Pricing to win in corporate and commercial banking",
+    "fa": ""
    },
    "summary": {
-    "en": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
-    "fa": "همانطور که مدل مبتنی بر پاداش به اشباع می رسد، صادرکنندگان باید روش هایی را که در آن رقابت می کنند، تکامل دهند. سه مدل جدید می توانند بازی را تغییر دهند."
+    "en": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
+    "fa": ""
    }
   },
   {
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+   "link": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
    "published": "",
    "title": {
-    "en": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-    "fa": "رقابت در عصر رو به افزایش: شش استراتژی برای تکنولوژی، رسانه ها و ارتباطات"
+    "en": "Beyond the balance sheet: Technology is reshaping commercial deposits",
+    "fa": ""
    },
    "summary": {
-    "en": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
-    "fa": "فناوری، رسانه ها و شرکت های مخابراتی به ساخت اقتصاد مبتنی بر هوش مصنوعی امروز کمک کرده اند. با این حال، برای رقابت در این دوره پویا، بسیاری از آنها ممکن است مجبور به انتخاب یک استراتژی جدید ساخته شده در اطراف یک مزیت منحصر به فرد آنها می تواند افزایش."
+    "en": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
+    "fa": ""
    }
   },
   {
    "id": "tr30",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
-   "published": "2026-12-17T08:09:28+00:00",
+   "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+   "published": "2026-12-18T08:27:29+00:00",
    "title": {
-    "en": "Imperial Brands rejects £28.8bn bid from rivals",
-    "fa": "نام تجاری امپراتوری پیشنهاد 28.8 میلیارد پوند از رقبا را رد می کند"
+    "en": "US tech stocks set to slide after one-day surge",
+    "fa": ""
    },
    "summary": {
-    "en": "London-listed cigarette maker says approach from Altria and Japan Tobacco ‘significantly undervalues’ the company",
-    "fa": "سازنده سیگار در لندن می گوید که رویکرد از Altria و ژاپنی تنباکو \"به طور قابل توجهی کمتر از ارزش\" شرکت"
+    "en": "Markets extend volatile run as investors grapple with the outlook for AI",
+    "fa": ""
    }
   },
   {
    "id": "tr31",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "published": "2026-12-17T08:01:06+00:00",
+   "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "published": "2026-12-18T07:24:26+00:00",
    "title": {
-    "en": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-    "fa": "ExxonMobil 14.5 میلیارد دلار در پاپوآ گینه نو سرمایه گذاری می کند زیرا این کشور بازار انرژی آسیایی را در نظر می گیرد."
+    "en": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+    "fa": ""
    },
    "summary": {
-    "en": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-    "fa": "پاپوآ گینه نو قصد دارد تقریبا دو برابر تولید LNG را به عنوان ExxonMobil و شرکای آن با پروژه ای که به بازارهای آسیایی مجهز شده است، پیش ببرد."
+    "en": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+    "fa": ""
    }
   },
   {
    "id": "tr32",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-   "published": "2026-12-17T07:29:23+00:00",
+   "link": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+   "published": "2026-12-18T06:19:28+00:00",
    "title": {
-    "en": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-    "fa": "ترامپ وتوها لایحه پرونده های اپستین را پیش از موعد نیمه شب، طرح های مجلس لغو رای"
+    "en": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+    "fa": ""
    },
    "summary": {
-    "en": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
-    "fa": "ترامپ لایحه ای را که به بازماندگان اپستین اجازه می دهد تا پرونده های فراموش شده را مورد شکایت قرار دهند. انتظار می رود که این خانه روز پنجشنبه به یک روز پس از ظهر رای دهد."
+    "en": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
+    "fa": ""
    }
   },
   {
    "id": "tr33",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
-   "published": "2026-12-17T06:41:55+00:00",
+   "link": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+   "published": "2026-12-18T05:00:31+00:00",
    "title": {
-    "en": "Trump vetoes bill to release more Epstein files",
-    "fa": "ترامپ وتوز لایحه برای انتشار فایل های اپستین بیشتر"
+    "en": "France set to adopt budget after Lecornu proposes more generous pensions",
+    "fa": ""
    },
    "summary": {
-    "en": "US president says legislation would not ‘result in additional public transparency’",
-    "fa": "رئیس جمهور آمریکا می گوید که این قانون به شفافیت عمومی اضافی منجر نخواهد شد."
+    "en": "Premier’s minority government expected to survive a confidence vote in the National Assembly",
+    "fa": ""
    }
   },
   {
    "id": "tr34",
    "section": "trade",
    "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
-   "published": "2026-12-16T21:30:22+00:00",
+   "link": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
+   "published": "2026-12-17T21:29:00+00:00",
    "title": {
-    "en": "UniUni halts US pickups in thick of peak season",
-    "fa": "UniUni توقف وانت های ایالات متحده در ضخامت فصل اوج"
+    "en": "New York City passes bill tightening oversight on Amazon delivery model",
+    "fa": ""
    },
    "summary": {
-    "en": "The suspension will remain in place until further notice as the parcel carrier works through a volume backlog, per a customer communication.",
-    "fa": "تعلیق باقی خواهد ماند تا توجه بیشتر به عنوان حامل بسته از طریق یک backlog حجم، در هر ارتباطات مشتری کار می کند."
+    "en": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming law.",
+    "fa": ""
    }
   },
   {
    "id": "tr35",
    "section": "trade",
    "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
-   "published": "2026-12-16T20:49:00+00:00",
+   "link": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
+   "published": "2026-12-17T14:41:41+00:00",
    "title": {
-    "en": "Air cargo spot rates spike 32% YoY in November",
-    "fa": "نرخ حمل و نقل هوایی 32٪ یو در ماه نوامبر افزایش می یابد"
+    "en": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+    "fa": ""
    },
    "summary": {
-    "en": "Although Xeneta reported cooling volumes might signal a weakening market, shippers may be in a stronger negotiating position heading into 2027.",
-    "fa": "اگرچه Xeneta گزارش داده است که حجم خنک کننده ممکن است بازار ضعیف را نشان دهد، اما ممکن است کشتی ها در موقعیت مذاکرات قوی تری قرار بگیرند که به سال 2027 رسیده است."
+    "en": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
+    "fa": ""
    }
   },
   {
    "id": "tr36",
    "section": "trade",
    "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm",
-   "published": "2026-12-16T00:00:00+00:00",
+   "link": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
+   "published": "2026-12-17T00:00:00+00:00",
    "title": {
-    "en": "Trade Policy Review: United States of America",
-    "fa": "بررسی سیاست تجاری: ایالات متحده آمریکا"
+    "en": "Panel to review additional duties imposed by the United States on products from Brazil",
+    "fa": ""
    },
    "summary": {
-    "en": "The sixteenth review of the trade policies and practices of the United States of America takes place on 16 and 18 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the Government of the United States of America.",
-    "fa": "بررسی شانزدهم سیاست های تجاری و شیوه های ایالات متحده آمریکا در 16 و 18 دسامبر 2026 صورت می گیرد. اساس این بررسی گزارشی از دبیرخانه سازمان تجارت جهانی و گزارش دولت آمریکا است."
+    "en": "The Dispute Settlement Body (DSB) agreed at its meeting on 17 December to a request from Brazil for the establishment of a panel to review additional US duties on products originating in Brazil as a result of two investigations by the United States under…",
+    "fa": ""
    }
   },
   {
    "id": "tr37",
    "section": "trade",
    "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
-   "published": "2026-12-14T00:00:00+00:00",
+   "link": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm",
+   "published": "2026-12-16T00:00:00+00:00",
    "title": {
-    "en": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
-    "fa": "نروژ 20 میلیون دلار برای ترویج تجارت امن و امنیت غذایی در کشورهای در حال توسعه متعهد است"
+    "en": "Chair takes stock of 2026 work on fisheries subsidies and looks ahead to 2027",
+    "fa": ""
    },
    "summary": {
-    "en": "Norway is committing NOK 20 million (approximately CHF 1.7 million) to the Standards and Trade Development Facility (STDF) for the period 2026-2030 through the Norwegian Agency for Development Cooperation (Norad). The multi-year funding will help developing…",
-    "fa": "نروژ 20 میلیون (تقریبا 1.7 میلیون فرانک) را به مراکز استاندارد و توسعه تجاری (STDF) برای دوره 2026-2030 از طریق آژانس نروژی همکاری توسعه (Norad) متعهد می کند. بودجه چند ساله به توسعه کمک خواهد کرد ..."
+    "en": "The chair of the WTO Negotiating Group on Rules (NGR), Ambassador Leslie Ramsammy of Guyana, highlighted WTO members' continued high level of engagement and constructive contributions in the fisheries subsidies negotiations in 2026 and drew attention to…",
+    "fa": ""
    }
   },
   {
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/techasia/tech-s-ai-roller-coaster-set-to-ride-into-27",
+   "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
    "published": "",
    "title": {
-    "en": "Tech's AI roller coaster set to ride into '27",
-    "fa": "شرکت Tech’s Roll Coaster قصد دارد به 27 حرکت کند"
+    "en": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
+    "fa": ""
    },
    "summary": {
     "en": "",
@@ -793,11 +793,11 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/economy/philippines-hikes-interest-rates-even-as-economy-keeps-slowing",
+   "link": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
    "published": "",
    "title": {
-    "en": "Philippines hikes interest rates even as economy keeps slowing",
-    "fa": "فیلیپین نرخ بهره را افزایش می دهد حتی در حالی که اقتصاد همچنان کند می شود"
+    "en": "Asian shares gain after Nvidia powers rise in US tech stocks",
+    "fa": ""
    },
    "summary": {
     "en": "",
