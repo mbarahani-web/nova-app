@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T08:28:02+00:00",
- "date": "2026-12-19",
+ "generated_at": "2026-12-20T08:41:57+00:00",
+ "date": "2026-12-20",
  "translated": false,
  "translator": "",
  "translator_error": "",
@@ -213,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "dropped": 0,
    "error": ""
   }
@@ -222,30 +222,30 @@
   {
    "id": "ec1",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
-   "published": "2026-12-19T08:00:00+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T07:40:58+00:00",
    "title": {
-    "en": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
+    "en": "BBQ was used to heat home, fire service says",
     "fa": ""
    },
    "summary": {
-    "en": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, there was a stark omission: London’s centuries old stock market.",
+    "en": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
     "fa": ""
    }
   },
   {
    "id": "ec2",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
-   "published": "2026-12-19T07:40:51+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+   "published": "2026-12-20T07:00:03+00:00",
    "title": {
-    "en": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+    "en": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
     "fa": ""
    },
    "summary": {
-    "en": "China’s electricity consumption rose 4.3% in November from a year earlier to 872 billion kilowatt-hours, the fastest monthly growth in the second half of the year, according to the National Energy Administration.",
+    "en": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and…",
     "fa": ""
    }
   },
@@ -253,59 +253,59 @@
    "id": "ec3",
    "section": "economy",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T07:20:07+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T06:47:12+00:00",
    "title": {
-    "en": "Is it still affordable to study in Bristol?",
+    "en": "The food banks relieving Christmas anxiety",
     "fa": ""
    },
    "summary": {
-    "en": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+    "en": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
     "fa": ""
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T07:12:39+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says",
+   "published": "2026-12-20T05:00:38+00:00",
    "title": {
-    "en": "Flat owners complain about 'unfair' service charges",
+    "en": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
     "fa": ""
    },
    "summary": {
-    "en": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+    "en": "China will adopt a more proactive fiscal policy in 2027, China Central Television reported, citing senior official Han Wenxiu, who also said moderate price increases and orderly yuan appreciation would benefit the economy.",
     "fa": ""
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
-   "published": "2026-12-19T07:00:32+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-20T01:00:00+00:00",
    "title": {
-    "en": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+    "en": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
     "fa": ""
    },
    "summary": {
-    "en": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy…",
+    "en": "The most commercially successful producer in modern Hollywood history wants to revamp the Marvel Cinematic Universe.",
     "fa": ""
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood",
-   "published": "2026-12-19T06:00:32+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+   "published": "2026-12-20T01:00:00+00:00",
    "title": {
-    "en": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
+    "en": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
     "fa": ""
    },
    "summary": {
-    "en": "Beyond the hit viral shows and rappers celebrating chicken in a box are cramped sheds and an industry with little transparency Carlotta Ubiaño, a tourist from Spain, is with a friend, smoking and waiting for an order at Wingstop in Cambridge Circus. “Since we…",
+    "en": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
     "fa": ""
    }
   },
@@ -313,29 +313,29 @@
    "id": "ec7",
    "section": "economy",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-   "published": "2026-12-19T03:21:01+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+   "published": "2026-12-19T21:40:28+00:00",
    "title": {
-    "en": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+    "en": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
     "fa": ""
    },
    "summary": {
-    "en": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
+    "en": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
     "fa": ""
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-19T02:00:00+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+   "published": "2026-12-19T17:46:33+00:00",
    "title": {
-    "en": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+    "en": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
     "fa": ""
    },
    "summary": {
-    "en": "Executives are hiring negotiators and printing crucial records on paper amid increasing hacks.",
+    "en": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceiling windows…",
     "fa": ""
    }
   },
@@ -372,30 +372,30 @@
   {
    "id": "te11",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "published": "2026-12-19T05:13:49+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T00:40:33+00:00",
    "title": {
-    "en": "Iran War Could Usher in a New Energy World Order",
+    "en": "I asked an AI bot to make my phone calls. Here's what happened",
     "fa": ""
    },
    "summary": {
-    "en": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+    "en": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
     "fa": ""
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/aldi-says-australian-systems-impacted-by-security-incident",
-   "published": "2026-12-19T05:02:32+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "published": "2026-12-20T00:06:08+00:00",
    "title": {
-    "en": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
+    "en": "The year AI got better, and the backlash got worse",
     "fa": ""
    },
    "summary": {
-    "en": "Aldi’s Australian business said a “security incident” has hit some of the supermarket chain’s applications and systems, as the country reels from a wave of cyberattacks.",
+    "en": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly…",
     "fa": ""
    }
   },
@@ -403,79 +403,94 @@
    "id": "te13",
    "section": "tech",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
-   "published": "2026-12-19T02:00:00+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
+   "published": "2026-12-20T00:00:00+00:00",
    "title": {
-    "en": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+    "en": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
     "fa": ""
    },
    "summary": {
-    "en": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets.",
+    "en": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
     "fa": ""
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T01:00:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+   "published": "2026-12-19T23:47:27+00:00",
    "title": {
-    "en": "Tech Now",
+    "en": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
     "fa": ""
    },
    "summary": {
-    "en": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+    "en": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
     "fa": ""
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-   "published": "2026-12-18T23:47:42+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T23:05:29+00:00",
    "title": {
-    "en": "Linux app support fixes one of the Googlebooks’ biggest problems",
+    "en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
     "fa": ""
    },
    "summary": {
-    "en": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped…",
+    "en": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
     "fa": ""
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=rss_Technology",
-   "published": "2026-12-18T23:24:00+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "published": "2026-12-19T21:46:30+00:00",
    "title": {
-    "en": "The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode",
+    "en": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
     "fa": ""
    },
    "summary": {
-    "en": "OpenAI’s GPT-6.3 Astra model has impressive visual capabilities, but it isn’t turning everyone into a spy quite yet.",
+    "en": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
     "fa": ""
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-   "published": "2026-12-18T23:23:02+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published": "2026-12-19T18:42:05+00:00",
    "title": {
-    "en": "Chemists turn carbon dioxide from the air into recyclable plastic",
+    "en": "Our favorite Installer things of 2026",
     "fa": ""
    },
    "summary": {
-    "en": "During recycling, the carbon dioxide gets captured into a mineral.",
+    "en": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati…",
     "fa": ""
    }
   },
   {
    "id": "te18",
+   "section": "tech",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
+   "published": "2026-12-19T15:00:00+00:00",
+   "title": {
+    "en": "We’re Finally Seeing a Desire for National AI Regulation",
+    "fa": ""
+   },
+   "summary": {
+    "en": "The week gave us a preview of what’s to come under a Democratic-controlled Congress.",
+    "fa": ""
+   }
+  },
+  {
+   "id": "te19",
    "section": "tech",
    "source": "The New York Times",
    "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
@@ -486,21 +501,6 @@
    },
    "summary": {
     "en": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-    "fa": ""
-   }
-  },
-  {
-   "id": "te19",
-   "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T18:08:57+00:00",
-   "title": {
-    "en": "007 will return - James Bond game sequel revealed to be in the works",
-    "fa": ""
-   },
-   "summary": {
-    "en": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
     "fa": ""
    }
   },
@@ -522,30 +522,30 @@
   {
    "id": "ma21",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91656674/ai-is-making-software-faster-to-build-and-easier-to-break",
-   "published": "2026-12-19T06:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
+   "published": "2026-12-20T08:13:00+00:00",
    "title": {
-    "en": "AI is making software faster to build and easier to break",
+    "en": "Global energy construction is beginning to boom from Middle East rebuild to AI power—just not the way it was envisioned",
     "fa": ""
    },
    "summary": {
-    "en": "In 2024, what has been called the biggest IT outage in history crashed some 8.5 million Windows devices, triggering disruptions across airlines, hospitals, finance, retail, and government. The culprit? Not a cybersecurity attack but a failure by the…",
+    "en": "The Worley CEO sees plenty of potential to grow in a chaotic geopolitical world in constant flux.",
     "fa": ""
    }
   },
   {
    "id": "ma22",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91657916/why-women-should-build-a-career-advisory-board",
-   "published": "2026-12-19T06:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/20/super-rich-antiquities-cambodia-looting/",
+   "published": "2026-12-20T08:00:00+00:00",
    "title": {
-    "en": "Why women should build a career advisory board",
+    "en": "The super-rich have a stolen antiquities problem",
     "fa": ""
    },
    "summary": {
-    "en": "One of the first pieces of advice I received when I began my career was to find a mentor. It was good advice. For decades, mentorship has been one of the best ways for women to find the kind of relationships, guidance, and access that can be harder to find…",
+    "en": "Cambodia has spent a decade trying to bring its stolen gods home.",
     "fa": ""
    }
   },
@@ -553,14 +553,14 @@
    "id": "ma23",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
-   "published": "2026-12-19T05:30:00+00:00",
+   "link": "https://www.fastcompany.com/91658511/great-leaders-know-how-to-stay-calm-when-everyone-else-is-losing-control",
+   "published": "2026-12-20T06:00:00+00:00",
    "title": {
-    "en": "The PalmPilot was a software wonderland—no app store required",
+    "en": "Great leaders know how to stay calm when everyone else is losing control",
     "fa": ""
    },
    "summary": {
-    "en": "Here’s a fact about the way mobile software works that will probably blow your mind: It took 12 years from the PalmPilot’s 1996 launch until Palm launched an app store for it. That news came about in the waning days of 2008 , mere weeks before the company…",
+    "en": "The afternoon sun streamed through my office windows as I talked on the phone with my client’s business partner. It was Friday afternoon and she was threatening not to bring her team to the meeting I was facilitating Tuesday to find a way forward on a $10…",
     "fa": ""
    }
   },
@@ -568,44 +568,44 @@
    "id": "ma24",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/",
-   "published": "2026-12-18T22:33:12+00:00",
+   "link": "https://fortune.com/2026/12/19/russia-hybrid-war-grey-zone-attacks-europe-nato-ukraine-invasion-prva-iskra-serbia-explosives-plant/",
+   "published": "2026-12-19T23:55:29+00:00",
    "title": {
-    "en": "Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China",
+    "en": "Russia’s ‘everywhere war’ includes over 400 incidents in Europe this year. Now the U.S. thinks it’s behind the destruction of a vital explosives plant",
     "fa": ""
    },
    "summary": {
-    "en": "“That’s a rule we’re working on. I think you’ll see that over the next month.”",
+    "en": "\"Moscow is conducting a deliberate and sustained campaign of aggression against Europe (and the United States) across multiple domains, designed to meet its strategic ends without inviting a counterstrike.\"",
     "fa": ""
    }
   },
   {
    "id": "ma25",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/",
-   "published": "2026-12-18T21:07:06+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg",
+   "published": "2026-12-19T11:00:00+00:00",
    "title": {
-    "en": "CBO sees higher inflation, more rate hikes and almost jobless growth in 2027",
+    "en": "Private equity’s next target is your 401(k). How to keep risky ‘alternative assets’ out of your retirement nest egg",
     "fa": ""
    },
    "summary": {
-    "en": "The CBO’s new forecast has the Fed raising rates to 4.5% by mid-2027, with unemployment kept near 4% by a slower-growing labor force.",
+    "en": "Over the past 15 years, I’ve become suspicious of any claim that a new innovation will “democratize” an industry . Elizabeth Holmes claimed Theranos would democratize healthcare . Robinhood declared that its investing app would democratize Wall Street . Early…",
     "fa": ""
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/18/more-people-left-the-us-than-moved-here-for-the-first-time-since-1954-trump-immigration-crackdown/",
-   "published": "2026-12-18T20:43:34+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
+   "published": "2026-12-19T10:00:00+00:00",
    "title": {
-    "en": "More people left the U.S. than moved here for the first time since 1954—and 17 states are now shrinking",
+    "en": "This free grammar checker is like Grammarly without AI",
     "fa": ""
    },
    "summary": {
-    "en": "Economists have largely blamed Trump’s anti-immigration policies for shrinking population growth that threatens to diminish the U.S. labor force and GDP.",
+    "en": "Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar? With every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely ensure that your prose has no run-on sentences. Instead, they…",
     "fa": ""
    }
   },
@@ -613,14 +613,14 @@
    "id": "ma27",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
    "published": "",
    "title": {
-    "en": "Leading change at a legacy institution: Lessons from the World Bank",
+    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
     "fa": ""
    },
    "summary": {
-    "en": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
+    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
     "fa": ""
    }
   },
@@ -643,29 +643,29 @@
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+   "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
    "published": "",
    "title": {
-    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+    "en": "Leading change at a legacy institution: Lessons from the World Bank",
     "fa": ""
    },
    "summary": {
-    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
+    "en": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
     "fa": ""
    }
   },
   {
    "id": "tr30",
    "section": "trade",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-   "published": "2026-12-19T06:00:01+00:00",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00",
    "title": {
-    "en": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+    "en": "Gratitude doesn’t have to be a platitude",
     "fa": ""
    },
    "summary": {
-    "en": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+    "en": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
     "fa": ""
    }
   },
@@ -673,14 +673,14 @@
    "id": "tr31",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:41+00:00",
+   "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00",
    "title": {
-    "en": "Santa Claude is coming to town. No more checking it twice",
+    "en": "Foie gras, turkey and politics: France gears up for divisive Christmas",
     "fa": ""
    },
    "summary": {
-    "en": "The end of having to fill in online forms is AI’s greatest gift to us",
+    "en": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
     "fa": ""
    }
   },
@@ -688,14 +688,14 @@
    "id": "tr32",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-   "published": "2026-12-19T05:00:40+00:00",
+   "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00",
    "title": {
-    "en": "Macquarie hands KCom to lenders after £500mn writedown",
+    "en": "Shipowners look to Indian ports for safety as Iran steps up attacks",
     "fa": ""
    },
    "summary": {
-    "en": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
+    "en": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
     "fa": ""
    }
   },
@@ -703,19 +703,34 @@
    "id": "tr33",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "published": "2026-12-19T04:28:46+00:00",
+   "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "published": "2026-12-19T18:19:58+00:00",
    "title": {
-    "en": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "en": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
     "fa": ""
    },
    "summary": {
-    "en": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+    "en": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
     "fa": ""
    }
   },
   {
    "id": "tr34",
+   "section": "trade",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+   "published": "2026-12-19T15:30:01+00:00",
+   "title": {
+    "en": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+    "fa": ""
+   },
+   "summary": {
+    "en": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+    "fa": ""
+   }
+  },
+  {
+   "id": "tr35",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
@@ -730,7 +745,7 @@
    }
   },
   {
-   "id": "tr35",
+   "id": "tr36",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
@@ -745,7 +760,7 @@
    }
   },
   {
-   "id": "tr36",
+   "id": "tr37",
    "section": "trade",
    "source": "World Trade Organization",
    "link": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
@@ -760,28 +775,13 @@
    }
   },
   {
-   "id": "tr37",
-   "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm",
-   "published": "2026-12-16T00:00:00+00:00",
-   "title": {
-    "en": "Chair takes stock of 2026 work on fisheries subsidies and looks ahead to 2027",
-    "fa": ""
-   },
-   "summary": {
-    "en": "The chair of the WTO Negotiating Group on Rules (NGR), Ambassador Leslie Ramsammy of Guyana, highlighted WTO members' continued high level of engagement and constructive contributions in the fisheries subsidies negotiations in 2026 and drew attention to…",
-    "fa": ""
-   }
-  },
-  {
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers",
+   "link": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
    "published": "",
    "title": {
-    "en": "Japan's Aeon to install perovskite solar cells on shopping centers",
+    "en": "Taiwan's diplomatic scene bustles despite international exclusion",
     "fa": ""
    },
    "summary": {
@@ -793,10 +793,10 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2",
+   "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
    "published": "",
    "title": {
-    "en": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+    "en": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
     "fa": ""
    },
    "summary": {
