@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T08:41:57+00:00",
- "date": "2026-12-20",
+ "generated_at": "2026-12-21T09:32:32+00:00",
+ "date": "2026-12-21",
  "translated": false,
  "translator": "",
  "translator_error": "",
@@ -61,7 +61,7 @@
    "section": "economy",
    "source": "The Economist",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "dropped": 0,
    "error": ""
   },
@@ -213,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "dropped": 0,
    "error": ""
   }
@@ -222,75 +222,75 @@
   {
    "id": "ec1",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T07:40:58+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
+   "published": "2026-12-21T09:25:00+00:00",
    "title": {
-    "en": "BBQ was used to heat home, fire service says",
+    "en": "Stock Futures Edge Higher Ahead of Holiday-Shortened Week",
     "fa": ""
    },
    "summary": {
-    "en": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+    "en": "U.S. stock futures rose, led by the tech sector and after closing a volatile week higher on Friday.",
     "fa": ""
    }
   },
   {
    "id": "ec2",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-   "published": "2026-12-20T07:00:03+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/deals/ihh-healthcare-drops-pursuit-of-tpgs-malaysian-hospital-assets-e21e559c?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-21T09:24:00+00:00",
    "title": {
-    "en": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+    "en": "IHH Healthcare Drops Pursuit of TPG’s Malaysian Hospital Assets",
     "fa": ""
    },
    "summary": {
-    "en": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and…",
+    "en": "TPG had been running the sale talks in parallel with preparations for an initial public offering of the business.",
     "fa": ""
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T06:47:12+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+   "published": "2026-12-21T09:16:13+00:00",
    "title": {
-    "en": "The food banks relieving Christmas anxiety",
+    "en": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
     "fa": ""
    },
    "summary": {
-    "en": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+    "en": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Business live – latest updates Imperial Brands has received a fourth takeover offer from its rivals Altria and Japan Tobacco, in a bid that values the…",
     "fa": ""
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says",
-   "published": "2026-12-20T05:00:38+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+   "published": "2026-12-21T09:02:33+00:00",
    "title": {
-    "en": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
+    "en": "Markets shrug off US export control legislation on chip sales to China – business live",
     "fa": ""
    },
    "summary": {
-    "en": "China will adopt a more proactive fiscal policy in 2027, China Central Television reported, citing senior official Han Wenxiu, who also said moderate price increases and orderly yuan appreciation would benefit the economy.",
+    "en": "Rolling coverage of the latest economic and financial news Nvidia’s shares are higher in pre-market trading, despite the new export curb legisation passed by the US Senate overnight. They’re up 1.9% at $143.92. “Fresh US restrictions on semiconductor exports…",
     "fa": ""
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-20T01:00:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
+   "published": "2026-12-21T09:00:12+00:00",
    "title": {
-    "en": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+    "en": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
     "fa": ""
    },
    "summary": {
-    "en": "The most commercially successful producer in modern Hollywood history wants to revamp the Marvel Cinematic Universe.",
+    "en": "A legendary historian looks back at his seminal work.",
     "fa": ""
    }
   },
@@ -298,49 +298,64 @@
    "id": "ec6",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-   "published": "2026-12-20T01:00:00+00:00",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-21/odd-lots-tooze-on-wages-of-destruction-20-years-later-podcast",
+   "published": "2026-12-21T09:00:00+00:00",
    "title": {
-    "en": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+    "en": "Odd Lots: Tooze on Wages of Destruction 20 Years Later (Podcast)",
     "fa": ""
    },
    "summary": {
-    "en": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+    "en": "We've been wanting to speak with Adam Tooze about The Wages of Destruction — which celebrated its 20th anniversary earlier this year — for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even…",
     "fa": ""
    }
   },
   {
    "id": "ec7",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-   "published": "2026-12-19T21:40:28+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T05:59:06+00:00",
    "title": {
-    "en": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+    "en": "Controversial park homes fee could be scrapped",
     "fa": ""
    },
    "summary": {
-    "en": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
+    "en": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
     "fa": ""
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-   "published": "2026-12-19T17:46:33+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "published": "2026-12-21T02:46:13+00:00",
    "title": {
-    "en": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+    "en": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
     "fa": ""
    },
    "summary": {
-    "en": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceiling windows…",
+    "en": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
     "fa": ""
    }
   },
   {
    "id": "ec9",
+   "section": "economy",
+   "source": "The Economist",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+   "published": "2026-12-20T15:56:00+00:00",
+   "title": {
+    "en": "Which economy did best in 2026?",
+    "fa": ""
+   },
+   "summary": {
+    "en": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+    "fa": ""
+   }
+  },
+  {
+   "id": "ec10",
    "section": "economy",
    "source": "Deutsche Welle",
    "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-bus-2091-rdf",
@@ -355,41 +370,86 @@
    }
   },
   {
-   "id": "ec10",
-   "section": "economy",
-   "source": "The Economist",
-   "link": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
-   "published": "2026-12-17T15:02:40+00:00",
-   "title": {
-    "en": "The ultimate team-bonding disaster",
-    "fa": ""
-   },
-   "summary": {
-    "en": "An independent report into a series of unfortunate incidents",
-    "fa": ""
-   }
-  },
-  {
    "id": "te11",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T00:40:33+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video",
+   "published": "2026-12-21T08:54:11+00:00",
    "title": {
-    "en": "I asked an AI bot to make my phone calls. Here's what happened",
+    "en": "US Passes Chip Export Controls & OpenAI Agent Pursues Own Goals | Daybreak Europe 12/21/2026",
     "fa": ""
    },
    "summary": {
-    "en": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "en": "Bloomberg Daybreak Europe is your essential morning viewing to stay ahead. Live from London, we set the agenda for your day, catching you up with overnight markets news from the US and Asia. And we'll tell you what matters for investors in Europe, giving you…",
     "fa": ""
    }
   },
   {
    "id": "te12",
    "section": "tech",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/ubs-donovan-moderate-impact-of-ai-capex-on-inflation-video",
+   "published": "2026-12-21T08:31:09+00:00",
+   "title": {
+    "en": "UBS' Donovan Sees 'Moderate' Impact of AI Capex on Inflation",
+    "fa": ""
+   },
+   "summary": {
+    "en": "Paul Donovan, UBS Global Investment Management Chief Economist, discusses artificial intelligence capex and its potential economic impacts. \"If we look globally, there's less evidence of a significant AI impact on inflation,\" he tells Bloomberg Television.…",
+    "fa": ""
+   }
+  },
+  {
+   "id": "te13",
+   "section": "tech",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/tech/biotech/ipsen-licenses-cancer-drug-candidate-from-corellia-for-up-to-880-million-654b1716?mod=rss_Technology",
+   "published": "2026-12-21T07:37:00+00:00",
+   "title": {
+    "en": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+    "fa": ""
+   },
+   "summary": {
+    "en": "The French drugmaker said the agreement with the U.S. company strengthens its hematology and oncology business, adding an antibody-drug conjugate to its early-stage drug pipeline.",
+    "fa": ""
+   }
+  },
+  {
+   "id": "te14",
+   "section": "tech",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868?mod=rss_Technology",
+   "published": "2026-12-21T07:16:00+00:00",
+   "title": {
+    "en": "Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial",
+    "fa": ""
+   },
+   "summary": {
+    "en": "A study evaluating ianalumab as a first-line treatment for ITP—a rare autoimmune disorder—didn’t meet its primary goal.",
+    "fa": ""
+   }
+  },
+  {
+   "id": "te15",
+   "section": "tech",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "published": "2026-12-21T02:08:49+00:00",
+   "title": {
+    "en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "fa": ""
+   },
+   "summary": {
+    "en": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing…",
+    "fa": ""
+   }
+  },
+  {
+   "id": "te16",
+   "section": "tech",
    "source": "The Verge",
    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "published": "2026-12-20T00:06:08+00:00",
+   "published": "2026-12-20T23:34:02+00:00",
    "title": {
     "en": "The year AI got better, and the backlash got worse",
     "fa": ""
@@ -400,92 +460,32 @@
    }
   },
   {
-   "id": "te13",
-   "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout",
-   "published": "2026-12-20T00:00:00+00:00",
-   "title": {
-    "en": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
-    "fa": ""
-   },
-   "summary": {
-    "en": "Wall Street keeps betting on a revival in Chinese stocks. China keeps disappointing it.",
-    "fa": ""
-   }
-  },
-  {
-   "id": "te14",
-   "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
-   "published": "2026-12-19T23:47:27+00:00",
-   "title": {
-    "en": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
-    "fa": ""
-   },
-   "summary": {
-    "en": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
-    "fa": ""
-   }
-  },
-  {
-   "id": "te15",
-   "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T23:05:29+00:00",
-   "title": {
-    "en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "fa": ""
-   },
-   "summary": {
-    "en": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "fa": ""
-   }
-  },
-  {
-   "id": "te16",
-   "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-   "published": "2026-12-19T21:46:30+00:00",
-   "title": {
-    "en": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-    "fa": ""
-   },
-   "summary": {
-    "en": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-    "fa": ""
-   }
-  },
-  {
    "id": "te17",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "published": "2026-12-19T18:42:05+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "published": "2026-12-20T12:05:36+00:00",
    "title": {
-    "en": "Our favorite Installer things of 2026",
+    "en": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
     "fa": ""
    },
    "summary": {
-    "en": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati…",
+    "en": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
     "fa": ""
    }
   },
   {
    "id": "te18",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
-   "published": "2026-12-19T15:00:00+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T00:40:33+00:00",
    "title": {
-    "en": "We’re Finally Seeing a Desire for National AI Regulation",
+    "en": "I asked an AI bot to make my phone calls. Here's what happened",
     "fa": ""
    },
    "summary": {
-    "en": "The week gave us a preview of what’s to come under a Democratic-controlled Congress.",
+    "en": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
     "fa": ""
    }
   },
@@ -522,15 +522,15 @@
   {
    "id": "ma21",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
-   "published": "2026-12-20T08:13:00+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91657886/enterprise-ai-needs-to-learn-how-to-wait",
+   "published": "2026-12-21T09:00:00+00:00",
    "title": {
-    "en": "Global energy construction is beginning to boom from Middle East rebuild to AI power—just not the way it was envisioned",
+    "en": "Enterprise AI needs to learn how to wait",
     "fa": ""
    },
    "summary": {
-    "en": "The Worley CEO sees plenty of potential to grow in a chaotic geopolitical world in constant flux.",
+    "en": "Imagine this situation: On a Friday afternoon, an AI agent asks a carrier to pick up a pallet of industrial components bound for Lyon, and the carrier replies that it will confirm the pickup on Monday. However, over the weekend, the customer asks for the…",
     "fa": ""
    }
   },
@@ -538,29 +538,29 @@
    "id": "ma22",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/20/super-rich-antiquities-cambodia-looting/",
-   "published": "2026-12-20T08:00:00+00:00",
+   "link": "https://fortune.com/2026/12/21/disney-cost-of-making-avengers-doomsday/",
+   "published": "2026-12-21T08:11:00+00:00",
    "title": {
-    "en": "The super-rich have a stolen antiquities problem",
+    "en": "Disney uses a legal loophole to avoid disclosing the cost of making ‘Avengers: Doomsday’—the first time it has done so in 15 years and 50 movies",
     "fa": ""
    },
    "summary": {
-    "en": "Cambodia has spent a decade trying to bring its stolen gods home.",
+    "en": "It's a delicate time for the Marvel franchise.",
     "fa": ""
    }
   },
   {
    "id": "ma23",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91658511/great-leaders-know-how-to-stay-calm-when-everyone-else-is-losing-control",
-   "published": "2026-12-20T06:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/21/robert-de-niro-barbuda-turning-beach-into-nobu-enclave-with-12-million-homes/",
+   "published": "2026-12-21T08:03:00+00:00",
    "title": {
-    "en": "Great leaders know how to stay calm when everyone else is losing control",
+    "en": "Robert De Niro found ‘a place that I really like’ in Barbuda decades ago. Now he’s turning the beach into a Nobu enclave with $12 million+ homes",
     "fa": ""
    },
    "summary": {
-    "en": "The afternoon sun streamed through my office windows as I talked on the phone with my client’s business partner. It was Friday afternoon and she was threatening not to bring her team to the meeting I was facilitating Tuesday to find a way forward on a $10…",
+    "en": "De Niro and his partners are developing a resort and residences on the Barbuda beach he first saw decades ago, with a Nobu hotel set to open in late 2027.",
     "fa": ""
    }
   },
@@ -568,14 +568,14 @@
    "id": "ma24",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/19/russia-hybrid-war-grey-zone-attacks-europe-nato-ukraine-invasion-prva-iskra-serbia-explosives-plant/",
-   "published": "2026-12-19T23:55:29+00:00",
+   "link": "https://fortune.com/2026/12/21/hallmark-founder-jc-hall-high-school-dropout-shoeboxes-postcards-family-billions/",
+   "published": "2026-12-21T08:00:00+00:00",
    "title": {
-    "en": "Russia’s ‘everywhere war’ includes over 400 incidents in Europe this year. Now the U.S. thinks it’s behind the destruction of a vital explosives plant",
+    "en": "Hallmark’s founder was an 18-year-old high school dropout who got off a train with two shoeboxes of postcards. His family is now worth billions",
     "fa": ""
    },
    "summary": {
-    "en": "\"Moscow is conducting a deliberate and sustained campaign of aggression against Europe (and the United States) across multiple domains, designed to meet its strategic ends without inviting a counterstrike.\"",
+    "en": "J.C. Hall's family still owns about two-thirds of Hallmark 116 years later—after a fire, the Depression, and the rise of the Christmas movie.",
     "fa": ""
    }
   },
@@ -583,14 +583,14 @@
    "id": "ma25",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91660238/private-equitys-next-target-is-your-401k-how-to-keep-risky-alternative-assets-out-of-your-retirement-nest-egg",
-   "published": "2026-12-19T11:00:00+00:00",
+   "link": "https://www.fastcompany.com/91658758/iphone-settings-battery",
+   "published": "2026-12-21T07:29:10+00:00",
    "title": {
-    "en": "Private equity’s next target is your 401(k). How to keep risky ‘alternative assets’ out of your retirement nest egg",
+    "en": "Turn off these 4 iPhone defaults that share your data and drain your battery",
     "fa": ""
    },
    "summary": {
-    "en": "Over the past 15 years, I’ve become suspicious of any claim that a new innovation will “democratize” an industry . Elizabeth Holmes claimed Theranos would democratize healthcare . Robinhood declared that its investing app would democratize Wall Street . Early…",
+    "en": "Out of the box, an iPhone is both remarkably polite and remarkably chatty. During initial setup, most people tap “Continue” and “Agree” just to get to their home screen. Inadvertently, they leave a handful of default settings designed to collect diagnostic…",
     "fa": ""
    }
   },
@@ -598,14 +598,14 @@
    "id": "ma26",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai",
-   "published": "2026-12-19T10:00:00+00:00",
+   "link": "https://www.fastcompany.com/91645827/want-a-more-confident-team-try-this",
+   "published": "2026-12-21T06:00:00+00:00",
    "title": {
-    "en": "This free grammar checker is like Grammarly without AI",
+    "en": "Want a more confident team? Try this",
     "fa": ""
    },
    "summary": {
-    "en": "Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar? With every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely ensure that your prose has no run-on sentences. Instead, they…",
+    "en": "For a business owner, I have an unusually high tolerance for screwups. That’s thanks in part to the fact that I started my first business at 19 and made more mistakes than I can count (including blowing $1,000 of my first business loan on sushi and sake bombs…",
     "fa": ""
    }
   },
@@ -613,14 +613,14 @@
    "id": "ma27",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+   "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
    "published": "",
    "title": {
-    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+    "en": "Leading change at a legacy institution: Lessons from the World Bank",
     "fa": ""
    },
    "summary": {
-    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
+    "en": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
     "fa": ""
    }
   },
@@ -643,14 +643,14 @@
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
+   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
    "published": "",
    "title": {
-    "en": "Leading change at a legacy institution: Lessons from the World Bank",
+    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
     "fa": ""
    },
    "summary": {
-    "en": "The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.",
+    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
     "fa": ""
    }
   },
@@ -658,29 +658,29 @@
    "id": "tr30",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
-   "published": "2026-12-20T05:00:11+00:00",
+   "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+   "published": "2026-12-21T09:12:25+00:00",
    "title": {
-    "en": "Gratitude doesn’t have to be a platitude",
+    "en": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
     "fa": ""
    },
    "summary": {
-    "en": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
+    "en": "Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’",
     "fa": ""
    }
   },
   {
    "id": "tr31",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
-   "published": "2026-12-20T05:00:11+00:00",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "published": "2026-12-21T08:41:15+00:00",
    "title": {
-    "en": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+    "en": "Treasury yields hold steady as holiday-shortened week begins",
     "fa": ""
    },
    "summary": {
-    "en": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
+    "en": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
     "fa": ""
    }
   },
@@ -688,14 +688,14 @@
    "id": "tr32",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
-   "published": "2026-12-20T05:00:11+00:00",
+   "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+   "published": "2026-12-21T08:28:50+00:00",
    "title": {
-    "en": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+    "en": "Imperial Brands receives new £29bn takeover offer",
     "fa": ""
    },
    "summary": {
-    "en": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+    "en": "Altria and Japan Tobacco submit bid of £38.50 a share in cash, up from £38 last week",
     "fa": ""
    }
   },
@@ -703,14 +703,14 @@
    "id": "tr33",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "published": "2026-12-19T18:19:58+00:00",
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "published": "2026-12-21T08:28:12+00:00",
    "title": {
-    "en": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+    "en": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "fa": ""
    },
    "summary": {
-    "en": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+    "en": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
     "fa": ""
    }
   },
@@ -718,19 +718,34 @@
    "id": "tr34",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-   "published": "2026-12-19T15:30:01+00:00",
+   "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+   "published": "2026-12-21T07:22:50+00:00",
    "title": {
-    "en": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+    "en": "War, upsets and upheaval: Defining geopolitical moments of 2026",
     "fa": ""
    },
    "summary": {
-    "en": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+    "en": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
     "fa": ""
    }
   },
   {
    "id": "tr35",
+   "section": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+   "published": "2026-12-21T05:00:13+00:00",
+   "title": {
+    "en": "Act now to avoid an AI sudden stop to the economy",
+    "fa": ""
+   },
+   "summary": {
+    "en": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+    "fa": ""
+   }
+  },
+  {
+   "id": "tr36",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
@@ -745,7 +760,7 @@
    }
   },
   {
-   "id": "tr36",
+   "id": "tr37",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
@@ -760,28 +775,13 @@
    }
   },
   {
-   "id": "tr37",
-   "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
-   "published": "2026-12-17T00:00:00+00:00",
-   "title": {
-    "en": "Panel to review additional duties imposed by the United States on products from Brazil",
-    "fa": ""
-   },
-   "summary": {
-    "en": "The Dispute Settlement Body (DSB) agreed at its meeting on 17 December to a request from Brazil for the establishment of a panel to review additional US duties on products originating in Brazil as a result of two investigations by the United States under…",
-    "fa": ""
-   }
-  },
-  {
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
+   "link": "https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight",
    "published": "",
    "title": {
-    "en": "Taiwan's diplomatic scene bustles despite international exclusion",
+    "en": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
     "fa": ""
    },
    "summary": {
@@ -793,10 +793,10 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+   "link": "https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027",
    "published": "",
    "title": {
-    "en": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+    "en": "Vietnam's $16bn airport's opening faces delay until October 2027",
     "fa": ""
    },
    "summary": {
