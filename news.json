@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T09:01:46+00:00",
- "date": "2026-12-23",
+ "generated_at": "2026-12-24T09:15:10+00:00",
+ "date": "2026-12-24",
  "translated": false,
  "translator": "",
  "translator_error": "",
@@ -61,7 +61,7 @@
    "section": "economy",
    "source": "The Economist",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "dropped": 0,
    "error": ""
   },
@@ -85,7 +85,7 @@
    "section": "economy",
    "source": "Deutsche Welle",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "dropped": 0,
    "error": ""
   },
@@ -223,89 +223,89 @@
    "id": "ec1",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video",
-   "published": "2026-12-23T08:51:08+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/how-pablo-torre-transformed-sports-media",
+   "published": "2026-12-24T09:00:17+00:00",
    "title": {
-    "en": "JPM's Bilton Sees Good Setup for Risk Assets in 2027",
+    "en": "How Pablo Torre Transformed Sports Media",
     "fa": ""
    },
    "summary": {
-    "en": "John Bilton, JPMorgan Asset management multi-asset solutions strategic research head, discusses the outlook for risk assets in 2027. Speaking on Bloomberg Television, he says \"we are seeing an evolution and a gradual maturing of that whole AI trade.\" Bilton…",
+    "en": "A conversation with the Pulitzer Prize-winning sports journalist.",
     "fa": ""
    }
   },
   {
    "id": "ec2",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-23T08:48:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-24/odd-lots-how-pablo-torre-transformed-sports-media-podcast",
+   "published": "2026-12-24T09:00:00+00:00",
    "title": {
-    "en": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
+    "en": "Odd Lots: How Pablo Torre Transformed Sports Media (Podcast)",
     "fa": ""
    },
    "summary": {
-    "en": "Oil prices fell, reversing some of the previous session’s gains after President Trump played down the prospect of imminent military action against Iran.",
+    "en": "In the last three years, Pablo Torre's video podcast Pablo Torre Finds Out has done a lot to change the way sports journalism is done. His best-known story, which garnered him a Pulitzer Prize, is a multi-part series looking into financial malfeasance…",
     "fa": ""
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
-   "published": "2026-12-23T08:47:07+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+   "published": "2026-12-24T08:57:06+00:00",
    "title": {
-    "en": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
+    "en": "Santa rally drives London stock market towards record high; Imperial Brands ‘minded to recommend’ £30bn takeover offer – business live",
     "fa": ""
    },
    "summary": {
-    "en": "Kenya is officially free of Ebola following 42 consecutive days without a new confirmed infection, bringing an end to the Bundibugyo virus outbreak that has killed two people in the East African nation.",
+    "en": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Rae Maile, analyst at UK investment bank Peel Hunt, is unimpressed by Imperial Brands’ decision to roll over and say it’s ‘minded’ to…",
     "fa": ""
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
-   "published": "2026-12-23T08:44:00+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+   "published": "2026-12-24T08:51:47+00:00",
    "title": {
-    "en": "Dollar Moves After PCE Inflation Data Could Offer Signals on Outlook",
+    "en": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
     "fa": ""
    },
    "summary": {
-    "en": "The DXY dollar index rose. LMAX Group said if the currency isn’t able to rally on positive CPI data later, it might indicate that the balance of risks is increasingly tilted to the downside for the dollar.",
+    "en": "Exclusive: Reform UK leader’s comments to US podcast are first time he has revealed existence of inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed speculation about a…",
     "fa": ""
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-   "published": "2026-12-23T08:25:46+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+   "published": "2026-12-24T08:34:00+00:00",
    "title": {
-    "en": "Santa rally lifts shares at London stock market as oil falls, after Trump says ‘no immediate plan’ to attack Iran – business live",
+    "en": "European Stock Indexes Rise as Stoxx 600 Extends Winning Streak",
     "fa": ""
    },
    "summary": {
-    "en": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London London’s stock market has opened high, as the traditional ‘Santa rally’ ripples across the City. The FTSE 100 share index has risen by 53…",
+    "en": "European stock indexes rose a open in holiday-shortened trading, extending a winning run for the continent as banking and tech stocks gain.",
     "fa": ""
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
-   "published": "2026-12-23T08:00:26+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-24T07:53:00+00:00",
    "title": {
-    "en": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+    "en": "Oil Extends Losses as Middle East Supply Concerns Ease",
     "fa": ""
    },
    "summary": {
-    "en": "Zoopla says prices are falling in southern England and rising in Scotland and northern England, with mortgage and stamp duty costs holding back demand in London The traditional UK north-south divide on house prices is the narrowest it has been for 15 years…",
+    "en": "Brent crude slipped below $90 a barrel as concerns over an escalation in Middle East hostilities eased and an unexpected rise in U.S. crude inventories weighed on sentiment.",
     "fa": ""
    }
   },
@@ -313,14 +313,14 @@
    "id": "ec7",
    "section": "economy",
    "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T06:09:08+00:00",
+   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T07:51:44+00:00",
    "title": {
-    "en": "Cost of living squeeze hitting foodbank donations",
+    "en": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
     "fa": ""
    },
    "summary": {
-    "en": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+    "en": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
     "fa": ""
    }
   },
@@ -328,44 +328,44 @@
    "id": "ec8",
    "section": "economy",
    "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-   "published": "2026-12-23T01:11:17+00:00",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+   "published": "2026-12-24T06:37:53+00:00",
    "title": {
-    "en": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+    "en": "U.S. and China Extend Trade Truce to July",
     "fa": ""
    },
    "summary": {
-    "en": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+    "en": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
     "fa": ""
    }
   },
   {
    "id": "ec9",
    "section": "economy",
-   "source": "Deutsche Welle",
-   "link": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-bus-2091-rdf",
-   "published": "2026-12-22T09:04:00+00:00",
+   "source": "The Economist",
+   "link": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+   "published": "2026-12-23T15:32:48+00:00",
    "title": {
-    "en": "How AI is raising cybersecurity risks for digital banking",
+    "en": "Who was the best CEO of 2026?",
     "fa": ""
    },
    "summary": {
-    "en": "Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
+    "en": "We assess the world’s top-performing chief executives",
     "fa": ""
    }
   },
   {
    "id": "ec10",
    "section": "economy",
-   "source": "The Economist",
-   "link": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
-   "published": "2026-12-21T16:16:23+00:00",
+   "source": "Deutsche Welle",
+   "link": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-bus-2091-rdf",
+   "published": "2026-12-23T13:33:00+00:00",
    "title": {
-    "en": "Bartleby newsletter: My books of the year",
+    "en": "German cities turn to controversial tax to bolster budgets",
     "fa": ""
    },
    "summary": {
-    "en": "Andrew Palmer, our Bartleby columnist, picks his favourites and names the most disappointing",
+    "en": "Many German state governments have large budget deficits, and they are raising taxes to offset the financial blow. One levy is particularly controversial.",
     "fa": ""
    }
   },
@@ -373,44 +373,44 @@
    "id": "te11",
    "section": "tech",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-top-warehouse-developer-panattoni-eyes-major-asia-push",
-   "published": "2026-12-23T08:47:41+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+   "published": "2026-12-24T05:24:28+00:00",
    "title": {
-    "en": "Europe’s Top Warehouse Developer Panattoni Eyes Major Asia Push",
+    "en": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
     "fa": ""
    },
    "summary": {
-    "en": "Panattoni, Europe’s leading industrial real estate developer, wants to accelerate its expansion in Asia, including through acquisitions to capitalize on the region’s large consumption and manufacturing base.",
+    "en": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
     "fa": ""
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
-   "published": "2026-12-23T08:22:55+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+   "published": "2026-12-24T04:48:43+00:00",
    "title": {
-    "en": "AI Investment Cycle Has Longevity says JPMorgan's Clee",
+    "en": "Season’s Greetings! With an Assist From A.I.",
     "fa": ""
    },
    "summary": {
-    "en": "International Investment Specialists Head, Global FICC at JPMorgan Asset Management, Jemma Clee, joins Bloomberg's Anna Edwards and Tom Mackenzie on \"The Opening Trade\" to discuss where the firm sees opportunities in the bond markets. \"We're looking at more…",
+    "en": "This year, many people turned to chatbots for help with an annual holiday ritual.",
     "fa": ""
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_Technology",
-   "published": "2026-12-23T02:00:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+   "published": "2026-12-24T04:43:27+00:00",
    "title": {
-    "en": "Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
+    "en": "Singapore to Bring Criminal Charges in Megaspeed Probe",
     "fa": ""
    },
    "summary": {
-    "en": "An interagency panel recommended dozens of companies, but officials delayed action, causing rifts between agencies.",
+    "en": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
     "fa": ""
    }
   },
@@ -418,89 +418,89 @@
    "id": "te14",
    "section": "tech",
    "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=rss_Technology",
-   "published": "2026-12-23T01:00:00+00:00",
+   "link": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology",
+   "published": "2026-12-24T01:26:00+00:00",
    "title": {
-    "en": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+    "en": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
     "fa": ""
    },
    "summary": {
-    "en": "Google and FedEx have been investigating how shipments arrived without the devices.",
+    "en": "The world’s second-largest memory-chip maker will put $10 billion into an artificial intelligence and semiconductor fund next year, the latest sign of the chip maker’s confidence in the sector behind its record profits.",
     "fa": ""
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "published": "2026-12-22T23:28:05+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed?mod=rss_Technology",
+   "published": "2026-12-24T01:00:00+00:00",
    "title": {
-    "en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "en": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
     "fa": ""
    },
    "summary": {
-    "en": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the…",
+    "en": "Tech outages have driven office workers to print out valuable documents. Xerox, HP and Kodak shares are rising.",
     "fa": ""
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-   "published": "2026-12-22T23:14:44+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-23T23:54:02+00:00",
    "title": {
-    "en": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "en": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "fa": ""
    },
    "summary": {
-    "en": "Historically, NASA has moved quickly to address issues with the cooling system.",
+    "en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
     "fa": ""
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T22:30:00+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+   "published": "2026-12-23T23:10:59+00:00",
    "title": {
-    "en": "Tech Life",
+    "en": "In Memoriam: Clint Eastwood",
     "fa": ""
    },
    "summary": {
-    "en": "A fictional scenario tests international experts on how to handle an AI emergency.",
+    "en": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
     "fa": ""
    }
   },
   {
    "id": "te18",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-   "published": "2026-12-22T21:27:12+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
+   "published": "2026-12-23T22:11:46+00:00",
    "title": {
-    "en": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "en": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
     "fa": ""
    },
    "summary": {
-    "en": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal…",
+    "en": "A season of downtime might make you nostalgic for predigital holiday activities.",
     "fa": ""
    }
   },
   {
    "id": "te19",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-   "published": "2026-12-22T21:00:05+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "published": "2026-12-23T21:40:44+00:00",
    "title": {
-    "en": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+    "en": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "fa": ""
    },
    "summary": {
-    "en": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+    "en": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that…",
     "fa": ""
    }
   },
@@ -508,14 +508,14 @@
    "id": "te20",
    "section": "tech",
    "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-   "published": "2026-12-22T13:10:00+00:00",
+   "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "published": "2026-12-23T17:00:00+00:00",
    "title": {
-    "en": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "en": "The problem with crop-based jet fuel",
     "fa": ""
    },
    "summary": {
-    "en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces…",
+    "en": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But…",
     "fa": ""
    }
   },
@@ -523,59 +523,59 @@
    "id": "ma21",
    "section": "management",
    "source": "Fortune",
-   "link": "https://fortune.com/2026/12/23/skilled-trades-2026-recap-growing-demand-weak-supply-six-figure-job-opportunities-fortune-500-investment-electricans-plumbers/",
-   "published": "2026-12-23T07:00:00+00:00",
+   "link": "https://fortune.com/2026/12/24/washington-ai-chip-export-controls-china-xi-jinping-donald-trump-geopolitics-trade-tech/",
+   "published": "2026-12-24T08:04:00+00:00",
    "title": {
-    "en": "The skilled trades had a breakout year in 2026—and six-figure opportunities for electricians and plumbers are only growing",
+    "en": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China",
     "fa": ""
    },
    "summary": {
-    "en": "As AI fears reshaped the jobs market, the skilled trades gained momentum—with 1.7 million annual openings projected through 2034.",
+    "en": "Experts warn that tougher export controls could accelerate China’s rise in chipmaking and threaten U.S. dominance.",
     "fa": ""
    }
   },
   {
    "id": "ma22",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91661624/5-neuroscience-backed-tips-for-how-leaders-can-build-resilience-in-2027",
-   "published": "2026-12-23T06:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/24/mercor-china-ai-training-data-sales-brendan-foody/",
+   "published": "2026-12-24T08:03:00+00:00",
    "title": {
-    "en": "5 neuroscience-backed tips for how leaders can build resilience in 2027",
+    "en": "Mercor’s CEO, one of the world’s youngest self-made billionaires, says he’s ending China sales",
     "fa": ""
    },
    "summary": {
-    "en": "The end of the year gives us a valuable moment to step back and ask how we want to live and what we’d need to change to get there. When thinking of New Year’s resolutions, often the urge is to add more and achieve more: commit to a new exercise routine, learn…",
+    "en": "CEO Brendan Foody says China is less than 1% of revenue. House lawmakers want three years of figures, and the defense bill's AI provision skips data sales.",
     "fa": ""
    }
   },
   {
    "id": "ma23",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91652812/time-accelerates-as-we-get-older",
-   "published": "2026-12-22T22:15:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/24/visa-ai-builders-report-freelancers-small-business-hiring/",
+   "published": "2026-12-24T08:00:00+00:00",
    "title": {
-    "en": "Why do we feel that time accelerates as we get older?",
+    "en": "AI was supposed to slow hiring. But Visa’s heaviest AI users are spending 29 times more on employment and freelancers",
     "fa": ""
    },
    "summary": {
-    "en": "Although time is linear, our subjective experience of it has been found to vary according to both personal and situational factors. Among the former, few factors have received as much attention as age, in particular the notion that as we get older, time seems…",
+    "en": "While the fear about AI and small business has been that one person with a chatbot would no longer need to hire anyone, Visa's data suggests the firms spending the most on AI are doing the opposite.",
     "fa": ""
    }
   },
   {
    "id": "ma24",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
-   "published": "2026-12-22T21:45:01+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91663161/supreme-court-term-limits-age-caps-for-justices-democrat-bill-takes-first-steps-toward-reining-in-scotus",
+   "published": "2026-12-23T21:31:00+00:00",
    "title": {
-    "en": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
+    "en": "Supreme Court term limits? Age caps for justices? Democratic bill takes first steps toward reining in SCOTUS",
     "fa": ""
    },
    "summary": {
-    "en": "Nvidia is riding a Lutnick-Congress rollercoaster.",
+    "en": "Capitol Hill is about to look a lot different. In about 10 days, the 120th Congress convenes with Democrats holding majorities in both the Senate and House of Representatives. One item at the top of their agenda? Supreme Court reform, which is likely to stay…",
     "fa": ""
    }
   },
@@ -583,29 +583,29 @@
    "id": "ma25",
    "section": "management",
    "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91662460/an-ai-influencer-accused-claude-of-being-a-snitch-heres-what-happened",
-   "published": "2026-12-22T21:00:00+00:00",
+   "link": "https://www.fastcompany.com/91663266/your-ai-training-budget-is-solving-the-wrong-problem",
+   "published": "2026-12-23T21:00:00+00:00",
    "title": {
-    "en": "An AI influencer accused Claude of being a snitch. Here’s what happened",
+    "en": "Your AI training budget Is solving the wrong problem",
     "fa": ""
    },
    "summary": {
-    "en": "This week, Anthropic released a new version of Claude’s constitution , its set of rules, regulations, and guiding principles for the AI model. The latest draft included a few eye-catching amendments. For one, Anthropic added a hard constraint against Claude…",
+    "en": "When companies set out to build skills in artificial intelligence , the first instinct is often training: a learning module, a certification, or a lunch-and-learn. The assumption is that employees, especially frontline workers, don’t yet know how to use the…",
     "fa": ""
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/22/brace-yourself2027-is-likely-to-be-weird/",
-   "published": "2026-12-22T19:58:42+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91663294/why-you-shouldnt-bring-up-estate-planning-at-the-holiday-table",
+   "published": "2026-12-23T21:00:00+00:00",
    "title": {
-    "en": "Brace yourself—2027 is likely to be weird",
+    "en": "Why you shouldn’t bring up estate planning at the holiday table",
     "fa": ""
    },
    "summary": {
-    "en": "AI-powered cyberattacks will continue, AI will accelerate biology, federal AI regulation is coming, and things could get very strange.",
+    "en": "Getting the whole family under one roof is hard. Siblings live in different cities, kids have their own schedules, and parents are getting older. So when everyone finally sits down together, it can feel like the right moment to raise the topics that are…",
     "fa": ""
    }
   },
@@ -613,34 +613,19 @@
    "id": "ma27",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+   "link": "https://www.mckinsey.com/uk/our-insights/2026-the-year-in-charts-uk-edition",
    "published": "",
    "title": {
-    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+    "en": "2026: The year in charts—UK edition",
     "fa": ""
    },
    "summary": {
-    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
+    "en": "Nine charts paint a picture of the UK economy—including how it compares with other G7 countries on innovation and technology and where AI could create value.",
     "fa": ""
    }
   },
   {
    "id": "ma28",
-   "section": "management",
-   "source": "McKinsey",
-   "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
-   "published": "",
-   "title": {
-    "en": "Economic conditions outlook, 2026",
-    "fa": ""
-   },
-   "summary": {
-    "en": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
-    "fa": ""
-   }
-  },
-  {
-   "id": "ma29",
    "section": "management",
    "source": "McKinsey",
    "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
@@ -655,17 +640,32 @@
    }
   },
   {
-   "id": "tr30",
-   "section": "trade",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "published": "2026-12-23T08:46:15+00:00",
+   "id": "ma29",
+   "section": "management",
+   "source": "McKinsey",
+   "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+   "published": "",
    "title": {
-    "en": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+    "en": "Economic conditions outlook, 2026",
     "fa": ""
    },
    "summary": {
-    "en": "The chip giant has been given the nickname the \"central bank of AI.\"",
+    "en": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
+    "fa": ""
+   }
+  },
+  {
+   "id": "tr30",
+   "section": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+   "published": "2026-12-24T07:17:24+00:00",
+   "title": {
+    "en": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+    "fa": ""
+   },
+   "summary": {
+    "en": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
     "fa": ""
    }
   },
@@ -673,29 +673,29 @@
    "id": "tr31",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
-   "published": "2026-12-23T07:17:30+00:00",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "published": "2026-12-24T06:41:17+00:00",
    "title": {
-    "en": "America's relationships and global order will be tested in 2027's electoral supercycle",
+    "en": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
     "fa": ""
    },
    "summary": {
-    "en": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+    "en": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
     "fa": ""
    }
   },
   {
    "id": "tr32",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
-   "published": "2026-12-23T05:00:22+00:00",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "published": "2026-12-24T06:07:43+00:00",
    "title": {
-    "en": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+    "en": "The controversial Rosebank oil field in Britain highlights a global energy tension",
     "fa": ""
    },
    "summary": {
-    "en": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+    "en": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
     "fa": ""
    }
   },
@@ -703,14 +703,14 @@
    "id": "tr33",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-   "published": "2026-12-23T05:00:13+00:00",
+   "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+   "published": "2026-12-24T05:01:35+00:00",
    "title": {
-    "en": "The stock market winners and losers of 2026",
+    "en": "The SpaceX moonshot | FT Film",
     "fa": ""
    },
    "summary": {
-    "en": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+    "en": "SpaceX’s $1.8tn IPO: can Musk deliver?",
     "fa": ""
    }
   },
@@ -718,14 +718,14 @@
    "id": "tr34",
    "section": "trade",
    "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
-   "published": "2026-12-22T20:52:00+00:00",
+   "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+   "published": "2026-12-23T21:19:00+00:00",
    "title": {
-    "en": "Perry Ellis revamps sourcing compliance, risk management through AI",
+    "en": "US, China extend trade truce by six months as talks continue",
     "fa": ""
    },
    "summary": {
-    "en": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability.",
+    "en": "The two countries will extend the current trade truce to July 10, 2027, U.S. Treasury Secretary Scott Bessent said in a social media post.",
     "fa": ""
    }
   },
@@ -733,14 +733,14 @@
    "id": "tr35",
    "section": "trade",
    "source": "Supply Chain Dive",
-   "link": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
-   "published": "2026-12-22T17:34:00+00:00",
+   "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+   "published": "2026-12-23T18:56:00+00:00",
    "title": {
-    "en": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
+    "en": "Tariffs, war and automation: A visual look at 2026 supply chains",
     "fa": ""
    },
    "summary": {
-    "en": "The parcel carrier has no liquidity, a lender alleged, while its customers are struggling to recover their packages as Christmas nears.",
+    "en": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.",
     "fa": ""
    }
   },
@@ -778,10 +778,10 @@
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/business-deals/toyota-nissan-in-talks-on-engine-supply-and-capital-tie-up2",
+   "link": "https://asia.nikkei.com/spotlight/podcasts/the-nikkei-asia-podcast/introducing-the-nikkei-asia-podcast",
    "published": "",
    "title": {
-    "en": "Toyota, Nissan in talks on engine supply and capital tie-up",
+    "en": "Introducing the Nikkei Asia Podcast",
     "fa": ""
    },
    "summary": {
@@ -793,10 +793,10 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/spotlight/cybersecurity/cyberattacks-disrupt-bangladesh-banks-amid-digital-finance-boom",
+   "link": "https://asia.nikkei.com/business/business-deals/japan-post-insurance-to-raise-daiwa-asset-manager-stake-to-35",
    "published": "",
    "title": {
-    "en": "Cyberattacks disrupt Bangladesh banks amid digital finance boom",
+    "en": "Japan Post Insurance to raise Daiwa asset manager stake to 35%",
     "fa": ""
    },
    "summary": {
