@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T09:15:10+00:00",
- "date": "2026-12-24",
+ "generated_at": "2026-12-25T09:26:35+00:00",
+ "date": "2026-12-25",
  "translated": false,
  "translator": "",
  "translator_error": "",
@@ -53,7 +53,7 @@
    "section": "economy",
    "source": "The Economist",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "dropped": 0,
    "error": ""
   },
@@ -213,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "dropped": 0,
    "error": ""
   }
@@ -223,14 +223,14 @@
    "id": "ec1",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/how-pablo-torre-transformed-sports-media",
-   "published": "2026-12-24T09:00:17+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+   "published": "2026-12-25T09:00:27+00:00",
    "title": {
-    "en": "How Pablo Torre Transformed Sports Media",
+    "en": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
     "fa": ""
    },
    "summary": {
-    "en": "A conversation with the Pulitzer Prize-winning sports journalist.",
+    "en": "A conversation with the founder of Union Square Hospitality Group.",
     "fa": ""
    }
   },
@@ -238,29 +238,29 @@
    "id": "ec2",
    "section": "economy",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-24/odd-lots-how-pablo-torre-transformed-sports-media-podcast",
-   "published": "2026-12-24T09:00:00+00:00",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+   "published": "2026-12-25T09:00:00+00:00",
    "title": {
-    "en": "Odd Lots: How Pablo Torre Transformed Sports Media (Podcast)",
+    "en": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
     "fa": ""
    },
    "summary": {
-    "en": "In the last three years, Pablo Torre's video podcast Pablo Torre Finds Out has done a lot to change the way sports journalism is done. His best-known story, which garnered him a Pulitzer Prize, is a multi-part series looking into financial malfeasance…",
+    "en": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts…",
     "fa": ""
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-   "published": "2026-12-24T08:57:06+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T08:19:46+00:00",
    "title": {
-    "en": "Santa rally drives London stock market towards record high; Imperial Brands ‘minded to recommend’ £30bn takeover offer – business live",
+    "en": "No turkey and a dip in the hot tub - living off-grid over the festive season",
     "fa": ""
    },
    "summary": {
-    "en": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Rae Maile, analyst at UK investment bank Peel Hunt, is unimpressed by Imperial Brands’ decision to roll over and say it’s ‘minded’ to…",
+    "en": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
     "fa": ""
    }
   },
@@ -268,74 +268,74 @@
    "id": "ec4",
    "section": "economy",
    "source": "The Guardian",
-   "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-   "published": "2026-12-24T08:51:47+00:00",
+   "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+   "published": "2026-12-25T08:00:47+00:00",
    "title": {
-    "en": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+    "en": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
     "fa": ""
    },
    "summary": {
-    "en": "Exclusive: Reform UK leader’s comments to US podcast are first time he has revealed existence of inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed speculation about a…",
+    "en": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many…",
     "fa": ""
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
-   "published": "2026-12-24T08:34:00+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+   "published": "2026-12-25T08:00:47+00:00",
    "title": {
-    "en": "European Stock Indexes Rise as Stoxx 600 Extends Winning Streak",
+    "en": "Could an exit tax end Italy’s position as a haven for the super-rich?",
     "fa": ""
    },
    "summary": {
-    "en": "European stock indexes rose a open in holiday-shortened trading, extending a winning run for the continent as banking and tech stocks gain.",
+    "en": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the…",
     "fa": ""
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1?mod=pls_whats_news_us_business_f",
-   "published": "2026-12-24T07:53:00+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T07:52:16+00:00",
    "title": {
-    "en": "Oil Extends Losses as Middle East Supply Concerns Ease",
+    "en": "Christmas shows 'our fears can be met with hope beyond measure'",
     "fa": ""
    },
    "summary": {
-    "en": "Brent crude slipped below $90 a barrel as concerns over an escalation in Middle East hostilities eased and an unexpected rise in U.S. crude inventories weighed on sentiment.",
+    "en": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
     "fa": ""
    }
   },
   {
    "id": "ec7",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T07:51:44+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
+   "published": "2026-12-24T22:38:22+00:00",
    "title": {
-    "en": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+    "en": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
     "fa": ""
    },
    "summary": {
-    "en": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+    "en": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
     "fa": ""
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-   "published": "2026-12-24T06:37:53+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+   "published": "2026-12-24T22:32:00+00:00",
    "title": {
-    "en": "U.S. and China Extend Trade Truce to July",
+    "en": "Basic Materials Roundup: Market Talk",
     "fa": ""
    },
    "summary": {
-    "en": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+    "en": "Find insight on gold futures and more in the latest Market Talks covering Basic Materials.",
     "fa": ""
    }
   },
@@ -373,119 +373,119 @@
    "id": "te11",
    "section": "tech",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
-   "published": "2026-12-24T05:24:28+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
+   "published": "2026-12-25T03:35:34+00:00",
    "title": {
-    "en": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+    "en": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
     "fa": ""
    },
    "summary": {
-    "en": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
+    "en": "The Chinese Communist Party’s flagship newspaper sought to rally public resolve against tougher US semiconductor restrictions, arguing that Washington’s efforts to contain Beijing would backfire by spurring domestic innovation while alienating allies.",
     "fa": ""
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
-   "published": "2026-12-24T04:48:43+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology",
+   "published": "2026-12-25T02:00:00+00:00",
    "title": {
-    "en": "Season’s Greetings! With an Assist From A.I.",
+    "en": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
     "fa": ""
    },
    "summary": {
-    "en": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+    "en": "When it comes to AI investments, buybacks and day-to-day outlays, the iPhone maker thinks differently—and investors reward its discipline.",
     "fa": ""
    }
   },
   {
    "id": "te13",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
-   "published": "2026-12-24T04:43:27+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology",
+   "published": "2026-12-25T02:00:00+00:00",
    "title": {
-    "en": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+    "en": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
     "fa": ""
    },
    "summary": {
-    "en": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
+    "en": "When it comes to AI investments, buybacks and day-to-day outlays, the iPhone maker thinks differently—and investors reward its discipline.",
     "fa": ""
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology",
-   "published": "2026-12-24T01:26:00+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
+   "published": "2026-12-25T00:32:32+00:00",
    "title": {
-    "en": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+    "en": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
     "fa": ""
    },
    "summary": {
-    "en": "The world’s second-largest memory-chip maker will put $10 billion into an artificial intelligence and semiconductor fund next year, the latest sign of the chip maker’s confidence in the sector behind its record profits.",
+    "en": "Japan’s Industry Ministry secured an unprecedented ¥7.06 trillion ($44 billion) in its annual budget to fund intiatives that include fresh investment in artificial intelligence and semiconductors, a pillar of Prime Minister Sanae Takaichi’s growth agenda.",
     "fa": ""
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed?mod=rss_Technology",
-   "published": "2026-12-24T01:00:00+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+   "published": "2026-12-24T19:09:46+00:00",
    "title": {
-    "en": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
+    "en": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
     "fa": ""
    },
    "summary": {
-    "en": "Tech outages have driven office workers to print out valuable documents. Xerox, HP and Kodak shares are rising.",
+    "en": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
     "fa": ""
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T23:54:02+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "published": "2026-12-24T18:44:38+00:00",
    "title": {
-    "en": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "en": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
     "fa": ""
    },
    "summary": {
-    "en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "en": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
     "fa": ""
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-   "published": "2026-12-23T23:10:59+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+   "published": "2026-12-24T17:40:31+00:00",
    "title": {
-    "en": "In Memoriam: Clint Eastwood",
+    "en": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
     "fa": ""
    },
    "summary": {
-    "en": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+    "en": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
     "fa": ""
    }
   },
   {
    "id": "te18",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
-   "published": "2026-12-23T22:11:46+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T16:40:54+00:00",
    "title": {
-    "en": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
+    "en": "Sale of Meta smart glasses banned in Netherlands",
     "fa": ""
    },
    "summary": {
-    "en": "A season of downtime might make you nostalgic for predigital holiday activities.",
+    "en": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
     "fa": ""
    }
   },
@@ -493,14 +493,14 @@
    "id": "te19",
    "section": "tech",
    "source": "The Verge",
-   "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-   "published": "2026-12-23T21:40:44+00:00",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "published": "2026-12-24T16:13:17+00:00",
    "title": {
-    "en": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
     "fa": ""
    },
    "summary": {
-    "en": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that…",
+    "en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched…",
     "fa": ""
    }
   },
@@ -508,104 +508,104 @@
    "id": "te20",
    "section": "tech",
    "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-   "published": "2026-12-23T17:00:00+00:00",
+   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "published": "2026-12-24T10:00:00+00:00",
    "title": {
-    "en": "The problem with crop-based jet fuel",
+    "en": "AI is giving people an extreme case of future shock",
     "fa": ""
    },
    "summary": {
-    "en": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But…",
+    "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
     "fa": ""
    }
   },
   {
    "id": "ma21",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/24/washington-ai-chip-export-controls-china-xi-jinping-donald-trump-geopolitics-trade-tech/",
-   "published": "2026-12-24T08:04:00+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91662766/5-tips-make-better-decisions-economist",
+   "published": "2026-12-25T09:00:00+00:00",
    "title": {
-    "en": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China",
+    "en": "5 tips to make better decisions, according to an economist",
     "fa": ""
    },
    "summary": {
-    "en": "Experts warn that tougher export controls could accelerate China’s rise in chipmaking and threaten U.S. dominance.",
+    "en": "Below, Daniel Altman shares five key insights from his new book, The Best Decisions You’ll Ever Make: An Economist’s Guide to Saving Time, Making Money, and Living Well . Daniel is an economist and former economics columnist for The New York Times , The…",
     "fa": ""
    }
   },
   {
    "id": "ma22",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/24/mercor-china-ai-training-data-sales-brendan-foody/",
-   "published": "2026-12-24T08:03:00+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91663743/pizza-hut-store-closures-list-updated-2026-franchise-disclosure",
+   "published": "2026-12-24T20:17:00+00:00",
    "title": {
-    "en": "Mercor’s CEO, one of the world’s youngest self-made billionaires, says he’s ending China sales",
+    "en": "Pizza Hut has delivered its promise to close hundreds of stores this year: Here’s the updated grim tally",
     "fa": ""
    },
    "summary": {
-    "en": "CEO Brendan Foody says China is less than 1% of revenue. House lawmakers want three years of figures, and the defense bill's AI provision skips data sales.",
+    "en": "It’s been a tough year for quick-service restaurants, dominated by franchisee bankruptcies , store closures, and declining foot traffic across many chains. Among them, Pizza Hut stands out with one of the biggest transformations this year—namely, its $2.7…",
     "fa": ""
    }
   },
   {
    "id": "ma23",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/24/visa-ai-builders-report-freelancers-small-business-hiring/",
-   "published": "2026-12-24T08:00:00+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
+   "published": "2026-12-24T19:26:00+00:00",
    "title": {
-    "en": "AI was supposed to slow hiring. But Visa’s heaviest AI users are spending 29 times more on employment and freelancers",
+    "en": "The most underpriced infrastructure bet of the decade",
     "fa": ""
    },
    "summary": {
-    "en": "While the fear about AI and small business has been that one person with a chatbot would no longer need to hire anyone, Visa's data suggests the firms spending the most on AI are doing the opposite.",
+    "en": "Infrastructure spending in the U.S. is entering a new supercycle. Trillions of dollars are being invested in the systems that keep the modern economy running, including power grids, chip fabs, data centers, and transmission lines. Much of that investment is a…",
     "fa": ""
    }
   },
   {
    "id": "ma24",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91663161/supreme-court-term-limits-age-caps-for-justices-democrat-bill-takes-first-steps-toward-reining-in-scotus",
-   "published": "2026-12-23T21:31:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
+   "published": "2026-12-24T17:30:00+00:00",
    "title": {
-    "en": "Supreme Court term limits? Age caps for justices? Democratic bill takes first steps toward reining in SCOTUS",
+    "en": "Gad Levanon: economists were late on AI and jobs. They’re still underestimating it",
     "fa": ""
    },
    "summary": {
-    "en": "Capitol Hill is about to look a lot different. In about 10 days, the 120th Congress convenes with Democrats holding majorities in both the Senate and House of Representatives. One item at the top of their agenda? Supreme Court reform, which is likely to stay…",
+    "en": "Too many economists waited for proof when there was already enough evidence to form a view: a technology this capable was affecting productivity and jobs.",
     "fa": ""
    }
   },
   {
    "id": "ma25",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91663266/your-ai-training-budget-is-solving-the-wrong-problem",
-   "published": "2026-12-23T21:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/24/trump-farm-bill-grocery-prices-usda-forecast-farmers-corn-costs/",
+   "published": "2026-12-24T16:33:36+00:00",
    "title": {
-    "en": "Your AI training budget Is solving the wrong problem",
+    "en": "Trump shocked by the size of his own $1.4 trillion farm bill: ‘If I heard that, I probably wouldn’t have approved it’",
     "fa": ""
    },
    "summary": {
-    "en": "When companies set out to build skills in artificial intelligence , the first instinct is often training: a learning module, a certification, or a lunch-and-learn. The assumption is that employees, especially frontline workers, don’t yet know how to use the…",
+    "en": "Trump said the law \"reduces food and grocery prices,\" but farmers are still losing money on corn, and the next check is due in February.",
     "fa": ""
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91663294/why-you-shouldnt-bring-up-estate-planning-at-the-holiday-table",
-   "published": "2026-12-23T21:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/24/trump-bump-10-years-later-republicans-follow-news-pew-research/",
+   "published": "2026-12-24T16:23:30+00:00",
    "title": {
-    "en": "Why you shouldn’t bring up estate planning at the holiday table",
+    "en": "The Trump bump, 10 years later: Republicans who closely follow the news have fallen from 57% to 31%, Pew finds",
     "fa": ""
    },
    "summary": {
-    "en": "Getting the whole family under one roof is hard. Siblings live in different cities, kids have their own schedules, and parents are getting older. So when everyone finally sits down together, it can feel like the right moment to raise the topics that are…",
+    "en": "In 2016, the head of CBS called Trump’s run “damn good” for business. A decade later, just 31% of Americans closely follow the news.",
     "fa": ""
    }
   },
@@ -643,14 +643,14 @@
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
    "published": "",
    "title": {
-    "en": "Economic conditions outlook, 2026",
+    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
     "fa": ""
    },
    "summary": {
-    "en": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
+    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
     "fa": ""
    }
   },
@@ -658,29 +658,29 @@
    "id": "tr30",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
-   "published": "2026-12-24T07:17:24+00:00",
+   "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+   "published": "2026-12-25T05:00:18+00:00",
    "title": {
-    "en": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+    "en": "Wine investors toast gains after three years in the red",
     "fa": ""
    },
    "summary": {
-    "en": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
+    "en": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
     "fa": ""
    }
   },
   {
    "id": "tr31",
    "section": "trade",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "published": "2026-12-24T06:41:17+00:00",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+   "published": "2026-12-25T05:00:18+00:00",
    "title": {
-    "en": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "en": "There’s a reason we return to old films at Christmas",
     "fa": ""
    },
    "summary": {
-    "en": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+    "en": "This is the season for temporarily liberating ourselves from the tyranny of the new",
     "fa": ""
    }
   },
@@ -688,29 +688,29 @@
    "id": "tr32",
    "section": "trade",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-   "published": "2026-12-24T06:07:43+00:00",
+   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+   "published": "2026-12-25T02:26:05+00:00",
    "title": {
-    "en": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+    "en": "Copper faces a $332 billion mining investment gap even as prices slide",
     "fa": ""
    },
    "summary": {
-    "en": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+    "en": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
     "fa": ""
    }
   },
   {
    "id": "tr33",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
-   "published": "2026-12-24T05:01:35+00:00",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "published": "2026-12-25T00:22:25+00:00",
    "title": {
-    "en": "The SpaceX moonshot | FT Film",
+    "en": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
     "fa": ""
    },
    "summary": {
-    "en": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+    "en": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
     "fa": ""
    }
   },
@@ -778,10 +778,10 @@
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/spotlight/podcasts/the-nikkei-asia-podcast/introducing-the-nikkei-asia-podcast",
+   "link": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
    "published": "",
    "title": {
-    "en": "Introducing the Nikkei Asia Podcast",
+    "en": "Israeli President Herzog looks to reset ties with Europe, Arab states",
     "fa": ""
    },
    "summary": {
@@ -793,10 +793,10 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/business/business-deals/japan-post-insurance-to-raise-daiwa-asset-manager-stake-to-35",
+   "link": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
    "published": "",
    "title": {
-    "en": "Japan Post Insurance to raise Daiwa asset manager stake to 35%",
+    "en": "10 ways Asia could come unstuck in 2027",
     "fa": ""
    },
    "summary": {
