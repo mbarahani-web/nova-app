@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T09:26:35+00:00",
- "date": "2026-12-25",
+ "generated_at": "2026-12-26T08:59:05+00:00",
+ "date": "2026-12-26",
  "translated": false,
  "translator": "",
  "translator_error": "",
@@ -45,7 +45,15 @@
    "section": "economy",
    "source": "Bloomberg",
    "ok": true,
-   "count": 3,
+   "count": 0,
+   "dropped": 0,
+   "error": ""
+  },
+  {
+   "section": "economy",
+   "source": "The Economist",
+   "ok": true,
+   "count": 0,
    "dropped": 0,
    "error": ""
   },
@@ -54,14 +62,6 @@
    "source": "The Economist",
    "ok": true,
    "count": 1,
-   "dropped": 0,
-   "error": ""
-  },
-  {
-   "section": "economy",
-   "source": "The Economist",
-   "ok": true,
-   "count": 2,
    "dropped": 0,
    "error": ""
   },
@@ -85,7 +85,7 @@
    "section": "economy",
    "source": "Deutsche Welle",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "dropped": 0,
    "error": ""
   },
@@ -125,7 +125,7 @@
    "section": "tech",
    "source": "Bloomberg",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "dropped": 0,
    "error": ""
   },
@@ -213,7 +213,7 @@
    "section": "trade",
    "source": "World Trade Organization",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "dropped": 0,
    "error": ""
   }
@@ -222,120 +222,120 @@
   {
    "id": "ec1",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
-   "published": "2026-12-25T09:00:27+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T07:11:56+00:00",
    "title": {
-    "en": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+    "en": "Are influencers changing the way we see car boot sales?",
     "fa": ""
    },
    "summary": {
-    "en": "A conversation with the founder of Union Square Hospitality Group.",
+    "en": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
     "fa": ""
    }
   },
   {
    "id": "ec2",
    "section": "economy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
-   "published": "2026-12-25T09:00:00+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/money/gallery/2026/dec/26/best-dream-homes-for-sale-england-scotland-wales",
+   "published": "2026-12-26T07:00:15+00:00",
    "title": {
-    "en": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+    "en": "The best dream homes for sale in England, Scotland and Wales – in pictures",
     "fa": ""
    },
    "summary": {
-    "en": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts…",
+    "en": "From a striking modernist house in Rugby to a Victorian mansion on the west coast of Scotland next to a beach Continue reading...",
     "fa": ""
    }
   },
   {
    "id": "ec3",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T08:19:46+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+   "published": "2026-12-26T05:01:08+00:00",
    "title": {
-    "en": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+    "en": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
     "fa": ""
    },
    "summary": {
-    "en": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+    "en": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
     "fa": ""
    }
   },
   {
    "id": "ec4",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-   "published": "2026-12-25T08:00:47+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+   "published": "2026-12-26T04:13:19+00:00",
    "title": {
-    "en": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+    "en": "China Plans Controls for Solar, Battery Output Capacity in 2027",
     "fa": ""
    },
    "summary": {
-    "en": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many…",
+    "en": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
     "fa": ""
    }
   },
   {
    "id": "ec5",
    "section": "economy",
-   "source": "The Guardian",
-   "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-   "published": "2026-12-25T08:00:47+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f",
+   "published": "2026-12-26T02:00:00+00:00",
    "title": {
-    "en": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+    "en": "Corporate America Keeps Raising Prices—and Customers Are Paying",
     "fa": ""
    },
    "summary": {
-    "en": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the…",
+    "en": "After years of shocks, executives have learned that customers will mostly pay up, creating a stubborn inflation threat for the Fed.",
     "fa": ""
    }
   },
   {
    "id": "ec6",
    "section": "economy",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T07:52:16+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "published": "2026-12-25T22:56:26+00:00",
    "title": {
-    "en": "Christmas shows 'our fears can be met with hope beyond measure'",
+    "en": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
     "fa": ""
    },
    "summary": {
-    "en": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+    "en": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
     "fa": ""
    }
   },
   {
    "id": "ec7",
    "section": "economy",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
-   "published": "2026-12-24T22:38:22+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T14:01:20+00:00",
    "title": {
-    "en": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+    "en": "China warns of global economic chaos over US chip law",
     "fa": ""
    },
    "summary": {
-    "en": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
+    "en": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
     "fa": ""
    }
   },
   {
    "id": "ec8",
    "section": "economy",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
-   "published": "2026-12-24T22:32:00+00:00",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+   "published": "2026-12-25T13:00:53+00:00",
    "title": {
-    "en": "Basic Materials Roundup: Market Talk",
+    "en": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
     "fa": ""
    },
    "summary": {
-    "en": "Find insight on gold futures and more in the latest Market Talks covering Basic Materials.",
+    "en": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to…",
     "fa": ""
    }
   },
@@ -373,29 +373,29 @@
    "id": "te11",
    "section": "tech",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
-   "published": "2026-12-25T03:35:34+00:00",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+   "published": "2026-12-26T03:58:43+00:00",
    "title": {
-    "en": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
+    "en": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
     "fa": ""
    },
    "summary": {
-    "en": "The Chinese Communist Party’s flagship newspaper sought to rally public resolve against tougher US semiconductor restrictions, arguing that Washington’s efforts to contain Beijing would backfire by spurring domestic innovation while alienating allies.",
+    "en": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported on Saturday.",
     "fa": ""
    }
   },
   {
    "id": "te12",
    "section": "tech",
-   "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology",
-   "published": "2026-12-25T02:00:00+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "published": "2026-12-26T02:00:37+00:00",
    "title": {
-    "en": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+    "en": "Jensen Huang and the dark side of the founder myth",
     "fa": ""
    },
    "summary": {
-    "en": "When it comes to AI investments, buybacks and day-to-day outlays, the iPhone maker thinks differently—and investors reward its discipline.",
+    "en": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled…",
     "fa": ""
    }
   },
@@ -403,209 +403,209 @@
    "id": "te13",
    "section": "tech",
    "source": "The Wall Street Journal",
-   "link": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology",
-   "published": "2026-12-25T02:00:00+00:00",
+   "link": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology",
+   "published": "2026-12-26T02:00:00+00:00",
    "title": {
-    "en": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+    "en": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
     "fa": ""
    },
    "summary": {
-    "en": "When it comes to AI investments, buybacks and day-to-day outlays, the iPhone maker thinks differently—and investors reward its discipline.",
+    "en": "A trove of the operatives’ own data shows them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million.",
     "fa": ""
    }
   },
   {
    "id": "te14",
    "section": "tech",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
-   "published": "2026-12-25T00:32:32+00:00",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T00:15:05+00:00",
    "title": {
-    "en": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
+    "en": "German voice actors who fear being dubbed out of existence by AI",
     "fa": ""
    },
    "summary": {
-    "en": "Japan’s Industry Ministry secured an unprecedented ¥7.06 trillion ($44 billion) in its annual budget to fund intiatives that include fresh investment in artificial intelligence and semiconductors, a pillar of Prime Minister Sanae Takaichi’s growth agenda.",
+    "en": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
     "fa": ""
    }
   },
   {
    "id": "te15",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-   "published": "2026-12-24T19:09:46+00:00",
+   "source": "The Wall Street Journal",
+   "link": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology",
+   "published": "2026-12-25T19:57:00+00:00",
    "title": {
-    "en": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+    "en": "Opinion | I Miss Freshman English, Before ChatGPT",
     "fa": ""
    },
    "summary": {
-    "en": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+    "en": "When AI came along, my high-school classmates started choosing topics with the chatbot in mind.",
     "fa": ""
    }
   },
   {
    "id": "te16",
    "section": "tech",
-   "source": "Ars Technica",
-   "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-   "published": "2026-12-24T18:44:38+00:00",
+   "source": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "published": "2026-12-25T11:58:54+00:00",
    "title": {
-    "en": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "en": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
     "fa": ""
    },
    "summary": {
-    "en": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+    "en": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
     "fa": ""
    }
   },
   {
    "id": "te17",
    "section": "tech",
-   "source": "The New York Times",
-   "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-   "published": "2026-12-24T17:40:31+00:00",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "published": "2026-12-25T11:00:28+00:00",
    "title": {
-    "en": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+    "en": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
     "fa": ""
    },
    "summary": {
-    "en": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+    "en": "This holiday season, give the gift of repairability.",
     "fa": ""
    }
   },
   {
    "id": "te18",
    "section": "tech",
-   "source": "BBC News",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T16:40:54+00:00",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "published": "2026-12-25T10:00:00+00:00",
    "title": {
-    "en": "Sale of Meta smart glasses banned in Netherlands",
+    "en": "Tiny trackers are unlocking the lives of insects",
     "fa": ""
    },
    "summary": {
-    "en": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "en": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at…",
     "fa": ""
    }
   },
   {
    "id": "te19",
    "section": "tech",
-   "source": "The Verge",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "published": "2026-12-24T16:13:17+00:00",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-what-it-takes-to-scale-a-restaurant-video",
+   "published": "2026-12-25T09:13:02+00:00",
    "title": {
-    "en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "en": "Danny Meyer on What it Takes to Scale a Restaurant",
     "fa": ""
    },
    "summary": {
-    "en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched…",
+    "en": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he's had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts…",
     "fa": ""
    }
   },
   {
    "id": "te20",
    "section": "tech",
-   "source": "MIT Technology Review",
-   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "published": "2026-12-24T10:00:00+00:00",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "published": "2026-12-24T21:52:25+00:00",
    "title": {
-    "en": "AI is giving people an extreme case of future shock",
+    "en": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
     "fa": ""
    },
    "summary": {
-    "en": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
+    "en": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For…",
     "fa": ""
    }
   },
   {
    "id": "ma21",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91662766/5-tips-make-better-decisions-economist",
-   "published": "2026-12-25T09:00:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/26/oregon-animal-study-porcupines-desert-museum-wildlife-trail-cameras/",
+   "published": "2026-12-26T08:00:00+00:00",
    "title": {
-    "en": "5 tips to make better decisions, according to an economist",
+    "en": "Meet the 16-year-old and two retirees who became unlikely best friends searching Oregon’s woods for vanishing porcupines",
     "fa": ""
    },
    "summary": {
-    "en": "Below, Daniel Altman shares five key insights from his new book, The Best Decisions You’ll Ever Make: An Economist’s Guide to Saving Time, Making Money, and Living Well . Daniel is an economist and former economics columnist for The New York Times , The…",
+    "en": "A museum's trail cameras brought them together. Now they spend weekends in the woods helping Oregon track a species in decline.",
     "fa": ""
    }
   },
   {
    "id": "ma22",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91663743/pizza-hut-store-closures-list-updated-2026-franchise-disclosure",
-   "published": "2026-12-24T20:17:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/25/king-charles-pope-leo-christmas-ai-warning-jensen-huang/",
+   "published": "2026-12-25T18:18:53+00:00",
    "title": {
-    "en": "Pizza Hut has delivered its promise to close hundreds of stores this year: Here’s the updated grim tally",
+    "en": "King Charles hosted Jensen Huang in September. On Christmas he warned of the ‘white heat of technology’",
     "fa": ""
    },
    "summary": {
-    "en": "It’s been a tough year for quick-service restaurants, dominated by franchisee bankruptcies , store closures, and declining foot traffic across many chains. Among them, Pizza Hut stands out with one of the biggest transformations this year—namely, its $2.7…",
+    "en": "Technology could do ‘great harm,’ the king said, but what makes us human ‘cannot be written in computer code.’",
     "fa": ""
    }
   },
   {
    "id": "ma23",
    "section": "management",
-   "source": "Fast Company",
-   "link": "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
-   "published": "2026-12-24T19:26:00+00:00",
+   "source": "Fortune",
+   "link": "https://fortune.com/2026/12/25/millennials-gen-x-homeownership-leapfrog-first-american-census/",
+   "published": "2026-12-25T15:16:00+00:00",
    "title": {
-    "en": "The most underpriced infrastructure bet of the decade",
+    "en": "Millennials are leapfrogging Gen X in the housing market—the score is 921,666 to 214,458",
     "fa": ""
    },
    "summary": {
-    "en": "Infrastructure spending in the U.S. is entering a new supercycle. Trillions of dollars are being invested in the systems that keep the modern economy running, including power grids, chip fabs, data centers, and transmission lines. Much of that investment is a…",
+    "en": "Gen X still leads, 25.4 million homeowner households to 21.3 million, but a First American analysis of Census data shows where the momentum is.",
     "fa": ""
    }
   },
   {
    "id": "ma24",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
-   "published": "2026-12-24T17:30:00+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91650889/the-best-fast-company-stories-of-2026-best-of-lists-2026-journalism-magazines-innovation",
+   "published": "2026-12-25T11:30:55+00:00",
    "title": {
-    "en": "Gad Levanon: economists were late on AI and jobs. They’re still underestimating it",
+    "en": "21 of our favorite Fast Company stories of 2026",
     "fa": ""
    },
    "summary": {
-    "en": "Too many economists waited for proof when there was already enough evidence to form a view: a technology this capable was affecting productivity and jobs.",
+    "en": "The holiday season is about joy, gratitude, and, of course, best-of lists. And so, as 2026 comes to a close, my colleagues and I would like to share our picks for some of our favorite Fast Company stories of the year. It’s an eclectic mix. AI and Apple are…",
     "fa": ""
    }
   },
   {
    "id": "ma25",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/24/trump-farm-bill-grocery-prices-usda-forecast-farmers-corn-costs/",
-   "published": "2026-12-24T16:33:36+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91662962/whats-open-and-closed-on-christmas-day-2026-fast-food-retail-stores-walmart-costco-and-more",
+   "published": "2026-12-25T11:21:00+00:00",
    "title": {
-    "en": "Trump shocked by the size of his own $1.4 trillion farm bill: ‘If I heard that, I probably wouldn’t have approved it’",
+    "en": "What’s open and closed on Christmas Day 2026? Fast food, grocery stores, Walmart, Costco, Kroger, and more",
     "fa": ""
    },
    "summary": {
-    "en": "Trump said the law \"reduces food and grocery prices,\" but farmers are still losing money on corn, and the next check is due in February.",
+    "en": "After a busy month full of end-of-year meetings, budgets, respiratory illnesses, and parties, the big day is finally here. Today (Thursday, December 25, 2026) is Christmas Day. Since December is filled to the brim with work and social obligations, you might…",
     "fa": ""
    }
   },
   {
    "id": "ma26",
    "section": "management",
-   "source": "Fortune",
-   "link": "https://fortune.com/2026/12/24/trump-bump-10-years-later-republicans-follow-news-pew-research/",
-   "published": "2026-12-24T16:23:30+00:00",
+   "source": "Fast Company",
+   "link": "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies",
+   "published": "2026-12-25T11:06:00+00:00",
    "title": {
-    "en": "The Trump bump, 10 years later: Republicans who closely follow the news have fallen from 57% to 31%, Pew finds",
+    "en": "This year’s most embarrassing AI oopsies",
     "fa": ""
    },
    "summary": {
-    "en": "In 2016, the head of CBS called Trump’s run “damn good” for business. A decade later, just 31% of Americans closely follow the news.",
+    "en": "This year, people used AI in some productive and exciting—even revolutionary—ways. Researchers used large language models to produce novel mathematical proofs and make breakthroughs in science and physics. There were patients who turned to AI for help making…",
     "fa": ""
    }
   },
@@ -643,29 +643,29 @@
    "id": "ma29",
    "section": "management",
    "source": "McKinsey",
-   "link": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+   "link": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
    "published": "",
    "title": {
-    "en": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+    "en": "Economic conditions outlook, 2026",
     "fa": ""
    },
    "summary": {
-    "en": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new…",
+    "en": "Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.",
     "fa": ""
    }
   },
   {
    "id": "tr30",
    "section": "trade",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:18+00:00",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "published": "2026-12-26T06:00:01+00:00",
    "title": {
-    "en": "Wine investors toast gains after three years in the red",
+    "en": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
     "fa": ""
    },
    "summary": {
-    "en": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+    "en": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
     "fa": ""
    }
   },
@@ -673,19 +673,64 @@
    "id": "tr31",
    "section": "trade",
    "source": "Financial Times",
-   "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
-   "published": "2026-12-25T05:00:18+00:00",
+   "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20+00:00",
    "title": {
-    "en": "There’s a reason we return to old films at Christmas",
+    "en": "China on course for $300bn tax record after crackdown on wealthy",
     "fa": ""
    },
    "summary": {
-    "en": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+    "en": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
     "fa": ""
    }
   },
   {
    "id": "tr32",
+   "section": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+   "published": "2026-12-26T05:00:20+00:00",
+   "title": {
+    "en": "Stop checking your phone and embrace Twixtmas",
+    "fa": ""
+   },
+   "summary": {
+    "en": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+    "fa": ""
+   }
+  },
+  {
+   "id": "tr33",
+   "section": "trade",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20+00:00",
+   "title": {
+    "en": "German winemakers go teetotal as drinkers shy away from alcohol",
+    "fa": ""
+   },
+   "summary": {
+    "en": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+    "fa": ""
+   }
+  },
+  {
+   "id": "tr34",
+   "section": "trade",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "published": "2026-12-25T12:00:01+00:00",
+   "title": {
+    "en": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "fa": ""
+   },
+   "summary": {
+    "en": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+    "fa": ""
+   }
+  },
+  {
+   "id": "tr35",
    "section": "trade",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
@@ -700,22 +745,7 @@
    }
   },
   {
-   "id": "tr33",
-   "section": "trade",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "published": "2026-12-25T00:22:25+00:00",
-   "title": {
-    "en": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-    "fa": ""
-   },
-   "summary": {
-    "en": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-    "fa": ""
-   }
-  },
-  {
-   "id": "tr34",
+   "id": "tr36",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
@@ -730,7 +760,7 @@
    }
   },
   {
-   "id": "tr35",
+   "id": "tr37",
    "section": "trade",
    "source": "Supply Chain Dive",
    "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
@@ -745,43 +775,13 @@
    }
   },
   {
-   "id": "tr36",
-   "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
-   "published": "2026-12-22T00:00:00+00:00",
-   "title": {
-    "en": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
-    "fa": ""
-   },
-   "summary": {
-    "en": "The Republic of Korea has contributed just under CHF 61,500 to the WTO to help build trade capacity in developing economies and least-developed countries (LDCs). The contribution consists of CHF 32,902 to the Global Trust Fund and CHF 28,597 to support…",
-    "fa": ""
-   }
-  },
-  {
-   "id": "tr37",
-   "section": "trade",
-   "source": "World Trade Organization",
-   "link": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm",
-   "published": "2026-12-22T00:00:00+00:00",
-   "title": {
-    "en": "Services domestic regulation disciplines enter into force for the Philippines",
-    "fa": ""
-   },
-   "summary": {
-    "en": "On 22 December, the WTO disciplines on services domestic regulation took legal effect for the Philippines following the completion of a certification procedure concerning improvements to the Philippines' Schedule of Specific Commitments under the General…",
-    "fa": ""
-   }
-  },
-  {
    "id": "tr38",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
+   "link": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence",
    "published": "",
    "title": {
-    "en": "Israeli President Herzog looks to reset ties with Europe, Arab states",
+    "en": "Myanmar property boom at crossroads as construction delays sap confidence",
     "fa": ""
    },
    "summary": {
@@ -793,10 +793,10 @@
    "id": "tr39",
    "section": "trade",
    "source": "Nikkei Asia",
-   "link": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
+   "link": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
    "published": "",
    "title": {
-    "en": "10 ways Asia could come unstuck in 2027",
+    "en": "Stronger cryptography is key to building US alliances in Asia and beyond",
     "fa": ""
    },
    "summary": {
